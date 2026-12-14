@@ -1,0 +1,109 @@
+{
+  "items": {
+    "technology": {
+      "name": "Technologie et logiciels",
+      "summary": "Entreprises SaaS, de plateformes, d’IA/AA et d’outils pour développeurs qui repoussent les limites techniques connues.",
+      "challenges": [
+        "Distinguer le développement courant d’une véritable incertitude technologique",
+        "Recueillir les preuves au sein de méthodes agiles",
+        "Faire évoluer l’architecture tout en livrant rapidement"
+      ],
+      "help": {
+        "sred": "Repérer le développement expérimental au fil des sprints et le documenter en temps réel.",
+        "grants": "Arrimer les programmes d’innovation, d’embauche et de commercialisation à la feuille de route produit.",
+        "software": "Revues d’architecture, ingénierie de plateformes et travaux d’intégration."
+      }
+    },
+    "startups": {
+      "name": "Jeunes pousses et PME",
+      "summary": "Entreprises en croissance qui ont besoin de capitaux non dilutifs et de conseils techniques chevronnés, sans grande équipe interne.",
+      "challenges": [
+        "Peu de temps pour la documentation et les demandes",
+        "Sensibilité aux flux de trésorerie",
+        "Bâtir tôt sur des bases techniques solides"
+      ],
+      "help": {
+        "sred": "Des habitudes de documentation légères qui facilitent les demandes futures.",
+        "grants": "Prioriser les programmes qui en valent la peine à votre stade.",
+        "software": "Des PMV et premières plateformes conçus pour évoluer, pas pour être réécrits."
+      }
+    },
+    "research": {
+      "name": "Recherche et développement",
+      "summary": "Organisations dont le cœur du travail est l’investigation systématique, le prototypage et l’expérimentation.",
+      "challenges": [
+        "Traduire la recherche en descriptions prêtes pour une demande",
+        "Rattacher les coûts à des projets précis",
+        "Coordonner plusieurs sources de financement"
+      ],
+      "help": {
+        "sred": "Structurer les projets autour des incertitudes, des hypothèses et des résultats.",
+        "grants": "Examiner l’interaction entre subventions et RS&DE avant de postuler.",
+        "software": "Pipelines de données, outils de laboratoire et plateformes de recherche."
+      }
+    },
+    "healthcare": {
+      "name": "Santé et sciences de la vie",
+      "summary": "Équipes en technologies de la santé, dispositifs médicaux et sciences de la vie évoluant dans des milieux réglementés.",
+      "challenges": [
+        "Longs cycles de développement",
+        "Contraintes réglementaires et de protection des données",
+        "Projets complexes à plusieurs partenaires"
+      ],
+      "help": {
+        "sred": "Documenter les travaux techniques au fil de programmes longs et en plusieurs phases.",
+        "grants": "Repérer les programmes d’innovation et de commercialisation en santé.",
+        "software": "Applications et intégrations sécurisées, respectueuses de la vie privée."
+      }
+    },
+    "manufacturing": {
+      "name": "Ingénierie et fabrication",
+      "summary": "Fabricants et firmes d’ingénierie qui développent de nouveaux procédés, matériaux, systèmes d’automatisation et produits.",
+      "challenges": [
+        "Des améliorations de procédés qui peuvent (ou non) être admissibles",
+        "Collecte de preuves en atelier",
+        "Systèmes patrimoniaux et données cloisonnées"
+      ],
+      "help": {
+        "sred": "Distinguer le développement expérimental de procédés de l’ingénierie courante.",
+        "grants": "Explorer les programmes d’adoption, d’automatisation et de productivité.",
+        "software": "Automatisation, intégration MES/ERP et tableaux de bord opérationnels."
+      }
+    },
+    "professional": {
+      "name": "Services professionnels",
+      "summary": "Cabinets qui modernisent la prestation de leurs services grâce à la technologie, aux données et à l’automatisation.",
+      "challenges": [
+        "Flux de travail manuels et chargés en documents",
+        "Outils non connectés",
+        "Cerner où la technologie crée un réel avantage"
+      ],
+      "help": {
+        "sred": "Évaluer si le développement technologique interne comporte de la R-D admissible.",
+        "grants": "Trouver des programmes d’adoption numérique et de formation.",
+        "software": "Portails clients, automatisation des flux de travail et intégration de systèmes."
+      }
+    }
+  },
+  "seo": {
+    "title": "Secteurs",
+    "description": "Vyomoris accompagne les entreprises technologiques et de logiciels, les jeunes pousses et les PME, les organisations de R-D, la santé et les sciences de la vie, l’ingénierie et la fabrication, ainsi que les services professionnels."
+  },
+  "hero": {
+    "chip": "Nos secteurs de prédilection",
+    "title": "Les secteurs que nous servons",
+    "intro": "Les questions de RS&DE, de financement et de logiciel ne se posent pas de la même façon dans une entreprise SaaS que dans une usine. Voici comment chacun de nos services s’applique aux secteurs qui nous intéressent.",
+    "note": "Liste des secteurs à confirmer par Vyomoris",
+    "featured": "Secteurs en vedette"
+  },
+  "practices": {
+    "sred": "RS&DE",
+    "grants": "Financement",
+    "software": "Logiciel"
+  },
+  "challenges": "Défis courants",
+  "cta": {
+    "title": "Votre secteur n’y figure pas?",
+    "intro": "Si votre entreprise réalise des travaux techniques, les mêmes questions se posent. Parlez-nous-en et nous vous dirons franchement si nous pouvons vous aider."
+  }
+}

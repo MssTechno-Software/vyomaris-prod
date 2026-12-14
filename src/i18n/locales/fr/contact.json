@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Nous joindre",
+    "description": "Communiquez avec Vyomoris au sujet des services-conseils en RS&DE, du financement logiciel ou des solutions logicielles. Parlez-nous de votre projet et nous vous répondrons."
+  },
+  "titleConsult": "Réservez une consultation.",
+  "title": "Parlez-nous de votre projet.",
+  "lead": {
+    "before": "Présentez-nous brièvement vos travaux et vos besoins. Nous vous répondrons dans un délai de ",
+    "after": " pour planifier une conversation."
+  },
+  "nextTitle": "Les prochaines étapes",
+  "next": [
+    "Nous lisons votre demande et la transmettons au bon conseiller.",
+    "Nous communiquons avec vous pour planifier un court appel de présentation.",
+    "Vous obtenez une réponse franche : pouvons-nous vous aider, et comment."
+  ],
+  "unsure": {
+    "label": "Je ne sais pas encore",
+    "hint": "Aidez-moi à y voir clair"
+  },
+  "success": {
+    "title": "Demande envoyée",
+    "body": "Merci, {{name}}. Nous vous écrirons à {{email}}.",
+    "reference": "Référence :",
+    "demo": "Mode démo : aucun serveur n’est connecté; cette demande n’a donc été ni envoyée ni enregistrée.",
+    "another": "Envoyer une autre demande",
+    "read": "Lire nos ressources"
+  },
+  "form": {
+    "title": "Formulaire de demande",
+    "notSent": "Votre demande n’a pas été envoyée.",
+    "stillHere": "Vos renseignements sont toujours là.",
+    "attention_one": "{{count}} champ nécessite votre attention.",
+    "attention_other": "{{count}} champs nécessitent votre attention.",
+    "service": "Comment pouvons-nous vous aider?",
+    "name": "Nom complet",
+    "company": "Entreprise",
+    "email": "Courriel professionnel",
+    "freeMail": "Une adresse courriel d’entreprise nous aide à répondre plus vite, mais celle-ci convient aussi.",
+    "phone": "Téléphone",
+    "optional": "Facultatif",
+    "message": "Comment pouvons-nous vous aider?",
+    "messageHint": "Par exemple : les projets sur lesquels vous travaillez, le financement que vous envisagez ou ce que vous souhaitez faire développer.",
+    "consent": "J’accepte que Vyomoris communique avec moi au sujet de cette demande, comme le décrit l’<privacy>avis de confidentialité</privacy>.",
+    "sending": "Envoi en cours…",
+    "retry": "Réessayer l’envoi",
+    "send": "Envoyer la demande",
+    "demo": "Mode démo : ce formulaire n’est pas encore relié à un serveur; les envois sont simulés."
+  }
+}

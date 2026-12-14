@@ -1,0 +1,246 @@
+{
+  "seo": {
+    "title": "SR&ED tax credit calculator",
+    "description": "Estimate your federal and provincial SR&ED tax credits in three guided steps, with a clear breakdown of refundable and non-refundable amounts."
+  },
+  "crumb": "Calculator",
+  "hero": {
+    "eyebrow": "Calculator",
+    "title": "Estimate your SR&ED tax credit",
+    "intro": "Explore your potential SR&ED tax credit based on your eligible research and development expenditures. Get an initial estimate through a simple, guided calculation.",
+    "start": "Start calculation",
+    "how": "How it works",
+    "points": ["Federal and provincial credits", "Refundable and non-refundable split", "About three minutes"],
+    "preview": {
+      "label": "Estimated SR&ED credit",
+      "sample": "Illustrative example",
+      "company": "Ontario CCPC · $650,000 of SR&ED spending",
+      "federal": "Federal ITC",
+      "provincial": "Ontario credits",
+      "refundable": "Refundable"
+    }
+  },
+  "explain": {
+    "eyebrow": "Before you start",
+    "title": "SR&ED in five short answers",
+    "lead": "What the program is, who it is for, what counts, and how this estimate is worked out.",
+    "what": {
+      "title": "What is SR&ED?",
+      "text": "Canada's largest federal program for business research and development. It returns part of what you spend on eligible work as tax credits, many of them paid out as cash.",
+      "tests": ["Technological uncertainty", "Systematic investigation", "Technological advancement"],
+      "testsLabel": "The work must show"
+    },
+    "who": {
+      "title": "Who may qualify?",
+      "items": [
+        { "name": "Canadian-controlled private corporations", "rate": "35% · refundable" },
+        { "name": "Eligible Canadian public corporations", "rate": "35% · tax years from Dec 16, 2024" },
+        { "name": "Other corporations", "rate": "15% · non-refundable" }
+      ]
+    },
+    "spend": {
+      "title": "What can be counted?",
+      "items": [
+        { "name": "Salaries of people doing SR&ED", "note": "100%" },
+        { "name": "Overhead, by the proxy method", "note": "55% of salaries" },
+        { "name": "Materials consumed or transformed", "note": "100%" },
+        { "name": "Arm's-length contractors", "note": "80%" },
+        { "name": "Capital equipment", "note": "Spent after Dec 15, 2024" }
+      ]
+    },
+    "how": {
+      "title": "How is it calculated?",
+      "steps": ["Qualified expenditures", "Provincial credit", "Federal credit"],
+      "text": "Provincial credits are worked out first, because they reduce the base for the federal credit."
+    },
+    "why": {
+      "title": "Why only an estimate?",
+      "text": "The amount you actually receive depends on CRA's review of your claim, your full tax position and rules this tool cannot see, such as associated companies and specified employees."
+    }
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "title": "Three steps to your estimate",
+    "steps": [
+      { "title": "Enter your information", "text": "Provide company and eligible R&D expenditure details." },
+      { "title": "Calculate your estimate", "text": "The calculator applies the federal and provincial rules for your tax year." },
+      { "title": "Review your results", "text": "See an estimated range and a breakdown you can follow line by line." }
+    ]
+  },
+  "form": {
+    "eyebrow": "Calculator",
+    "title": "Your SR&ED estimate",
+    "lead": "Amounts are in Canadian dollars for one tax year. Nothing you enter leaves your browser.",
+    "steps": ["Company", "Expenditures", "Results"],
+    "stepOf": "Step {{n}} of {{total}}",
+    "progress": "Calculator progress",
+    "optional": "Optional",
+    "company": {
+      "title": "Company information",
+      "lead": "These details decide which rates and limits apply.",
+      "province": { "label": "Province or territory where the SR&ED work is done", "placeholder": "Select a province or territory" },
+      "corpType": {
+        "label": "Type of corporation",
+        "options": {
+          "ccpc": { "label": "Canadian-controlled private corporation (CCPC)", "hint": "Private and controlled by Canadian residents" },
+          "ecpc": { "label": "Eligible Canadian public corporation", "hint": "Listed in Canada, not controlled by non-residents" },
+          "other": { "label": "Other corporation", "hint": "For example, foreign-controlled" }
+        }
+      },
+      "year": {
+        "label": "When did this tax year begin?",
+        "options": {
+          "new": { "label": "On or after December 16, 2024", "hint": "Current rules: $6 million limit, capital eligible" },
+          "old": { "label": "Before December 16, 2024", "hint": "Earlier rules: $3 million limit" }
+        }
+      },
+      "qualifying": {
+        "label": "Was last year's taxable income within the qualifying income limit?",
+        "hint": "Including associated companies. This decides whether credits above the limit are partly refundable.",
+        "yes": "Yes",
+        "no": "No"
+      },
+      "capital": {
+        "ccpc": { "label": "Taxable capital employed in Canada last year", "hint": "Including associated companies. Above $15 million ($10 million for earlier tax years) the expenditure limit starts to shrink." },
+        "ecpc": { "label": "Average gross revenue over the last three years", "hint": "Above $15 million the expenditure limit starts to shrink." },
+        "other": { "label": "Taxable capital employed in Canada last year", "hint": "Used for provincial limits where they apply." }
+      },
+      "income": { "label": "Taxable income last year", "hint": "Including associated companies. The Ontario Innovation Tax Credit shrinks between $500,000 and $800,000." },
+      "albertaBase": { "label": "Average R&D spending in the previous two years", "hint": "Alberta's grant pays 20% on spending above this level and 8% up to it. Leave blank to use the cautious 8% on everything." }
+    },
+    "spend": {
+      "title": "R&D expenditures",
+      "lead": "Enter only the share of each cost that relates to SR&ED work.",
+      "salaries": { "label": "SR&ED salaries and wages", "hint": "For employees directly doing SR&ED. Exclude bonuses and taxable benefits." },
+      "contractors": { "label": "Arm's-length contractors", "hint": "Canadian contractors doing SR&ED for you. 80% of this amount is counted." },
+      "materials": { "label": "Materials consumed or transformed", "hint": "Materials used up or turned into something unusable during the work." },
+      "capital": { "label": "Capital equipment", "hint": "Depreciable equipment used for SR&ED, once it is available for use. Land and buildings are excluded.", "hintOld": "Not eligible for tax years beginning before December 16, 2024. It will be excluded." },
+      "assistance": { "label": "Grants or assistance received for this work", "hint": "Government or other funding tied to these costs. It reduces the amount you can claim." },
+      "entered": "Total entered",
+      "qualified": "Estimated qualified expenditures"
+    },
+    "errors": {
+      "province": "Choose a province or territory.",
+      "number": "Enter an amount using numbers only.",
+      "negative": "Amounts can't be negative.",
+      "empty": "Enter at least one expenditure to calculate an estimate."
+    },
+    "back": "Back",
+    "next": "Continue",
+    "calculate": "Calculate estimate",
+    "calculating": "Calculating your estimate…",
+    "reset": "Start over",
+    "recalculate": "Recalculate",
+    "edit": "Edit inputs",
+    "errorTitle": "Something went wrong with the calculation.",
+    "errorBody": "Please check your amounts and try again."
+  },
+  "results": {
+    "title": "Your estimated SR&ED credit",
+    "total": "Estimated total SR&ED credit",
+    "range": "Estimated range",
+    "rangeLow": "Cash refund",
+    "rangeHigh": "Including credits against tax",
+    "refundable": "Refundable",
+    "refundableHint": "Can be paid out even if you owe no tax",
+    "nonRefundable": "Non-refundable",
+    "nonRefundableHint": "Reduces tax payable; unused amounts carry over",
+    "federal": "Federal",
+    "provincial": "Provincial",
+    "breakdownTitle": "Breakdown",
+    "of": "{{rate}} of {{base}}",
+    "lines": {
+      "enhanced": "Federal ITC at the enhanced 35% rate",
+      "basic": "Federal ITC at the basic 15% rate",
+      "oitc": "Ontario Innovation Tax Credit (8%)",
+      "ordtc": "Ontario Research and Development Tax Credit (3.5%)",
+      "provincial": "{{name}} R&D tax credit",
+      "provincialRefundable": "{{name}} SR&ED tax credit, refundable",
+      "provincialNonRefundable": "{{name}} SR&ED tax credit, non-refundable",
+      "albertaGrant": "Alberta Innovation Employment Grant"
+    },
+    "limit": "Expenditure limit for the enhanced rate: {{amount}}",
+    "noLimit": "Not eligible for the enhanced rate",
+    "noProvincial": "{{name}} has no provincial SR&ED-type credit.",
+    "quebec": "Quebec's credit is not included: its rules require confirmation.",
+    "spendTitle": "Expenditure summary",
+    "spend": {
+      "entered": "Total entered",
+      "salaries": "Salaries and wages",
+      "proxy": "Overhead (proxy, 55% of salaries)",
+      "materials": "Materials",
+      "contracts": "Contractors (80% counted)",
+      "capital": "Capital equipment",
+      "capitalExcluded": "Capital equipment (excluded)",
+      "assistance": "Less assistance received",
+      "qualified": "Estimated qualified expenditures",
+      "federalBase": "Federal base after provincial credits"
+    },
+    "assumptionsTitle": "Assumptions behind this estimate",
+    "confirm": "Requires confirmation",
+    "flags": {
+      "proxy": "Overhead uses the proxy method: 55% of SR&ED salaries. The proxy is capped by your actual overhead, and salaries of specified employees (owners of 10% or more) are limited.",
+      "contract": "Arm's-length contractor payments are counted at 80%.",
+      "provincialAssistance": "Provincial credits are treated as government assistance that reduces the federal base.",
+      "singleProvince": "All SR&ED work is assumed to happen in the selected province or territory.",
+      "associated": "The full expenditure limit is assumed to be available. Associated companies share a single limit.",
+      "phaseOut": "The expenditure limit is assumed to shrink in a straight line between the taxable capital thresholds.",
+      "capitalExcluded": "Capital equipment was excluded: it is not eligible for tax years beginning before December 16, 2024.",
+      "ecpcOldRules": "Public corporations earn the enhanced rate only for tax years beginning after December 15, 2024, so the basic 15% non-refundable rate was used.",
+      "nonRefundable": "Corporations other than CCPCs and eligible public corporations earn a 15% credit that only reduces tax payable.",
+      "quebec": "Quebec's R&D salary tax credit could not be verified against Revenu Québec, so it is not included.",
+      "bcLimit": "BC's refundable credit is assumed to use the same expenditure limit as the federal credit.",
+      "skLimit": "Saskatchewan's refundable portion is applied to the first $2 million ($1 million for earlier tax years). The CRA page also mentions a $1 million yearly maximum.",
+      "ontarioPhaseOut": "The Ontario Innovation Tax Credit limit is assumed to shrink in a straight line for taxable income ($500,000 to $800,000) and capital ($25 million to $50 million). Eligibility for non-CCPCs should be confirmed.",
+      "albertaPhaseOut": "Alberta's grant is assumed to shrink in a straight line between $10 million and $50 million of taxable capital.",
+      "albertaBase": "No prior R&D spending was entered, so Alberta's grant uses 8% on all spending."
+    },
+    "notesTitle": "Important to know",
+    "notes": [
+      "Only work that tries to resolve a technological uncertainty through systematic investigation qualifies. Routine development does not.",
+      "Claims are filed with your corporate return on Form T661 and Schedule 31, no later than 18 months after the tax year ends.",
+      "Unused federal credits can be carried back 3 years or forward 20 years.",
+      "CRA may review your claim. The final amount is set by its assessment."
+    ],
+    "ctaTitle": "Turn this estimate into a claim you can rely on",
+    "ctaText": "We'll review your projects and costs, confirm what qualifies and give you a precise figure.",
+    "ctaButton": "Book a consultation",
+    "disclaimer": "This is an estimate for planning purposes only. It is not tax advice, a CRA determination or a guaranteed refund.",
+    "sources": "Rates verified from official CRA and provincial sources on {{date}}.",
+    "sourcesLink": "Federal SR&ED investment tax credit (CRA)"
+  },
+  "provinces": {
+    "AB": "Alberta",
+    "BC": "British Columbia",
+    "MB": "Manitoba",
+    "NB": "New Brunswick",
+    "NL": "Newfoundland and Labrador",
+    "NS": "Nova Scotia",
+    "NT": "Northwest Territories",
+    "NU": "Nunavut",
+    "ON": "Ontario",
+    "PE": "Prince Edward Island",
+    "QC": "Quebec",
+    "SK": "Saskatchewan",
+    "YT": "Yukon"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Frequently asked questions",
+    "lead": "Still unsure about something? A short conversation usually settles it.",
+    "items": [
+      { "q": "What is SR&ED?", "a": "The Scientific Research and Experimental Development program is a federal tax incentive. It gives businesses tax credits for part of what they spend on research and development carried out in Canada, and most provinces add a credit of their own." },
+      { "q": "Who may qualify?", "a": "Corporations of any size and in any industry can claim if they carry out eligible work in Canada. Canadian-controlled private corporations, and for recent tax years eligible Canadian public corporations, earn the higher 35% rate on spending up to their expenditure limit." },
+      { "q": "Which expenses may be eligible?", "a": "Salaries of employees directly doing SR&ED, overhead (usually through the 55% proxy amount), materials consumed or transformed, 80% of arm's-length contractor payments and, for tax years beginning after December 15, 2024, capital equipment." },
+      { "q": "How accurate is this estimate?", "a": "It applies verified federal and provincial rates to the figures you enter, but it can't assess whether your work qualifies, how your costs should be split, or how associated companies and specified employees affect your claim. Treat it as a starting point, not a final figure." },
+      { "q": "What is a CCPC?", "a": "A Canadian-controlled private corporation is a private corporation resident in Canada that is not controlled by non-residents or by public corporations. CCPCs get the enhanced 35% rate, and most of that credit is refundable." },
+      { "q": "What happens after completing the calculator?", "a": "Nothing is sent anywhere: your figures stay in your browser. If you'd like a precise assessment, you can book a consultation and we'll review your projects and costs with you." },
+      { "q": "Is there an obligation to book a consultation?", "a": "No. The calculator is free to use and doesn't ask for contact details. A consultation is there if you want one." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to understand your SR&ED potential?",
+    "intro": "We'll look at your projects and costs and tell you what is likely to qualify, before you commit to anything.",
+    "secondary": "Explore SR&ED consulting"
+  }
+}

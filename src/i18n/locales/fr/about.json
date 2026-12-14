@@ -1,0 +1,104 @@
+{
+  "seo": {
+    "title": "À propos",
+    "description": "Vyomoris est un cabinet canadien indépendant de conseil et d’ingénierie qui aide les entreprises technologiques en matière de RS&DE, de financement gouvernemental et de logiciels sur mesure."
+  },
+  "hero": {
+    "chip": "Cabinet canadien indépendant",
+    "title": "Conseillers et ingénieurs au service des entreprises qui bâtissent la technologie.",
+    "intro": "Vyomoris est un cabinet indépendant. Nous aidons les entreprises canadiennes à réclamer des crédits d’impôt pour la RS&DE liés à leur R-D, à obtenir du financement gouvernemental pour leurs projets logiciels, et à concevoir et développer les logiciels eux-mêmes.",
+    "teamTitle": "Une équipe indépendante",
+    "team": [
+      "Services-conseils en RS&DE",
+      "Financement gouvernemental",
+      "Ingénierie logicielle"
+    ]
+  },
+  "story": {
+    "vyoma": "vyoma",
+    "vyomaNote": "« Ciel » ou « espace ouvert » en sanskrit",
+    "title": "Notre histoire",
+    "note": "Historique de l’entreprise à fournir par Vyomoris",
+    "p1": "Vyomoris est née d’un constat simple : les entreprises qui mènent les travaux techniques les plus exigeants ont souvent le moins de temps pour les documenter, les financer ou bâtir les systèmes qui les soutiennent.",
+    "placeholder": "[Année de fondation, parcours des fondateurs, emplacement et motivations à l’origine de Vyomoris. Rester factuel et précis.]",
+    "p3": "Le nom vient de <em>vyoma</em>, un mot sanskrit qui signifie « ciel » ou « espace ouvert ». Il reflète notre façon de travailler : prendre du recul pour voir la R-D, le financement et la technologie d’une entreprise comme un tout."
+  },
+  "vision": {
+    "title": "Notre vision",
+    "text": "Que chaque innovateur canadien compétent obtienne la reconnaissance et le soutien que mérite sa R-D."
+  },
+  "mission": {
+    "title": "Notre mission",
+    "text": "Aider les entreprises à réclamer, à financer et à bâtir leur innovation avec exactitude, clarté et responsabilité."
+  },
+  "values": {
+    "title": "Les valeurs qui guident notre travail",
+    "lead": "Quatre engagements qui orientent nos conseils, notre rédaction et nos réalisations.",
+    "items": [
+      [
+        "Exactitude",
+        "Nous décrivons vos travaux tels qu’ils sont. Nous n’exagérons pas l’admissibilité, ne gonflons pas les demandes et ne promettons pas de résultats hors de notre contrôle."
+      ],
+      [
+        "Clarté",
+        "Règles fiscales, critères des programmes et choix logiciels expliqués en langage clair, raisonnement à l’appui."
+      ],
+      [
+        "Partenariat",
+        "Nous travaillons aux côtés de votre équipe et la laissons mieux organisée et plus autonome qu’à notre arrivée."
+      ],
+      [
+        "Curiosité",
+        "Nous prenons le temps de comprendre votre technologie. Un bon conseil en dépend."
+      ]
+    ]
+  },
+  "philosophy": {
+    "title": "Notre philosophie",
+    "quote": "Un bon conseil commence par la compréhension du travail. Nous préférons vous dire qu’un projet a peu de chances d’être admissible plutôt que de bâtir une demande sur des bases fragiles."
+  },
+  "expertise": {
+    "title": "Notre expertise",
+    "items": [
+      [
+        "RS&DE",
+        "Évaluation de l’admissibilité, descriptions techniques et documentation des demandes."
+      ],
+      [
+        "Financement gouvernemental",
+        "Recherche de programmes, vérification de l’admissibilité et préparation des demandes."
+      ],
+      [
+        "Ingénierie logicielle",
+        "Architecture, applications Web et d’entreprise, automatisation et intégration."
+      ]
+    ],
+    "placeholder": "[Ajouter les membres de l’équipe, leurs titres et affiliations professionnelles une fois vérifiés.]"
+  },
+  "approach": {
+    "title": "Notre démarche",
+    "text": "Chaque mandat suit les six mêmes étapes : découvrir, comprendre, évaluer, planifier, réaliser et accompagner. Vous savez toujours quelle est la prochaine étape, quel que soit le service dont vous avez besoin.",
+    "cta": "Voir notre démarche"
+  },
+  "why": {
+    "title": "Pourquoi les entreprises choisissent Vyomoris",
+    "items": [
+      [
+        "Une équipe, trois disciplines",
+        "Les décisions liées à la RS&DE, au financement et au logiciel sont examinées ensemble plutôt que par trois cabinets distincts."
+      ],
+      [
+        "Compréhension technique",
+        "Des conseillers capables de suivre les détails d’ingénierie et de les expliquer clairement aux évaluateurs."
+      ],
+      [
+        "Une démarche transparente",
+        "Vous savez toujours ce dont nous avons besoin de votre part, ce que nous livrerons et quand."
+      ],
+      [
+        "Des réponses franches",
+        "Si quelque chose a peu de chances de fonctionner, nous vous le dirons tôt, motifs à l’appui."
+      ]
+    ]
+  }
+}

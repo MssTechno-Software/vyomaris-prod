@@ -1,0 +1,164 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "industries": "Secteurs",
+    "process": "Démarche",
+    "insights": "Ressources",
+    "calculator": "Calculateur",
+    "contact": "Contact",
+    "ourProcess": "Notre démarche",
+    "allServices": "Tous les services",
+    "contactUs": "Nous joindre",
+    "company": "Entreprise",
+    "getInTouch": "Communiquer avec nous"
+  },
+  "header": {
+    "skip": "Passer au contenu",
+    "primary": "Navigation principale",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "siteMenu": "Menu du site",
+    "mobileNav": "Navigation mobile",
+    "showServices": "Afficher les services",
+    "hideServices": "Masquer les services",
+    "learnMore": "En savoir plus",
+    "megaTitle": "Vous ne savez pas lequel s’applique?",
+    "megaBody": "La RS&DE est un crédit d’impôt que vous demandez pour des travaux de R-D déjà réalisés. Les subventions sont des programmes auxquels vous postulez pour des travaux à venir. Nous vous aidons à planifier les deux, pour que l’un ne réduise pas l’autre.",
+    "exploreAll": "Voir tous les services",
+    "cta": "Prendre rendez-vous"
+  },
+  "language": {
+    "label": "Langue",
+    "switchTo": "Passer en {{language}}"
+  },
+  "actions": {
+    "bookConsultation": "Réserver une consultation",
+    "exploreServices": "Découvrir nos services",
+    "tryAgain": "Réessayer",
+    "goHome": "Retour à l’accueil",
+    "contactUs": "Nous joindre"
+  },
+  "footer": {
+    "rights": "Tous droits réservés.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "linkedin": "Vyomoris sur LinkedIn (lien à venir)"
+  },
+  "cta": {
+    "title": "Parlez-nous de votre projet. Nous vous dirons où nous pouvons vous aider.",
+    "intro": "Une première conversation porte sur vos travaux techniques, vos projets de financement et vos systèmes. Vous repartirez avec une vision claire de ce qui est réaliste."
+  },
+  "a11y": {
+    "breadcrumb": "Fil d’Ariane",
+    "onThisPage": "Sur cette page",
+    "loadingPage": "Chargement de la page…",
+    "logoHome": "Vyomoris — accueil",
+    "importantInfo": "Renseignements importants"
+  },
+  "placeholderTitle": "Contenu provisoire — à remplacer par des renseignements vérifiés sur l’entreprise",
+  "disclaimer": "Vyomoris est un cabinet-conseil indépendant, sans lien avec l’Agence du revenu du Canada ni avec aucun organisme gouvernemental de financement. L’information présentée sur ce site est de nature générale, ne constitue pas un avis fiscal, juridique ou financier, et peut évoluer selon les modifications apportées aux programmes. L’admissibilité et les résultats sont déterminés par les autorités compétentes; aucun résultat n’est garanti.",
+  "seo": {
+    "defaultTitle": "Vyomoris — Services-conseils en RS&DE, financement et solutions logicielles",
+    "titleSuffix": "Vyomoris"
+  },
+  "site": {
+    "legalName": "[Dénomination légale de Vyomoris]",
+    "tagline": "Incitatifs fiscaux à la R-D, financement gouvernemental et logiciels sur mesure pour les entreprises canadiennes.",
+    "description": "Vyomoris aide les entreprises canadiennes à préparer des demandes de RS&DE bien documentées, à obtenir du financement gouvernemental pour leurs projets logiciels et à concevoir des logiciels sur mesure adaptés à leur façon de travailler.",
+    "address": "[Adresse], [Ville], [Province] [Code postal], Canada",
+    "hours": "[Lun–ven, 9 h à 17 h HE]",
+    "responseTime": "[un jour ouvrable]",
+    "foundedNote": "[Année de fondation et historique à fournir par Vyomoris]"
+  },
+  "notFound": {
+    "seoTitle": "Page introuvable",
+    "title": "Cette page est introuvable.",
+    "body": "Le lien est peut-être périmé ou la page a été déplacée. Revenez à l’accueil ou dites-nous ce que vous cherchiez."
+  },
+  "services": {
+    "sred": {
+      "name": "Services-conseils en RS&DE",
+      "kind": "Incitatif fiscal fédéral à la R-D",
+      "short": "Repérez la R-D que votre équipe a déjà réalisée, documentez-la correctement et préparez une demande qui résiste à l’examen.",
+      "long": "Le programme de la recherche scientifique et du développement expérimental (RS&DE) est un incitatif fiscal fédéral administré par l’Agence du revenu du Canada. Si votre équipe a résolu des problèmes techniques sans solution connue, une partie de ces travaux et de leurs coûts pourrait être admissible. Nous vous aidons à les repérer, à les documenter et à préparer la demande avec votre comptable.",
+      "points": [
+        "Évaluation de l’admissibilité à la RS&DE",
+        "Repérage des projets de R-D admissibles",
+        "Descriptions techniques et documentation",
+        "Coordination des dépenses et des données financières",
+        "Soutien à la préparation de la demande",
+        "Habitudes de documentation tout au long de l’année"
+      ]
+    },
+    "grants": {
+      "name": "Subventions et financement logiciel",
+      "kind": "Programmes de financement gouvernemental",
+      "short": "Trouvez les programmes gouvernementaux adaptés à votre feuille de route logicielle et déposez des demandes claires, complètes et dans les délais.",
+      "long": "Des programmes fédéraux, provinciaux et régionaux financent l’innovation logicielle, l’embauche et l’adoption de technologies — chacun avec ses propres règles et périodes de dépôt. Nous retenons les programmes qui vous conviennent réellement, vérifions l’admissibilité avant que vous y consacriez du temps et vous aidons à préparer une demande solide.",
+      "points": [
+        "Recherche et présélection de programmes",
+        "Évaluation de l’admissibilité aux subventions",
+        "Financement du logiciel et de l’innovation",
+        "Soutien à la préparation des demandes",
+        "Budgets, plans de travail et documentation",
+        "Soutien à la reddition de comptes après l’approbation"
+      ]
+    },
+    "software": {
+      "name": "Solutions logicielles",
+      "kind": "Logiciels sur mesure et ingénierie",
+      "short": "Applications Web et d’entreprise sur mesure, automatisation et intégrations, conçues selon le fonctionnement réel de votre entreprise.",
+      "long": "Nous concevons, développons et soutenons des logiciels adaptés à vos activités : applications Web pour vos clients, outils internes d’entreprise, flux de travail automatisés et intégrations qui relient vos systèmes. L’architecture d’abord, puis une livraison régulière et visible.",
+      "points": [
+        "Développement de logiciels sur mesure",
+        "Applications Web",
+        "Applications d’entreprise",
+        "Automatisation des processus d’affaires",
+        "Architecture logicielle et intégration",
+        "Transformation numérique"
+      ]
+    }
+  },
+  "readingTime": "{{count}} min de lecture",
+  "categories": {
+    "All": "Tous",
+    "SR&ED": "RS&DE",
+    "Software Funding": "Financement logiciel",
+    "Technology": "Technologie",
+    "Software Development": "Développement logiciel",
+    "Business Innovation": "Innovation d’entreprise"
+  },
+  "validation": {
+    "required": {
+      "name": "Veuillez entrer votre nom.",
+      "email": "Veuillez entrer votre adresse courriel professionnelle.",
+      "company": "Veuillez entrer le nom de votre entreprise.",
+      "message": "Veuillez entrer votre message."
+    },
+    "maxLength": {
+      "name": "Le nom doit comporter au plus {{n}} caractères.",
+      "company": "Le nom de l’entreprise doit comporter au plus {{n}} caractères.",
+      "message": "Votre message doit comporter au plus {{n}} caractères."
+    },
+    "minLength": {
+      "message": "Votre message doit comporter au moins {{n}} caractères."
+    },
+    "email": "Veuillez entrer une adresse courriel valide.",
+    "phone": "Veuillez entrer un numéro de téléphone valide.",
+    "choice": {
+      "service": "Veuillez sélectionner le service qui vous intéresse."
+    },
+    "checked": {
+      "consent": "Veuillez confirmer que nous pouvons communiquer avec vous au sujet de votre demande."
+    }
+  },
+  "errors": {
+    "timeout": "La requête a pris trop de temps. Vérifiez votre connexion et réessayez.",
+    "network": "Impossible de joindre nos serveurs. Vérifiez votre connexion et réessayez.",
+    "rateLimit": "Trop de requêtes. Veuillez patienter un instant et réessayer.",
+    "server": "Un problème est survenu de notre côté. Veuillez réessayer sous peu.",
+    "unexpected": "Une erreur inattendue s’est produite. Veuillez réessayer."
+  }
+}

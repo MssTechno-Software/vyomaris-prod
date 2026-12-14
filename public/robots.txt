@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: replace with the production domain once confirmed
+Sitemap: https://www.vyomoris.com/sitemap.xml

@@ -1,0 +1,30 @@
+{
+  "seo": {
+    "title": "Ressources",
+    "description": "Des articles en langage clair sur la RS&DE, le financement logiciel, la technologie et le développement logiciel, par Vyomoris."
+  },
+  "hero": {
+    "title": "Réflexions sur la R-D, le financement et le logiciel.",
+    "intro": "Des guides pratiques, en langage clair, pour les fondateurs, les responsables des finances et les équipes d’ingénierie.",
+    "note": "Les articles actuels sont des exemples destinés à la révision de la mise en page"
+  },
+  "list": {
+    "aria": "Articles",
+    "filter": "Filtrer par catégorie",
+    "search": "Rechercher des articles",
+    "loadError": "Impossible de charger les articles.",
+    "emptyQuery": "Aucun article ne correspond à « {{query}} » pour l’instant.",
+    "emptyCategory": "Aucun article dans cette catégorie pour l’instant.",
+    "emptyHint": "Essayez une autre catégorie ou un autre terme de recherche.",
+    "showAll": "Afficher tous les articles"
+  },
+  "article": {
+    "notFound": "Article introuvable",
+    "notFoundBody": "Il a peut-être été déplacé ou supprimé.",
+    "back": "Parcourir toutes les ressources",
+    "loadError": "Impossible de charger cet article.",
+    "sample": "Article d’exemple — contenu provisoire, pas encore révisé pour publication",
+    "disclaimer": "Cet article fournit des renseignements généraux et ne constitue pas un avis fiscal, juridique ou financier. Les règles des programmes changent; confirmez les directives en vigueur auprès de l’autorité compétente ou d’un professionnel qualifié.",
+    "more": "Plus sur : {{category}}"
+  }
+}

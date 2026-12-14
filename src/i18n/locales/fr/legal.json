@@ -1,0 +1,45 @@
+{
+  "note": "Ébauche provisoire — à finaliser par un conseiller juridique avant le lancement",
+  "privacy": {
+    "title": "Avis de confidentialité",
+    "sections": [
+      [
+        "Renseignements recueillis",
+        "Lorsque vous soumettez une demande, nous recueillons les renseignements que vous fournissez : nom, courriel professionnel, entreprise, téléphone (facultatif), service qui vous intéresse et message."
+      ],
+      [
+        "Utilisation",
+        "Uniquement pour répondre à votre demande et, le cas échéant, pour vous fournir nos services. [Confirmer les durées de conservation, les fournisseurs de CRM et de courriel, et le lieu d’hébergement des données.]"
+      ],
+      [
+        "Vos droits",
+        "[Décrire les droits d’accès, de rectification et de suppression prévus par les lois canadiennes applicables sur la protection des renseignements personnels (p. ex. la LPRPDE, la Loi 25 au Québec et toute autre loi provinciale), ainsi que la façon de les exercer.]"
+      ],
+      [
+        "Nous joindre",
+        "[Nom et courriel du responsable de la protection des renseignements personnels.]"
+      ]
+    ]
+  },
+  "terms": {
+    "title": "Conditions d’utilisation",
+    "sections": [
+      [
+        "Renseignements généraux seulement",
+        "Le contenu de ce site Web constitue de l’information générale et non un avis fiscal, juridique, comptable ou financier."
+      ],
+      [
+        "Aucune garantie",
+        "L’admissibilité à la RS&DE et aux programmes de financement est déterminée par les autorités compétentes. Vyomoris ne garantit le résultat d’aucune demande, réclamation ou demande de financement."
+      ],
+      [
+        "Indépendance",
+        "Vyomoris n’est affiliée ni à l’Agence du revenu du Canada ni à aucun organisme gouvernemental de financement."
+      ],
+      [
+        "Autres conditions",
+        "[Propriété intellectuelle, limitation de responsabilité, droit applicable et autres conditions à fournir par un conseiller juridique.]"
+      ]
+    ]
+  }
+}

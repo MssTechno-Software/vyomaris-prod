@@ -1,0 +1,323 @@
+{
+  "intro": {
+    "title": "Three services that work better together.",
+    "lead": "Most firms handle tax credits, grants or software. The decisions overlap, so we handle all three — and make sure each one supports the others.",
+    "links": [
+      {
+        "title": "Funding affects your SR&ED claim",
+        "text": "Government assistance can reduce the expenditures you are able to claim. We plan grants and SR&ED together, so one doesn’t quietly undercut the other."
+      },
+      {
+        "title": "Software work can be R&D",
+        "text": "When your developers solve problems with no known solution, that work may qualify. We spot it while the software is being built, not months later."
+      },
+      {
+        "title": "One set of records serves both",
+        "text": "Good project documentation supports a tax claim and a funding application. We help you keep it once and use it twice."
+      }
+    ]
+  },
+  "sred": {
+    "label": "SR&ED Consulting",
+    "title": "Your team’s hardest technical problems may qualify for R&D tax credits.",
+    "lead": "SR&ED is a federal tax incentive for businesses that carry out research and experimental development in Canada. Eligible companies can earn investment tax credits on qualifying salaries, materials and contracts.",
+    "body": "The challenge is rarely the work itself. It is recognising which work qualifies and proving it with evidence. That is where we come in.",
+    "journeyTitle": "From technical problem to documented claim",
+    "cta": "Explore SR&ED consulting"
+  },
+  "funding": {
+    "label": "Software Grants & Funding",
+    "title": "Government funding for the software you plan to build.",
+    "lead": "Programs across Canada fund software development, innovation and technology adoption. We find the ones that genuinely fit your plans and help you apply with confidence.",
+    "groups": [
+      {
+        "title": "Programs",
+        "items": [
+          "Federal, provincial and regional funding",
+          "Software and innovation funding",
+          "Technology adoption and growth"
+        ]
+      },
+      {
+        "title": "Our support",
+        "items": [
+          "Program research and shortlisting",
+          "Eligibility assessment",
+          "Applications and documentation"
+        ]
+      }
+    ],
+    "cta": "Explore funding support"
+  },
+  "why": {
+    "title": "Why businesses choose Vyomoris",
+    "lead": "Funding authorities decide eligibility and outcomes. What we control is the quality, accuracy and clarity of everything you submit, and that is where we focus.",
+    "reasons": [
+      [
+        "We understand the technical work",
+        "Our advisors can follow an engineering conversation. That matters when you need to explain technological uncertainty, or scope a software build properly."
+      ],
+      [
+        "We plan the whole picture",
+        "Tax credits, funding and software decisions affect each other. We look at them together, so a choice in one area doesn’t cause problems in another."
+      ],
+      [
+        "We tell you what won’t work",
+        "If a project is unlikely to qualify, or a program is a poor fit, you will hear it from us early, with the reasons."
+      ],
+      [
+        "We make documentation routine",
+        "We help your team keep the right records during the year, instead of reconstructing them under deadline."
+      ]
+    ]
+  },
+  "industries": {
+    "title": "Industries we serve",
+    "lead": "If your business solves technical problems, our services apply. These are the sectors we focus on.",
+    "link": "How we help each industry"
+  },
+  "hero": {
+    "region": "Vyomoris services",
+    "carousel": "carousel",
+    "slide": "slide",
+    "slideOf": "{{n}} of {{total}}: {{label}}",
+    "show": "Show slide {{n}}: {{label}}",
+    "prev": "Previous slide",
+    "next": "Next slide",
+    "slides": [
+      {
+        "label": "SR&ED Consulting",
+        "title": "Make Your Research & Development Work Harder.",
+        "body": "We help businesses identify qualifying R&D activities and prepare well-supported SR&ED claims, with clear technical narratives and the evidence to back them.",
+        "cta": "Explore SR&ED consulting",
+        "alt": "An R&D experiment log, a code editor and a funding application"
+      },
+      {
+        "label": "Software Grants & Funding",
+        "title": "Find the Right Funding for Your Next Innovation.",
+        "body": "Explore suitable government funding opportunities and get support with eligibility, documentation and applications, from shortlist to submission.",
+        "cta": "Explore funding support",
+        "alt": "A government funding application in progress"
+      },
+      {
+        "label": "Software Solutions",
+        "title": "Build Software That Moves Your Business Forward.",
+        "body": "We design and develop scalable custom software that solves real business problems, from web and enterprise applications to automation and integrations.",
+        "cta": "Explore software solutions",
+        "alt": "A custom business application dashboard"
+      }
+    ]
+  },
+  "software": {
+    "label": "Software Solutions",
+    "title": "Custom software that fits the way your business runs.",
+    "lead": "We design and build web and enterprise applications, automate repetitive work and connect the systems you already rely on. Clear architecture first, then steady delivery you can review every step of the way.",
+    "cta": "Explore software solutions",
+    "caps": [
+      {
+        "t": "Custom software development",
+        "d": "Applications built around your processes, not the other way round."
+      },
+      {
+        "t": "Web applications",
+        "d": "Fast, secure and accessible apps for customers, partners and staff."
+      },
+      {
+        "t": "Enterprise applications",
+        "d": "Internal systems with the permissions, audit trails and data your operations need."
+      },
+      {
+        "t": "Business automation",
+        "d": "Remove manual steps, re-keying and spreadsheet hand-offs."
+      },
+      {
+        "t": "Architecture & integration",
+        "d": "Connect CRM, ERP, finance and data so information flows once."
+      },
+      {
+        "t": "Digital transformation",
+        "d": "Practical roadmaps that modernise systems in sensible stages."
+      }
+    ]
+  },
+  "ivg": {
+    "title": "SR&ED is a tax incentive, not a grant.",
+    "lead": "They are often confused, but they work very differently. Some government funding also reduces what you can claim under SR&ED, which is why we plan the two together.",
+    "link": "Read the full comparison",
+    "caption": "Comparison of SR&ED tax incentives and government grants",
+    "aspect": "Aspect",
+    "colSred": "SR&ED",
+    "colGrants": "Grants",
+    "rows": [
+      [
+        "What it is",
+        "A federal tax incentive administered by the Canada Revenue Agency",
+        "Grant and contribution programs run by federal, provincial and regional bodies"
+      ],
+      [
+        "When you use it",
+        "After the work, for eligible R&D already carried out",
+        "Before or during the work, for a project you propose"
+      ],
+      [
+        "How it’s decided",
+        "By eligibility rules. The CRA may review a claim.",
+        "By program criteria. Often competitive, with set intake windows."
+      ],
+      [
+        "What you submit",
+        "Technical and financial details with your tax return",
+        "An application, then progress reports under an agreement"
+      ]
+    ]
+  },
+  "approach": {
+    "title": "How we work with you",
+    "lead": "The same six steps for every engagement, whether you need an SR&ED claim, a funding application or new software.",
+    "cta": "See our process in detail"
+  },
+  "insights": {
+    "title": "Insights",
+    "lead": "Practical guidance on R&D tax incentives, funding programs and software projects. Current articles are samples.",
+    "all": "All insights",
+    "error": "Insights couldn’t load. Refresh the page to try again."
+  },
+  "platform": {
+    "aria": "Illustration: a custom software platform connecting web applications, enterprise systems, business automation, integrations, data management and custom development",
+    "url": "platform.yourcompany.ca",
+    "release": "Release 2.4",
+    "modules": {
+      "web": "Web Applications",
+      "enterprise": "Enterprise Systems",
+      "automation": "Business Automation",
+      "integrations": "Integrations",
+      "data": "Data Management",
+      "custom": "Custom Development"
+    },
+    "views": {
+      "dashboard": "Dashboard",
+      "workflows": "Workflows",
+      "integrations": "Integrations"
+    },
+    "orders": "Orders",
+    "automated": "Automated",
+    "uptime": "Uptime",
+    "throughput": "Throughput, last 12 weeks",
+    "steps": [
+      "New client intake",
+      "Validate details",
+      "Route for approval",
+      "Sync to ERP"
+    ],
+    "done": "Done",
+    "running": "Running",
+    "queued": "Queued",
+    "rows": [
+      [
+        "CRM",
+        "2,418 records"
+      ],
+      [
+        "ERP",
+        "864 orders"
+      ],
+      [
+        "Accounting",
+        "312 invoices"
+      ],
+      [
+        "Data warehouse",
+        "Nightly sync"
+      ]
+    ]
+  },
+  "journey": {
+    "stage": "Stage {{n}}",
+    "if": "If",
+    "then": "Then",
+    "stages": [
+      {
+        "title": "Technical uncertainty",
+        "text": "A problem your team could not solve with known methods."
+      },
+      {
+        "title": "Hypothesis",
+        "text": "An idea for how the problem might be solved."
+      },
+      {
+        "title": "Experiments",
+        "text": "Prototypes, tests and iterations, including the ones that failed."
+      },
+      {
+        "title": "Evidence",
+        "text": "Notes, commits, test results and time records made along the way."
+      },
+      {
+        "title": "Claim",
+        "text": "Technical narratives and costs, prepared with your accountant."
+      }
+    ]
+  },
+  "roadmap": {
+    "title": "Funding roadmap",
+    "example": "Example year",
+    "quarters": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "caption": "Illustrative only. Real programs, intake windows and eligibility vary and change often.",
+    "rows": [
+      {
+        "lane": "Product R&D",
+        "label": "Innovation program"
+      },
+      {
+        "lane": "Hiring developers",
+        "label": "Wage subsidy"
+      },
+      {
+        "lane": "Technology adoption",
+        "label": "Digital adoption program"
+      },
+      {
+        "lane": "New markets",
+        "label": "Export program"
+      }
+    ]
+  },
+  "art": {
+    "workbench": {
+      "title": "An R&D experiment log, a code editor and a funding application",
+      "desc": "The working documents behind an SR&ED claim, a government funding application and a software build.",
+      "log": "Experiment log",
+      "project": "Project 07, image-matching pipeline",
+      "hypothesis": "Hypothesis",
+      "results": "Results by trial",
+      "application": "Funding application",
+      "section": "Section 4 of 5",
+      "claim": "SR&ED claim file"
+    },
+    "funding": {
+      "title": "A government funding application in progress, with an eligibility checklist and a project budget",
+      "eligibility": "Eligibility",
+      "program": "Innovation program",
+      "application": "Funding application",
+      "summary": "Project summary",
+      "section": "Section 4 of 5",
+      "budget": "Project budget",
+      "costs": "Eligible costs by quarter",
+      "programShare": "Program share",
+      "yourShare": "Your share",
+      "shortlist": "Program shortlist"
+    },
+    "software": {
+      "title": "A custom business application dashboard, its source code and a successful release",
+      "release": "Release 2.4",
+      "live": "Live",
+      "orders": "Orders processed",
+      "platform": "Custom platform"
+    }
+  }
+}

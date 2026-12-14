@@ -1,0 +1,323 @@
+{
+  "intro": {
+    "title": "Trois services qui fonctionnent mieux ensemble.",
+    "lead": "La plupart des cabinets s’occupent soit des crédits d’impôt, soit des subventions, soit du logiciel. Ces décisions se recoupent : nous prenons donc les trois en charge, en veillant à ce que chacun soutienne les autres.",
+    "links": [
+      {
+        "title": "Le financement influe sur votre demande de RS&DE",
+        "text": "L’aide gouvernementale peut réduire les dépenses que vous pouvez réclamer. Nous planifions ensemble subventions et RS&DE, pour que l’un ne nuise pas discrètement à l’autre."
+      },
+      {
+        "title": "Le développement logiciel peut être de la R-D",
+        "text": "Lorsque vos développeurs résolvent des problèmes sans solution connue, ce travail pourrait être admissible. Nous le repérons pendant la conception du logiciel, pas des mois plus tard."
+      },
+      {
+        "title": "Une seule documentation pour les deux",
+        "text": "Une bonne documentation de projet appuie à la fois une demande de crédit d’impôt et une demande de financement. Nous vous aidons à la constituer une fois et à l’utiliser deux fois."
+      }
+    ]
+  },
+  "sred": {
+    "label": "Services-conseils en RS&DE",
+    "title": "Les problèmes techniques les plus ardus de votre équipe pourraient donner droit à des crédits d’impôt pour la R-D.",
+    "lead": "La RS&DE est un incitatif fiscal fédéral destiné aux entreprises qui mènent des activités de recherche et de développement expérimental au Canada. Les entreprises admissibles peuvent obtenir des crédits d’impôt à l’investissement sur les salaires, les matériaux et les contrats admissibles.",
+    "body": "La difficulté tient rarement au travail lui-même, mais à reconnaître les travaux admissibles et à les étayer par des preuves. C’est là que nous intervenons.",
+    "journeyTitle": "Du problème technique à la demande documentée",
+    "cta": "Découvrir nos services en RS&DE"
+  },
+  "funding": {
+    "label": "Subventions et financement logiciel",
+    "title": "Du financement gouvernemental pour les logiciels que vous comptez développer.",
+    "lead": "Partout au Canada, des programmes financent le développement logiciel, l’innovation et l’adoption de technologies. Nous trouvons ceux qui correspondent vraiment à vos projets et vous aidons à présenter une demande en toute confiance.",
+    "groups": [
+      {
+        "title": "Programmes",
+        "items": [
+          "Financement fédéral, provincial et régional",
+          "Financement du logiciel et de l’innovation",
+          "Adoption de technologies et croissance"
+        ]
+      },
+      {
+        "title": "Notre soutien",
+        "items": [
+          "Recherche et présélection de programmes",
+          "Évaluation de l’admissibilité",
+          "Demandes et documentation"
+        ]
+      }
+    ],
+    "cta": "Découvrir le soutien au financement"
+  },
+  "why": {
+    "title": "Pourquoi les entreprises choisissent Vyomoris",
+    "lead": "Les organismes de financement décident de l’admissibilité et des résultats. Ce que nous maîtrisons, c’est la qualité, l’exactitude et la clarté de tout ce que vous soumettez — et c’est là-dessus que nous misons.",
+    "reasons": [
+      [
+        "Nous comprenons le travail technique",
+        "Nos conseillers savent suivre une discussion d’ingénierie. C’est essentiel pour expliquer une incertitude technologique ou bien cadrer un projet logiciel."
+      ],
+      [
+        "Nous considérons l’ensemble",
+        "Crédits d’impôt, financement et décisions logicielles s’influencent mutuellement. Nous les examinons ensemble, pour qu’un choix dans un domaine ne crée pas de problème ailleurs."
+      ],
+      [
+        "Nous vous disons ce qui ne fonctionnera pas",
+        "Si un projet a peu de chances d’être admissible ou qu’un programme vous convient mal, nous vous le dirons tôt, motifs à l’appui."
+      ],
+      [
+        "Nous faisons de la documentation une routine",
+        "Nous aidons votre équipe à tenir les bons dossiers tout au long de l’année, plutôt que de les reconstituer à la dernière minute."
+      ]
+    ]
+  },
+  "industries": {
+    "title": "Secteurs desservis",
+    "lead": "Si votre entreprise résout des problèmes techniques, nos services s’appliquent. Voici les secteurs sur lesquels nous nous concentrons.",
+    "link": "Comment nous aidons chaque secteur"
+  },
+  "hero": {
+    "region": "Services de Vyomoris",
+    "carousel": "carrousel",
+    "slide": "diapositive",
+    "slideOf": "{{n}} sur {{total}} : {{label}}",
+    "show": "Afficher la diapositive {{n}} : {{label}}",
+    "prev": "Diapositive précédente",
+    "next": "Diapositive suivante",
+    "slides": [
+      {
+        "label": "Services-conseils en RS&DE",
+        "title": "Faites fructifier vos travaux de recherche et développement.",
+        "body": "Nous aidons les entreprises à repérer leurs activités de R-D admissibles et à préparer des demandes de RS&DE solides, avec des descriptions techniques claires et les preuves pour les appuyer.",
+        "cta": "Découvrir nos services en RS&DE",
+        "alt": "Un journal d’expériences de R-D, un éditeur de code et une demande de financement"
+      },
+      {
+        "label": "Subventions et financement logiciel",
+        "title": "Trouvez le bon financement pour votre prochaine innovation.",
+        "body": "Explorez les possibilités de financement gouvernemental qui vous conviennent et obtenez du soutien pour l’admissibilité, la documentation et les demandes, de la présélection au dépôt.",
+        "cta": "Découvrir le soutien au financement",
+        "alt": "Une demande de financement gouvernemental en cours"
+      },
+      {
+        "label": "Solutions logicielles",
+        "title": "Créez des logiciels qui font avancer votre entreprise.",
+        "body": "Nous concevons et développons des logiciels sur mesure évolutifs qui résolvent de vrais problèmes d’affaires, des applications Web et d’entreprise jusqu’à l’automatisation et aux intégrations.",
+        "cta": "Découvrir nos solutions logicielles",
+        "alt": "Le tableau de bord d’une application d’affaires sur mesure"
+      }
+    ]
+  },
+  "software": {
+    "label": "Solutions logicielles",
+    "title": "Des logiciels sur mesure adaptés au fonctionnement de votre entreprise.",
+    "lead": "Nous concevons et développons des applications Web et d’entreprise, automatisons les tâches répétitives et relions les systèmes sur lesquels vous comptez déjà. L’architecture d’abord, puis une livraison régulière que vous pouvez suivre à chaque étape.",
+    "cta": "Découvrir nos solutions logicielles",
+    "caps": [
+      {
+        "t": "Développement de logiciels sur mesure",
+        "d": "Des applications conçues autour de vos processus, et non l’inverse."
+      },
+      {
+        "t": "Applications Web",
+        "d": "Des applications rapides, sécurisées et accessibles pour vos clients, partenaires et employés."
+      },
+      {
+        "t": "Applications d’entreprise",
+        "d": "Des systèmes internes dotés des autorisations, pistes de vérification et données dont vos activités ont besoin."
+      },
+      {
+        "t": "Automatisation des processus",
+        "d": "Éliminez les étapes manuelles, les ressaisies et les échanges de tableurs."
+      },
+      {
+        "t": "Architecture et intégration",
+        "d": "Reliez CRM, ERP, finances et données pour que l’information ne circule qu’une fois."
+      },
+      {
+        "t": "Transformation numérique",
+        "d": "Des feuilles de route concrètes pour moderniser vos systèmes par étapes raisonnables."
+      }
+    ]
+  },
+  "ivg": {
+    "title": "La RS&DE est un incitatif fiscal, pas une subvention.",
+    "lead": "On les confond souvent, mais leur fonctionnement est très différent. Certains financements gouvernementaux réduisent aussi le montant que vous pouvez réclamer au titre de la RS&DE : c’est pourquoi nous planifions les deux ensemble.",
+    "link": "Lire la comparaison complète",
+    "caption": "Comparaison entre les incitatifs fiscaux de RS&DE et les subventions gouvernementales",
+    "aspect": "Aspect",
+    "colSred": "RS&DE",
+    "colGrants": "Subventions",
+    "rows": [
+      [
+        "Ce que c’est",
+        "Un incitatif fiscal fédéral administré par l’Agence du revenu du Canada",
+        "Des programmes de subventions et de contributions gérés par des organismes fédéraux, provinciaux et régionaux"
+      ],
+      [
+        "Quand l’utiliser",
+        "Après les travaux, pour de la R-D admissible déjà réalisée",
+        "Avant ou pendant les travaux, pour un projet que vous proposez"
+      ],
+      [
+        "Comment c’est décidé",
+        "Selon des règles d’admissibilité. L’ARC peut examiner une demande.",
+        "Selon les critères du programme. Souvent sur concours, avec des périodes de dépôt fixes."
+      ],
+      [
+        "Ce que vous soumettez",
+        "Des renseignements techniques et financiers avec votre déclaration de revenus",
+        "Une demande, puis des rapports d’étape en vertu d’une entente"
+      ]
+    ]
+  },
+  "approach": {
+    "title": "Notre façon de travailler avec vous",
+    "lead": "Les six mêmes étapes pour chaque mandat, qu’il s’agisse d’une demande de RS&DE, d’une demande de financement ou d’un nouveau logiciel.",
+    "cta": "Voir notre démarche en détail"
+  },
+  "insights": {
+    "title": "Ressources",
+    "lead": "Des conseils pratiques sur les incitatifs fiscaux à la R-D, les programmes de financement et les projets logiciels. Les articles actuels sont des exemples.",
+    "all": "Toutes les ressources",
+    "error": "Impossible de charger les ressources. Actualisez la page pour réessayer."
+  },
+  "platform": {
+    "aria": "Illustration : une plateforme logicielle sur mesure reliant applications Web, systèmes d’entreprise, automatisation des processus, intégrations, gestion des données et développement sur mesure",
+    "url": "plateforme.votreentreprise.ca",
+    "release": "Version 2.4",
+    "modules": {
+      "web": "Applications Web",
+      "enterprise": "Systèmes d’entreprise",
+      "automation": "Automatisation",
+      "integrations": "Intégrations",
+      "data": "Gestion des données",
+      "custom": "Développement sur mesure"
+    },
+    "views": {
+      "dashboard": "Tableau de bord",
+      "workflows": "Flux",
+      "integrations": "Intégrations"
+    },
+    "orders": "Commandes",
+    "automated": "Automatisé",
+    "uptime": "Disponibilité",
+    "throughput": "Débit, 12 dernières semaines",
+    "steps": [
+      "Accueil d’un nouveau client",
+      "Validation des données",
+      "Envoi pour approbation",
+      "Synchro avec l’ERP"
+    ],
+    "done": "Terminé",
+    "running": "En cours",
+    "queued": "En attente",
+    "rows": [
+      [
+        "CRM",
+        "2 418 fiches"
+      ],
+      [
+        "ERP",
+        "864 commandes"
+      ],
+      [
+        "Comptabilité",
+        "312 factures"
+      ],
+      [
+        "Entrepôt de données",
+        "Synchro nocturne"
+      ]
+    ]
+  },
+  "journey": {
+    "stage": "Étape {{n}}",
+    "if": "Si",
+    "then": "Alors",
+    "stages": [
+      {
+        "title": "Incertitude technologique",
+        "text": "Un problème que votre équipe ne pouvait résoudre avec les méthodes connues."
+      },
+      {
+        "title": "Hypothèse",
+        "text": "Une idée de la façon dont le problème pourrait être résolu."
+      },
+      {
+        "title": "Expériences",
+        "text": "Prototypes, essais et itérations, y compris ceux qui ont échoué."
+      },
+      {
+        "title": "Preuves",
+        "text": "Notes, validations de code, résultats d’essais et relevés de temps consignés au fil du travail."
+      },
+      {
+        "title": "Demande",
+        "text": "Descriptions techniques et coûts, préparés avec votre comptable."
+      }
+    ]
+  },
+  "roadmap": {
+    "title": "Feuille de route du financement",
+    "example": "Année type",
+    "quarters": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "caption": "À titre indicatif seulement. Les programmes, périodes de dépôt et critères d’admissibilité réels varient et changent souvent.",
+    "rows": [
+      {
+        "lane": "R-D de produit",
+        "label": "Programme d’innovation"
+      },
+      {
+        "lane": "Embauche de développeurs",
+        "label": "Subvention salariale"
+      },
+      {
+        "lane": "Adoption technologique",
+        "label": "Adoption numérique"
+      },
+      {
+        "lane": "Nouveaux marchés",
+        "label": "Programme d’exportation"
+      }
+    ]
+  },
+  "art": {
+    "workbench": {
+      "title": "Un journal d’expériences de R-D, un éditeur de code et une demande de financement",
+      "desc": "Les documents de travail derrière une demande de RS&DE, une demande de financement gouvernemental et un projet logiciel.",
+      "log": "Journal d’expériences",
+      "project": "Projet 07, appariement d’images",
+      "hypothesis": "Hypothèse",
+      "results": "Résultats par essai",
+      "application": "Demande de financement",
+      "section": "Section 4 sur 5",
+      "claim": "Dossier de RS&DE"
+    },
+    "funding": {
+      "title": "Une demande de financement gouvernemental en cours, avec une liste de vérification de l’admissibilité et un budget de projet",
+      "eligibility": "Admissibilité",
+      "program": "Programme d’innovation",
+      "application": "Demande de financement",
+      "summary": "Résumé du projet",
+      "section": "Section 4 sur 5",
+      "budget": "Budget du projet",
+      "costs": "Coûts admissibles par trimestre",
+      "programShare": "Part du programme",
+      "yourShare": "Votre part",
+      "shortlist": "Programmes retenus"
+    },
+    "software": {
+      "title": "Le tableau de bord d’une application d’affaires sur mesure, son code source et une mise en production réussie",
+      "release": "Version 2.4",
+      "live": "En ligne",
+      "orders": "Commandes traitées",
+      "platform": "Plateforme sur mesure"
+    }
+  }
+}

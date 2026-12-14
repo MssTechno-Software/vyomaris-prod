@@ -1,0 +1,45 @@
+{
+  "note": "Draft placeholder — to be finalised by legal counsel before launch",
+  "privacy": {
+    "title": "Privacy notice",
+    "sections": [
+      [
+        "What we collect",
+        "When you submit an enquiry we collect the details you provide: name, business email, company, phone (optional), the service you are interested in and your message."
+      ],
+      [
+        "How we use it",
+        "Only to respond to your enquiry and, where relevant, to provide our services. [Confirm retention periods, CRM and email providers, and data location.]"
+      ],
+      [
+        "Your rights",
+        "[Describe access, correction and deletion rights under applicable Canadian privacy law (e.g. PIPEDA and any provincial legislation), and how to exercise them.]"
+      ],
+      [
+        "Contact",
+        "[Privacy officer name and contact email.]"
+      ]
+    ]
+  },
+  "terms": {
+    "title": "Terms of use",
+    "sections": [
+      [
+        "General information only",
+        "Content on this website is general information and is not tax, legal, accounting or financial advice."
+      ],
+      [
+        "No guarantees",
+        "Eligibility for SR&ED and funding programs is determined by the relevant authorities. Vyomoris does not guarantee any claim, application or funding outcome."
+      ],
+      [
+        "Independence",
+        "Vyomoris is not affiliated with the Canada Revenue Agency or any government funding body."
+      ],
+      [
+        "Further terms",
+        "[Intellectual property, limitation of liability, governing law and other terms to be provided by legal counsel.]"
+      ]
+    ]
+  }
+}

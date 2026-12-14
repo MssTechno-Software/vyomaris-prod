@@ -1,0 +1,79 @@
+{
+  "steps": [
+    {
+      "title": "Découvrir",
+      "summary": "Une première conversation sur votre entreprise, vos projets et vos objectifs.",
+      "detail": [
+        "Consultation initiale",
+        "Survol de l’entreprise et des projets",
+        "Objectifs, échéanciers et contraintes"
+      ],
+      "outcome": "Une compréhension commune des domaines où nous pouvons vous aider."
+    },
+    {
+      "title": "Comprendre",
+      "summary": "Nous approfondissons vos travaux techniques, votre situation financière et vos systèmes existants.",
+      "detail": [
+        "Entrevues techniques avec votre équipe",
+        "Examen de la documentation existante",
+        "Contexte financier et technologique"
+      ],
+      "outcome": "Un portrait clair de vos travaux et de vos preuves."
+    },
+    {
+      "title": "Évaluer",
+      "summary": "Nous évaluons en toute franchise le potentiel RS&DE, l’admissibilité au financement ou vos besoins logiciels.",
+      "detail": [
+        "Évaluation de l’admissibilité et de la pertinence",
+        "Repérage des risques et des lacunes",
+        "Recommandation franche : on y va ou non"
+      ],
+      "outcome": "Une vision réaliste, fondée sur les faits."
+    },
+    {
+      "title": "Planifier",
+      "summary": "Nous convenons d’un plan : portée, responsabilités, documentation et jalons.",
+      "detail": [
+        "Feuille de route priorisée",
+        "Plan de documentation",
+        "Rôles et échéancier définis"
+      ],
+      "outcome": "Un plan concret que chacun peut appliquer."
+    },
+    {
+      "title": "Réaliser",
+      "summary": "Nous préparons la documentation, appuyons vos demandes ou développons votre logiciel.",
+      "detail": [
+        "Soutien à la préparation des demandes et des réclamations",
+        "Conception et livraison du logiciel",
+        "Suivis réguliers de l’avancement"
+      ],
+      "outcome": "Des demandes bien étayées et un logiciel fonctionnel."
+    },
+    {
+      "title": "Accompagner et croître",
+      "summary": "Nous restons à vos côtés pour les examens, les questions de suivi et le prochain cycle.",
+      "detail": [
+        "Soutien lors des examens et des suivis",
+        "Bonnes pratiques de documentation toute l’année",
+        "Soutien logiciel continu"
+      ],
+      "outcome": "Un partenaire à long terme, pas une transaction ponctuelle."
+    }
+  ],
+  "seo": {
+    "title": "Notre processus",
+    "description": "La méthode Vyomoris : découvrir, comprendre, évaluer, planifier, réaliser, puis accompagner et croître."
+  },
+  "hero": {
+    "title": "Un processus clair en six étapes pour chaque mandat.",
+    "intro": "Qu’il s’agisse d’une demande RS&DE, d’une demande de financement ou d’un nouveau logiciel, notre façon de travailler reste la même. Vous savez toujours ce qui s’en vient, ce dont nous avons besoin de vous et ce que vous recevrez."
+  },
+  "aria": "Étapes du processus",
+  "stepOf": "Étape {{n}} sur {{total}}",
+  "receive": "Vous recevez : ",
+  "cta": {
+    "title": "Commencez par la première étape.",
+    "intro": "Lors d’une première conversation, nous écoutons, posons des questions et vous disons franchement si nous pouvons vous aider."
+  }
+}

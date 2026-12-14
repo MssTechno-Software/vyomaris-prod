@@ -1,0 +1,30 @@
+{
+  "seo": {
+    "title": "Insights",
+    "description": "Plain-language articles on SR&ED, software funding, technology and software development from Vyomoris."
+  },
+  "hero": {
+    "title": "Insights on R&D, funding and software.",
+    "intro": "Practical, plain-language guides for founders, finance leads and engineering teams.",
+    "note": "Current articles are sample content for layout review"
+  },
+  "list": {
+    "aria": "Articles",
+    "filter": "Filter by category",
+    "search": "Search articles",
+    "loadError": "Articles couldn’t load.",
+    "emptyQuery": "No articles match “{{query}}” yet.",
+    "emptyCategory": "No articles match this category yet.",
+    "emptyHint": "Try another category or search term.",
+    "showAll": "Show all articles"
+  },
+  "article": {
+    "notFound": "Article not found",
+    "notFoundBody": "It may have moved or been removed.",
+    "back": "Browse all insights",
+    "loadError": "This article couldn’t load.",
+    "sample": "Sample article — placeholder content, not yet reviewed for publication",
+    "disclaimer": "This article is general information, not tax, legal or financial advice. Program rules change; confirm current guidance with the relevant authority or a qualified professional.",
+    "more": "More on {{category}}"
+  }
+}

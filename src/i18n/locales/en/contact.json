@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Contact us",
+    "description": "Contact Vyomoris about SR&ED consulting, software funding or software solutions. Tell us about your project and we’ll respond."
+  },
+  "titleConsult": "Book a consultation.",
+  "title": "Tell us about your project.",
+  "lead": {
+    "before": "Share a little about your work and what you’re looking for. We’ll reply within ",
+    "after": " to arrange a conversation."
+  },
+  "nextTitle": "What happens next",
+  "next": [
+    "We read your enquiry and route it to the right advisor.",
+    "We contact you to arrange a short introductory call.",
+    "You get a straight answer on whether — and how — we can help."
+  ],
+  "unsure": {
+    "label": "Not sure yet",
+    "hint": "Help me work it out"
+  },
+  "success": {
+    "title": "Enquiry sent",
+    "body": "Thanks, {{name}}. We’ll be in touch at {{email}}.",
+    "reference": "Reference:",
+    "demo": "Demo mode: no backend is connected, so this enquiry was not sent or stored.",
+    "another": "Send another enquiry",
+    "read": "Read our insights"
+  },
+  "form": {
+    "title": "Enquiry form",
+    "notSent": "Your enquiry wasn’t sent.",
+    "stillHere": "Your details are still here.",
+    "service": "What can we help with?",
+    "name": "Full name",
+    "company": "Company",
+    "email": "Business email",
+    "freeMail": "A company email helps us respond faster, but this is fine too.",
+    "phone": "Phone",
+    "optional": "Optional",
+    "message": "How can we help?",
+    "messageHint": "For example: the projects you’re working on, funding you’re considering, or what you need built.",
+    "consent": "I agree that Vyomoris may contact me about this enquiry, as described in the <privacy>privacy notice</privacy>.",
+    "sending": "Sending enquiry…",
+    "retry": "Try sending again",
+    "send": "Send enquiry",
+    "demo": "Demo mode: this form isn’t connected to a backend yet, so submissions are simulated.",
+    "attention_one": "{{count}} field needs attention.",
+    "attention_other": "{{count}} fields need attention."
+  }
+}

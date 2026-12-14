@@ -1,0 +1,79 @@
+{
+  "steps": [
+    {
+      "title": "Discover",
+      "summary": "An initial conversation about your business, your projects and what you want to achieve.",
+      "detail": [
+        "Introductory consultation",
+        "Business and project overview",
+        "Goals, timelines and constraints"
+      ],
+      "outcome": "A shared understanding of where we may help."
+    },
+    {
+      "title": "Understand",
+      "summary": "We go deeper into your technical work, financial picture and existing systems.",
+      "detail": [
+        "Technical interviews with your team",
+        "Review of existing documentation",
+        "Financial and systems context"
+      ],
+      "outcome": "A clear picture of your work and your evidence."
+    },
+    {
+      "title": "Assess",
+      "summary": "We evaluate SR&ED potential, funding fit or software requirements — candidly.",
+      "detail": [
+        "Eligibility and fit assessment",
+        "Risk and gap identification",
+        "Honest go / no-go guidance"
+      ],
+      "outcome": "An evidence-based view of what is realistic."
+    },
+    {
+      "title": "Strategize",
+      "summary": "We agree a plan: scope, responsibilities, documentation and milestones.",
+      "detail": [
+        "Prioritised roadmap",
+        "Documentation plan",
+        "Defined roles and timeline"
+      ],
+      "outcome": "A practical plan everyone can act on."
+    },
+    {
+      "title": "Execute",
+      "summary": "We prepare documentation, support applications or build your software.",
+      "detail": [
+        "Claim and application preparation support",
+        "Software design and delivery",
+        "Regular progress check-ins"
+      ],
+      "outcome": "Well-supported submissions and working software."
+    },
+    {
+      "title": "Support & Grow",
+      "summary": "We stay alongside you for reviews, follow-up questions and the next cycle.",
+      "detail": [
+        "Support during reviews and follow-ups",
+        "Year-round documentation habits",
+        "Ongoing software support"
+      ],
+      "outcome": "A long-term partner, not a one-off transaction."
+    }
+  ],
+  "seo": {
+    "title": "Our process",
+    "description": "How Vyomoris works: discover, understand, assess, strategize, execute, and support and grow."
+  },
+  "hero": {
+    "title": "A clear, six-step process for every engagement.",
+    "intro": "Whether you need an SR&ED claim, a funding application or new software, the way we work is the same. You’ll always know what happens next, what we need from you, and what you’ll receive."
+  },
+  "aria": "Process steps",
+  "stepOf": "Step {{n}} of {{total}}",
+  "receive": "You receive: ",
+  "cta": {
+    "title": "Start with step one.",
+    "intro": "In a first conversation we listen, ask questions, and tell you plainly whether we can help."
+  }
+}

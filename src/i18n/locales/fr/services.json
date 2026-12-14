@@ -1,0 +1,708 @@
+{
+  "overview": {
+    "seo": {
+      "title": "Services",
+      "description": "Services-conseils en RS&DE, subventions logicielles et soutien au financement gouvernemental, et développement de logiciels sur mesure par Vyomoris."
+    },
+    "hero": {
+      "title": "Demandes RS&DE, financement gouvernemental et logiciels sur mesure.",
+      "intro": "Faites appel à nous pour un seul service ou pour les trois. Lorsqu’ils se recoupent — une subvention qui modifie votre demande RS&DE, ou un développement logiciel qui constitue lui-même de la R-D —, nous les planifions ensemble."
+    },
+    "bestFor": {
+      "sred": "Les entreprises canadiennes ayant mené des travaux techniques dont le résultat, ou la façon d’y parvenir, était réellement incertain.",
+      "grants": "Les entreprises qui prévoient du développement logiciel, de l’embauche technique ou l’adoption de technologies en phase avec les objectifs d’un programme public.",
+      "software": "Les organisations qui ont besoin de logiciels sur mesure, d’intégration de systèmes ou d’automatisation bien conçus et soutenus à long terme."
+    },
+    "bestLabel": "Idéal pour : ",
+    "explore": "Découvrir : {{name}}",
+    "included": "Ce qui est inclus",
+    "details": "Tous les détails du service"
+  },
+  "sred": {
+    "seo": {
+      "title": "Services-conseils en RS&DE",
+      "description": "Soutien au programme d’encouragements fiscaux pour la RS&DE : évaluation de l’admissibilité, repérage des travaux de R-D, documentation technique et soutien à la préparation des demandes."
+    },
+    "crumb": "Services-conseils en RS&DE",
+    "hero": {
+      "label": "Incitatif fiscal fédéral à la R-D",
+      "title": "Repérez, documentez et réclamez la R-D que votre équipe a déjà réalisée.",
+      "intro": "Le programme de recherche scientifique et de développement expérimental accorde des crédits d’impôt à l’investissement pour les travaux de R-D admissibles réalisés au Canada. Nous évaluons lesquels de vos projets pourraient être admissibles, constituons la documentation technique et vous accompagnons du début jusqu’à la production de la demande.",
+      "request": "Demander une évaluation RS&DE",
+      "questions": "Questions fréquentes"
+    },
+    "toc": {
+      "what": "Qu’est-ce que la RS&DE?",
+      "who": "Qui peut être admissible",
+      "activities": "Activités admissibles",
+      "benefits": "Avantages possibles",
+      "assessment": "Notre processus d’évaluation",
+      "documentation": "Soutien à la documentation",
+      "faq": "Questions"
+    },
+    "what": {
+      "title": "Qu’est-ce que la RS&DE?",
+      "intro": "La RS&DE est un programme fédéral d’encouragements fiscaux administré par l’Agence du revenu du Canada (ARC). Il incite les entreprises de toutes tailles et de tous les secteurs à mener des activités de recherche et de développement au Canada.",
+      "lead": "Pour déterminer si des travaux sont admissibles, l’ARC se pose généralement trois questions :",
+      "criteria": [
+        [
+          "Incertitude scientifique ou technologique",
+          "Selon les connaissances généralement accessibles, était-il impossible de savoir si un objectif pouvait être atteint, ou comment l’atteindre?"
+        ],
+        [
+          "Investigation systématique",
+          "Les travaux ont-ils procédé par hypothèses, expérimentation ou analyse, puis évaluation des résultats?"
+        ],
+        [
+          "Avancement",
+          "Les travaux visaient-ils à produire de nouvelles connaissances qui font progresser la compréhension de la science ou de la technologie sous-jacente?"
+        ]
+      ]
+    },
+    "who": {
+      "title": "Qui peut être admissible",
+      "intro": "L’admissibilité dépend des travaux, et non de votre secteur. Les demandeurs peuvent notamment être :",
+      "items": [
+        "Des sociétés privées sous contrôle canadien (SPCC)",
+        "D’autres sociétés exerçant leurs activités au Canada",
+        "Des particuliers et des entreprises individuelles",
+        "Des sociétés de personnes et certaines fiducies"
+      ],
+      "note": "Des entreprises des secteurs du logiciel, de la fabrication, des sciences de la vie, de l’ingénierie, de l’agriculture et de nombreux autres domaines présentent des demandes. Ce qui compte, c’est d’avoir tenté de résoudre une véritable incertitude scientifique ou technologique."
+    },
+    "activities": {
+      "title": "Activités de R-D admissibles",
+      "may": "Peuvent être admissibles",
+      "excludedTitle": "Généralement exclues",
+      "eligible": [
+        "Le développement expérimental visant à créer ou à améliorer des matériaux, des dispositifs, des produits ou des procédés",
+        "La recherche appliquée en vue d’une application pratique précise",
+        "La recherche fondamentale visant à faire progresser les connaissances scientifiques",
+        "Les travaux de soutien — ingénierie, programmation, essais ou collecte de données — lorsqu’ils appuient directement les activités ci-dessus"
+      ],
+      "excluded": [
+        "L’étude de marché ou la promotion des ventes",
+        "Le contrôle de la qualité ou les essais courants",
+        "La recherche en sciences sociales ou en sciences humaines",
+        "La production commerciale et la collecte de données courante",
+        "Les modifications de style",
+        "La prospection ou le forage de minéraux, de pétrole ou de gaz naturel"
+      ]
+    },
+    "benefits": {
+      "title": "Avantages possibles",
+      "intro": "Si les travaux et les dépenses sont admissibles, les demandeurs peuvent obtenir des crédits d’impôt à l’investissement (CII) sur les coûts admissibles, comme certains salaires, matériaux et contrats.",
+      "items": [
+        [
+          "Sociétés privées sous contrôle canadien",
+          "Les SPCC admissibles peuvent obtenir un crédit bonifié et remboursable sur les dépenses admissibles, jusqu’à concurrence d’une limite annuelle."
+        ],
+        [
+          "Autres demandeurs",
+          "Obtiennent généralement un crédit non remboursable à un taux moins élevé, qui peut réduire l’impôt à payer et être reporté sur des années antérieures ou futures."
+        ],
+        [
+          "Crédits provinciaux et territoriaux",
+          "De nombreuses provinces et de nombreux territoires offrent leurs propres crédits d’impôt à la R-D en plus du programme fédéral."
+        ]
+      ],
+      "note": "Les taux, les plafonds de dépenses et les règles d’admissibilité sont prévus par la loi et évoluent avec le temps. Nous vérifions les directives en vigueur de l’ARC pour chaque demande plutôt que de citer des chiffres ici."
+    },
+    "assessment": {
+      "title": "Notre processus d’évaluation",
+      "steps": [
+        [
+          "Examen préliminaire",
+          "Une courte conversation sur vos projets, votre équipe et la période visée."
+        ],
+        [
+          "Entrevues techniques",
+          "Nous discutons avec les personnes qui ont réalisé les travaux pour comprendre les incertitudes, les approches et les résultats."
+        ],
+        [
+          "Évaluation de l’admissibilité",
+          "Nous déterminons quels projets pourraient satisfaire aux critères — et expliquons lesquels ne le sont probablement pas, et pourquoi."
+        ],
+        [
+          "Examen des preuves",
+          "Nous examinons vos dossiers existants et relevons les lacunes à combler."
+        ],
+        [
+          "Soutien à la demande",
+          "Nous aidons à rédiger les descriptions techniques et coordonnons les renseignements financiers avec votre comptable."
+        ],
+        [
+          "Suivi",
+          "Si l’ARC pose des questions sur une demande, nous vous aidons à préparer des renseignements clairs et bien organisés."
+        ]
+      ]
+    },
+    "documentation": {
+      "title": "Soutien à la documentation",
+      "intro": "Des dossiers constitués pendant les travaux sont bien plus solides que des reconstitutions faites des mois plus tard. Nous vous aidons à adopter des habitudes adaptées à la façon dont votre équipe travaille déjà.",
+      "records": [
+        [
+          "Planification de projet",
+          "Objectifs, hypothèses, documents de conception et spécifications techniques"
+        ],
+        [
+          "Preuves d’avancement",
+          "Cahiers de laboratoire, billets, commits, résultats d’essais, prototypes et notes de réunion"
+        ],
+        [
+          "Résultats",
+          "Les résultats — y compris les échecs — et les leçons tirées"
+        ],
+        [
+          "Feuilles de temps",
+          "Qui a travaillé sur quel projet, et pendant combien de temps"
+        ],
+        [
+          "Coûts",
+          "Salaires, matériaux, contrats et autres dépenses du projet"
+        ]
+      ]
+    },
+    "faq": {
+      "title": "Questions sur la RS&DE",
+      "items": [
+        {
+          "q": "La RS&DE est-elle une subvention?",
+          "a": "Non. La RS&DE est un incitatif fiscal fédéral. Elle se réclame dans votre déclaration de revenus pour des travaux admissibles déjà réalisés et peut donner lieu à des crédits d’impôt à l’investissement. Les subventions sont des programmes distincts auxquels on présente une demande, habituellement avant le début d’un projet."
+        },
+        {
+          "q": "Le développement logiciel est-il admissible?",
+          "a": "Il peut l’être. Les travaux logiciels peuvent être admissibles lorsqu’ils tentent de résoudre une incertitude technologique au moyen d’une investigation systématique. Le développement courant faisant appel à des techniques établies n’est généralement pas admissible, même s’il est complexe ou difficile."
+        },
+        {
+          "q": "Les projets infructueux peuvent-ils être admissibles?",
+          "a": "Oui. L’admissibilité dépend de la nature des travaux, et non de leur réussite. Les expériences ratées constituent souvent une preuve solide d’une véritable incertitude."
+        },
+        {
+          "q": "Y a-t-il une date limite?",
+          "a": "Oui. Selon les règles actuelles de l’ARC, le formulaire prescrit doit généralement être produit au plus tard 12 mois après la date d’échéance de production de la déclaration de revenus de l’année au cours de laquelle les dépenses ont été engagées. Passé ce délai, la demande pour cette année est généralement perdue. Confirmez les échéances en vigueur auprès de l’ARC ou de votre comptable."
+        },
+        {
+          "q": "Pouvez-vous garantir le résultat d’une demande?",
+          "a": "Non. C’est l’ARC qui détermine l’admissibilité, et elle peut examiner toute demande. Nous nous concentrons sur ce qui peut être maîtrisé : une demande exacte, claire et bien étayée."
+        },
+        {
+          "q": "Comment vos honoraires sont-ils structurés?",
+          "a": "[Modèle d’honoraires à confirmer par Vyomoris — p. ex. forfait, taux horaire ou autre. Toute entente à pourcentage doit être décrite de façon transparente.]"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Découvrez si vos travaux pourraient être admissibles.",
+      "secondary": "Lire nos articles sur la RS&DE"
+    },
+    "loop": {
+      "title": "Le cycle de l’investigation systématique",
+      "desc": "L’incertitude technologique mène à une hypothèse, puis à des expériences, à une analyse et à un avancement des connaissances.",
+      "center": [
+        "Investigation",
+        "systématique"
+      ],
+      "nodes": [
+        "Incertitude",
+        "Hypothèse",
+        "Expérience",
+        "Analyse",
+        "Avancement"
+      ]
+    }
+  },
+  "grants": {
+    "seo": {
+      "title": "Subventions et financement logiciel",
+      "description": "Conseils sur les subventions gouvernementales et les programmes de financement pour le développement logiciel et l’innovation technologique : repérage des programmes, évaluation de l’admissibilité et soutien aux demandes."
+    },
+    "crumb": "Subventions et financement logiciel",
+    "hero": {
+      "label": "Programmes de financement gouvernemental",
+      "title": "Trouvez les programmes gouvernementaux adaptés à votre feuille de route logicielle.",
+      "intro": "Le financement du développement logiciel, de l’embauche technique et de l’adoption de technologies est réparti entre des programmes fédéraux, provinciaux et régionaux, chacun ayant ses propres critères et périodes de réception des demandes. Nous repérons ceux qui vous conviennent, confirmons l’admissibilité dès le départ et vous aidons à préparer une demande complète.",
+      "discuss": "Discuter des options de financement"
+    },
+    "toc": {
+      "intro": "À propos des subventions logicielles",
+      "categories": "Catégories de financement",
+      "eligibility": "Admissibilité",
+      "support": "Notre soutien",
+      "documents": "Documentation",
+      "process": "Processus de demande",
+      "faq": "Questions"
+    },
+    "intro": {
+      "title": "À propos des subventions logicielles",
+      "intro": "Les programmes de subventions et de contributions assument une partie du coût d’un projet qui sert un objectif public — innovation, emplois, productivité ou exportations. Il faut présenter une demande, le processus est généralement concurrentiel et il s’accompagne d’ententes et de rapports.",
+      "body": "Pour les entreprises de logiciels, les programmes pertinents peuvent soutenir la R-D de produits, l’embauche de développeurs, l’adoption de nouvelles technologies ou l’expansion vers de nouveaux marchés. La bonne combinaison dépend de votre stade de croissance, de votre emplacement et de vos projets."
+    },
+    "categories": {
+      "title": "Catégories de financement",
+      "intro": "Les exemples sont fournis à titre indicatif seulement. La disponibilité des programmes, les critères et les périodes de réception changent souvent.",
+      "items": [
+        [
+          "Financement de l’innovation et de la R-D",
+          "Soutien au développement de technologies, de produits et de procédés nouveaux ou améliorés.",
+          "Par exemple, le Programme d’aide à la recherche industrielle du Conseil national de recherches du Canada (PARI CNRC) offre des services-conseils et peut accorder du financement aux PME innovantes admissibles."
+        ],
+        [
+          "Embauche et talents",
+          "Subventions salariales et programmes de stages qui compensent le coût de l’ajout de talents techniques.",
+          "Par exemple, les programmes de stages d’apprentissage en milieu de travail et de stages de recherche."
+        ],
+        [
+          "Adoption du numérique et productivité",
+          "Programmes qui aident les entreprises à adopter des technologies, à automatiser et à moderniser leurs activités.",
+          "Souvent offerts aux paliers fédéral et provincial, avec des périodes de réception variables."
+        ],
+        [
+          "Exportation et expansion de marché",
+          "Financement des activités qui amènent un produit vers de nouveaux marchés internationaux.",
+          "Par exemple, les programmes CanExport pour les PME admissibles."
+        ],
+        [
+          "Développement régional",
+          "Les agences de développement régional soutiennent la croissance et l’innovation dans leur région.",
+          "L’admissibilité dépend généralement de l’endroit où votre entreprise exerce ses activités."
+        ],
+        [
+          "Programmes provinciaux d’innovation",
+          "Subventions, prêts et bons propres à chaque province pour les projets technologiques.",
+          "Les critères varient beaucoup d’une province à l’autre."
+        ]
+      ]
+    },
+    "eligibility": {
+      "title": "Critères d’admissibilité à considérer",
+      "items": [
+        [
+          "Profil de l’entreprise",
+          "La constitution, l’emplacement, la taille, les revenus et la propriété sont des critères courants."
+        ],
+        [
+          "Adéquation du projet",
+          "Le projet doit correspondre aux objectifs du programme — innovation, embauche, adoption ou exportation."
+        ],
+        [
+          "Moment de la demande",
+          "Bien des programmes ne couvrent pas les coûts engagés avant l’approbation. Présentez votre demande avant de dépenser."
+        ],
+        [
+          "Partage des coûts",
+          "La plupart des programmes financent une partie des coûts; vous devrez généralement assumer le reste."
+        ],
+        [
+          "Cumul",
+          "Des limites s’appliquent souvent au cumul de l’aide publique — et les subventions peuvent réduire les dépenses admissibles à la RS&DE."
+        ],
+        [
+          "Capacité de rendre des comptes",
+          "Les projets financés exigent habituellement des réclamations, des rapports d’étape et des registres financiers."
+        ]
+      ]
+    },
+    "support": {
+      "title": "Notre soutien aux demandes",
+      "items": [
+        "Recherche et présélection de programmes",
+        "Évaluation de l’admissibilité aux subventions",
+        "Structure du récit de projet et du plan de travail",
+        "Préparation du budget et du partage des coûts",
+        "Révision de la demande avant le dépôt",
+        "Organisation des rapports et des réclamations en cas d’approbation"
+      ],
+      "note": "C’est vous qui déposez les demandes, par les canaux officiels de chaque programme."
+    },
+    "documents": {
+      "title": "Documents généralement requis",
+      "items": [
+        "Documents constitutifs et d’enregistrement",
+        "États financiers récents",
+        "Description et objectifs du projet",
+        "Plan de travail avec jalons",
+        "Budget, soumissions et ventilation des coûts",
+        "Profils et rôles de l’équipe",
+        "Approche technique et innovation",
+        "Plan de commercialisation ou de mise en marché"
+      ]
+    },
+    "process": {
+      "title": "Le processus de demande",
+      "intro": "Sélectionnez une étape pour voir qui fait quoi."
+    },
+    "faq": {
+      "title": "Questions sur le financement",
+      "items": [
+        {
+          "q": "En quoi une subvention diffère-t-elle de la RS&DE?",
+          "a": "Une subvention ou une contribution se demande, habituellement avant le projet, et elle est généralement concurrentielle et discrétionnaire. La RS&DE est un incitatif fiscal réclamé une fois les travaux admissibles réalisés. L’aide gouvernementale peut réduire les dépenses que vous pouvez réclamer au titre de la RS&DE; il convient donc de planifier les deux ensemble."
+        },
+        {
+          "q": "Pouvez-vous garantir l’approbation de notre demande?",
+          "a": "Non. Les décisions de financement relèvent uniquement du programme. Nous vous aidons à préparer une demande claire, complète et bien argumentée."
+        },
+        {
+          "q": "Vyomoris est-elle affiliée à un programme de financement?",
+          "a": "Non. Vyomoris est indépendante; elle n’est affiliée à aucun ministère ni organisme de financement et n’agit pas en leur nom."
+        },
+        {
+          "q": "Les subventions doivent-elles être remboursées?",
+          "a": "Cela dépend du programme. Certains accordent des contributions non remboursables; d’autres sont conditionnellement remboursables ou prennent la forme de prêts. Nous passons les modalités en revue avec vous avant le dépôt."
+        },
+        {
+          "q": "Combien de temps le processus prend-il?",
+          "a": "Les délais varient selon le programme et la période de réception, de quelques semaines à plusieurs mois. Les sites Web des programmes publient leurs normes de service lorsqu’elles sont disponibles."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Voyez quels programmes pourraient convenir à vos projets.",
+      "secondary": "Services-conseils en RS&DE"
+    },
+    "path": {
+      "aria": "Étapes de la demande de financement",
+      "stageOf": "Étape {{n}} sur {{total}}",
+      "yourRole": "Votre rôle",
+      "stages": [
+        {
+          "title": "Repérage des programmes",
+          "body": "Nous comparons les programmes fédéraux, provinciaux et régionaux à votre feuille de route, à votre stade de croissance et à votre emplacement — et écartons rapidement ceux qui ne conviennent pas.",
+          "you": "Présenter votre feuille de route et vos objectifs",
+          "us": "Liste restreinte de programmes pertinents"
+        },
+        {
+          "title": "Évaluation de l’adéquation",
+          "body": "Nous examinons les critères, les périodes de réception, les attentes en matière de partage des coûts et les obligations de reddition de comptes de chaque programme présélectionné.",
+          "you": "Répondre aux questions d’admissibilité",
+          "us": "Évaluation franche de l’adéquation"
+        },
+        {
+          "title": "Préparation de la demande",
+          "body": "Nous aidons à structurer le récit du projet, le plan de travail, le budget et les pièces justificatives pour que les évaluateurs puissent les analyser facilement.",
+          "you": "Fournir les données techniques et financières",
+          "us": "Soutien à la rédaction et à la révision"
+        },
+        {
+          "title": "Dépôt et suivi",
+          "body": "Vous déposez la demande par le canal officiel du programme. Nous vous aidons à vous préparer aux questions de clarification et aux entrevues.",
+          "you": "Déposer la demande et répondre au bailleur de fonds",
+          "us": "Préparation et conseils"
+        },
+        {
+          "title": "Entente et rapports",
+          "body": "En cas d’approbation, les ententes de financement prévoient habituellement des réclamations et des rapports d’étape. Nous vous aidons à rester organisé.",
+          "you": "Réaliser le projet financé",
+          "us": "Soutien aux rapports et aux réclamations"
+        }
+      ]
+    }
+  },
+  "software": {
+    "seo": {
+      "title": "Solutions logicielles",
+      "description": "Développement de logiciels sur mesure, applications Web, solutions d’entreprise, automatisation, intégration et transformation numérique par Vyomoris."
+    },
+    "crumb": "Solutions logicielles",
+    "hero": {
+      "label": "Logiciels sur mesure et ingénierie",
+      "title": "Des logiciels sur mesure, conçus selon le fonctionnement de votre entreprise.",
+      "intro": "Nous concevons, développons et soutenons des applications Web, des systèmes d’entreprise, des automatisations et des intégrations. Vous obtenez une architecture claire, un logiciel fonctionnel à chaque étape et des estimations sur lesquelles vous pouvez planifier.",
+      "start": "Lancer un projet logiciel",
+      "how": "Notre méthode de livraison"
+    },
+    "cap": {
+      "title": "Ce que nous développons",
+      "items": [
+        [
+          "Développement de logiciels sur mesure",
+          "Des applications adaptées à vos processus, plutôt que des processus pliés aux contraintes d’outils prêts à l’emploi. Nous concevons, développons et soutenons des logiciels qui évoluent avec votre entreprise."
+        ],
+        [
+          "Applications Web",
+          "Des applications rapides, accessibles et sécurisées pour vos clients, vos partenaires et vos équipes."
+        ],
+        [
+          "Applications d’entreprise",
+          "Des systèmes internes pour les opérations complexes, les autorisations, les pistes de vérification et les données."
+        ],
+        [
+          "Automatisation des processus d’affaires",
+          "Éliminez les étapes manuelles et répétitives, et les erreurs qui les accompagnent."
+        ],
+        [
+          "Intégration",
+          "Reliez vos CRM, ERP, outils financiers et sources de données pour que l’information ne soit saisie qu’une seule fois."
+        ],
+        [
+          "Transformation numérique et services-conseils",
+          "Feuilles de route technologiques, examens d’architecture et plans de modernisation liés à vos résultats d’affaires."
+        ]
+      ]
+    },
+    "arch": {
+      "title": "Architecture et intégration, couche par couche",
+      "lead": "Séparer l’interface, la logique d’affaires, les données et l’infrastructure rend le logiciel plus facile à modifier, à connecter, à sécuriser et à faire évoluer.",
+      "layers": [
+        {
+          "name": "Expérience",
+          "desc": "Les applications Web, portails et tableaux de bord que les gens utilisent chaque jour.",
+          "chips": [
+            "Applications Web",
+            "Portails",
+            "Tableaux de bord"
+          ]
+        },
+        {
+          "name": "Services et API",
+          "desc": "Règles d’affaires, flux de travail et automatisation, exposés au moyen d’API bien conçues.",
+          "chips": [
+            "API",
+            "Flux de travail",
+            "Automatisation"
+          ]
+        },
+        {
+          "name": "Données et intégration",
+          "desc": "Des modèles de données fiables et des connexions aux outils que vous utilisez déjà.",
+          "chips": [
+            "CRM",
+            "ERP",
+            "Rapports"
+          ]
+        },
+        {
+          "name": "Infrastructure",
+          "desc": "Un hébergement infonuagique sécurisé et surveillé, qui s’adapte à la demande.",
+          "chips": [
+            "Infonuagique",
+            "Sécurité",
+            "Surveillance"
+          ]
+        }
+      ]
+    },
+    "approach": {
+      "title": "Notre approche de développement",
+      "lead": "Une livraison progressive, avec un logiciel fonctionnel à chaque étape, pour que vous constatiez les progrès — et puissiez changer de cap — rapidement.",
+      "eyebrow": "Notre façon de livrer",
+      "stages": [
+        {
+          "title": "Découverte et compréhension",
+          "short": "Découverte",
+          "summary": "Nous apprenons comment votre entreprise fonctionne réellement : vos objectifs, vos utilisateurs, vos contraintes et ce à quoi ressemble la réussite.",
+          "activities": [
+            "Entrevues avec les parties prenantes et les utilisateurs",
+            "Examen des systèmes et des données en place",
+            "Objectifs, contraintes et indicateurs de réussite"
+          ],
+          "receive": "Un mandat commun, avec des priorités et des indicateurs de réussite clairs.",
+          "handoff": "Le mandat précise ce que l’architecture doit soutenir."
+        },
+        {
+          "title": "Planification et architecture",
+          "short": "Architecture",
+          "summary": "Nous façonnons la solution — conception du système, modèle de données, intégrations et sécurité — et un plan de livraison sur lequel vous pouvez établir votre budget.",
+          "activities": [
+            "Architecture des systèmes et des données",
+            "Approche d’intégration et de sécurité",
+            "Feuille de route par phases et estimation"
+          ],
+          "receive": "Un aperçu de l’architecture et une feuille de route par phases, chiffrée.",
+          "handoff": "L’architecture définit ce que l’interface doit accomplir."
+        },
+        {
+          "title": "Conception UI/UX",
+          "short": "Conception",
+          "summary": "Nous concevons les écrans et les parcours avec les personnes qui les utiliseront, et nous les testons avant d’écrire la moindre ligne de code.",
+          "activities": [
+            "Parcours utilisateurs et maquettes fonctionnelles",
+            "Prototypes interactifs",
+            "Interface accessible et cohérente"
+          ],
+          "receive": "Un prototype cliquable, examiné et approuvé par votre équipe.",
+          "handoff": "Les maquettes approuvées alimentent le carnet de développement."
+        },
+        {
+          "title": "Développement et ingénierie",
+          "short": "Développement",
+          "summary": "Nous développons par courts cycles : vous voyez rapidement un logiciel fonctionnel et pouvez changer de cap pendant que cela coûte encore peu.",
+          "activities": [
+            "Sprints itératifs et démonstrations régulières",
+            "Revue de code et API claires et documentées",
+            "Intégration aux outils que vous utilisez déjà"
+          ],
+          "receive": "Un logiciel fonctionnel à examiner à la fin de chaque cycle.",
+          "handoff": "Chaque incrément est testé dès sa livraison."
+        },
+        {
+          "title": "Tests et assurance qualité",
+          "short": "Qualité",
+          "summary": "Tests automatisés et manuels, revues de code et vérifications de sécurité maintiennent la qualité à mesure que le produit évolue.",
+          "activities": [
+            "Tests automatisés et de régression",
+            "Vérifications de sécurité et de performance",
+            "Tests d’acceptation avec votre équipe"
+          ],
+          "receive": "Une version candidate testée et un rapport de qualité clair.",
+          "handoff": "Les versions validées sont prêtes pour la mise en production."
+        },
+        {
+          "title": "Déploiement et soutien continu",
+          "short": "Lancement et soutien",
+          "summary": "Nous planifions le lancement, migrons vos données, formons votre équipe, puis assurons la surveillance, la maintenance et l’amélioration continue du système.",
+          "activities": [
+            "Mise en production planifiée et migration des données",
+            "Formation et documentation",
+            "Surveillance, maintenance et améliorations"
+          ],
+          "receive": "Un système en production — et un partenaire à long terme pour le faire évoluer.",
+          "handoff": "Les commentaires issus de l’utilisation réelle lancent le prochain cycle d’améliorations."
+        }
+      ],
+      "aria": "Étapes du développement",
+      "stage": "Étape {{n}}",
+      "stageOf": "Étape {{n}} sur {{total}}",
+      "activities": "Activités clés",
+      "receive": "Vous recevez",
+      "next": "Suivant",
+      "nextStage": "Prochaine étape : {{title}}",
+      "loop": "Puis le cycle recommence",
+      "restart": "Revenir à la première étape",
+      "glance": "Six étapes, une seule équipe responsable. Sélectionnez une étape pour voir ce qui s’y passe, ce que vous recevez et comment elle mène à la suivante.",
+      "visual": {
+        "notes": [
+          "Objectifs",
+          "Utilisateurs",
+          "Contraintes"
+        ],
+        "doc": "Mandat du projet",
+        "priorities": "Priorités",
+        "arch": [
+          "Appli Web",
+          "Mobile",
+          "API et flux",
+          "Base de données",
+          "CRM"
+        ],
+        "archTitle": "Architecture",
+        "prototype": "Prototype",
+        "approved": "Approuvé",
+        "sprint": "Sprint 3",
+        "demo": "Prêt pour la démo",
+        "commit": "feat: flux des commandes",
+        "tests": [
+          "Unitaires",
+          "Intégration",
+          "Sécurité",
+          "Performance"
+        ],
+        "coverage": "Couverture",
+        "steps": [
+          "Compilation",
+          "Préproduction",
+          "Production"
+        ],
+        "live": "En ligne",
+        "uptime": "Disponibilité"
+      },
+      "preview": "Aperçu de l’étape"
+    },
+    "tech": {
+      "title": "Capacités technologiques",
+      "lead": "Nous choisissons les technologies en fonction de votre équipe, de vos systèmes et de vos besoins de soutien à long terme.",
+      "placeholder": "[Confirmer la pile technologique privilégiée et les certifications de Vyomoris avant le lancement.]",
+      "eyebrow": "Ingénierie",
+      "layers": {
+        "frontend": {
+          "title": "Interface (front-end)",
+          "text": "Des interfaces rapides et accessibles, agréables à utiliser au quotidien.",
+          "tech": [
+            "React",
+            "TypeScript",
+            "CSS moderne",
+            "Systèmes de composants accessibles"
+          ]
+        },
+        "backend": {
+          "title": "Serveur (back-end)",
+          "text": "Des services fiables et des API claires qui portent vos règles d’affaires.",
+          "tech": [
+            "Node.js",
+            "Python",
+            ".NET",
+            "Java",
+            "API REST",
+            "GraphQL"
+          ]
+        },
+        "data": {
+          "title": "Données",
+          "text": "Des données bien modélisées, des pipelines fiables et des rapports dignes de confiance.",
+          "tech": [
+            "PostgreSQL",
+            "SQL Server",
+            "Pipelines de données",
+            "Production de rapports"
+          ]
+        },
+        "cloud": {
+          "title": "Infonuagique et DevOps",
+          "text": "Une infrastructure sécurisée et automatisée, du premier commit à la production.",
+          "tech": [
+            "AWS",
+            "Azure",
+            "Google Cloud",
+            "CI/CD",
+            "Conteneurs",
+            "Infrastructure en tant que code"
+          ]
+        },
+        "integration": {
+          "title": "Intégration",
+          "text": "Des liens vers les outils que vous utilisez déjà, pour que l’information ne soit saisie qu’une fois.",
+          "tech": [
+            "Connecteurs CRM et ERP",
+            "Webhooks",
+            "Files de messages",
+            "Échanges par fichiers"
+          ]
+        },
+        "quality": {
+          "title": "Qualité",
+          "text": "Une qualité intégrée à chaque couche, et non vérifiée seulement à la fin.",
+          "tech": [
+            "Tests automatisés",
+            "Revue de code",
+            "Surveillance",
+            "Observabilité"
+          ]
+        }
+      }
+    },
+    "aside": {
+      "title": "Votre développement logiciel est-il aussi de la R-D?",
+      "body": "Lorsque des développeurs résolvent des problèmes sans solution connue, ces travaux peuvent être admissibles aux crédits d’impôt pour la RS&DE. Nous vous aidons à les reconnaître et à les documenter pendant le développement.",
+      "cta": "Services-conseils en RS&DE"
+    },
+    "cta": {
+      "title": "Dites-nous ce que vous souhaitez développer.",
+      "secondary": "Voir notre processus"
+    },
+    "map": {
+      "title": "Une plateforme sur mesure reliant un portail client, une application Web, l’accès mobile, le CRM, l’ERP, la comptabilité et les rapports",
+      "nodes": [
+        "Portail client",
+        "Application Web",
+        "Accès mobile",
+        "CRM",
+        "ERP",
+        "Comptabilité",
+        "Données, rapports"
+      ],
+      "platform": "Votre plateforme",
+      "platformSub": "API, flux, règles"
+    }
+  }
+}

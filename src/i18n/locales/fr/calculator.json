@@ -1,0 +1,246 @@
+{
+  "seo": {
+    "title": "Calculateur de crédit d'impôt RS&DE",
+    "description": "Estimez vos crédits d'impôt RS&DE fédéraux et provinciaux en trois étapes guidées, avec une ventilation claire des montants remboursables et non remboursables."
+  },
+  "crumb": "Calculateur",
+  "hero": {
+    "eyebrow": "Calculateur",
+    "title": "Estimez votre crédit d'impôt RS&DE",
+    "intro": "Découvrez le crédit d'impôt RS&DE auquel vous pourriez avoir droit selon vos dépenses admissibles de recherche et développement. Obtenez une première estimation grâce à un calcul simple et guidé.",
+    "start": "Commencer le calcul",
+    "how": "Comment ça fonctionne",
+    "points": ["Crédits fédéraux et provinciaux", "Part remboursable et non remboursable", "Environ trois minutes"],
+    "preview": {
+      "label": "Crédit RS&DE estimé",
+      "sample": "Exemple illustratif",
+      "company": "SPCC ontarienne · 650 000 $ de dépenses de RS&DE",
+      "federal": "CII fédéral",
+      "provincial": "Crédits de l'Ontario",
+      "refundable": "Remboursable"
+    }
+  },
+  "explain": {
+    "eyebrow": "Avant de commencer",
+    "title": "La RS&DE en cinq réponses",
+    "lead": "Ce qu'est le programme, à qui il s'adresse, ce qui compte et comment cette estimation est calculée.",
+    "what": {
+      "title": "Qu'est-ce que la RS&DE?",
+      "text": "Le plus important programme fédéral de soutien à la recherche et au développement des entreprises. Il vous rend une partie de vos dépenses admissibles sous forme de crédits d'impôt, souvent versés en argent.",
+      "tests": ["Incertitude technologique", "Investigation systématique", "Avancement technologique"],
+      "testsLabel": "Les travaux doivent démontrer"
+    },
+    "who": {
+      "title": "Qui peut être admissible?",
+      "items": [
+        { "name": "Sociétés privées sous contrôle canadien", "rate": "35 % · remboursable" },
+        { "name": "Sociétés publiques canadiennes admissibles", "rate": "35 % · années commençant dès le 16 déc. 2024" },
+        { "name": "Autres sociétés", "rate": "15 % · non remboursable" }
+      ]
+    },
+    "spend": {
+      "title": "Quelles dépenses comptent?",
+      "items": [
+        { "name": "Salaires des personnes qui font la RS&DE", "note": "100 %" },
+        { "name": "Frais généraux, méthode de remplacement", "note": "55 % des salaires" },
+        { "name": "Matériaux consommés ou transformés", "note": "100 %" },
+        { "name": "Sous-traitants sans lien de dépendance", "note": "80 %" },
+        { "name": "Équipement en capital", "note": "Engagé après le 15 déc. 2024" }
+      ]
+    },
+    "how": {
+      "title": "Comment est-ce calculé?",
+      "steps": ["Dépenses admissibles", "Crédit provincial", "Crédit fédéral"],
+      "text": "Les crédits provinciaux sont calculés en premier, car ils réduisent la base du crédit fédéral."
+    },
+    "why": {
+      "title": "Pourquoi une simple estimation?",
+      "text": "Le montant réellement obtenu dépend de l'examen de votre demande par l'ARC, de votre situation fiscale complète et de règles que cet outil ne peut pas voir, comme les sociétés associées et les employés déterminés."
+    }
+  },
+  "how": {
+    "eyebrow": "Comment ça fonctionne",
+    "title": "Trois étapes vers votre estimation",
+    "steps": [
+      { "title": "Entrez vos renseignements", "text": "Indiquez les renseignements sur l'entreprise et vos dépenses de R-D admissibles." },
+      { "title": "Calculez votre estimation", "text": "Le calculateur applique les règles fédérales et provinciales de votre année d'imposition." },
+      { "title": "Consultez vos résultats", "text": "Obtenez une fourchette estimative et une ventilation que vous pouvez suivre ligne par ligne." }
+    ]
+  },
+  "form": {
+    "eyebrow": "Calculateur",
+    "title": "Votre estimation RS&DE",
+    "lead": "Les montants sont en dollars canadiens, pour une année d'imposition. Rien de ce que vous entrez ne quitte votre navigateur.",
+    "steps": ["Entreprise", "Dépenses", "Résultats"],
+    "stepOf": "Étape {{n}} sur {{total}}",
+    "progress": "Progression du calculateur",
+    "optional": "Facultatif",
+    "company": {
+      "title": "Renseignements sur l'entreprise",
+      "lead": "Ces renseignements déterminent les taux et les plafonds applicables.",
+      "province": { "label": "Province ou territoire où les travaux de RS&DE sont réalisés", "placeholder": "Choisissez une province ou un territoire" },
+      "corpType": {
+        "label": "Type de société",
+        "options": {
+          "ccpc": { "label": "Société privée sous contrôle canadien (SPCC)", "hint": "Société privée contrôlée par des résidents du Canada" },
+          "ecpc": { "label": "Société publique canadienne admissible", "hint": "Cotée au Canada, non contrôlée par des non-résidents" },
+          "other": { "label": "Autre société", "hint": "Par exemple, sous contrôle étranger" }
+        }
+      },
+      "year": {
+        "label": "Quand cette année d'imposition a-t-elle commencé?",
+        "options": {
+          "new": { "label": "Le 16 décembre 2024 ou après", "hint": "Règles actuelles : plafond de 6 millions $, capital admissible" },
+          "old": { "label": "Avant le 16 décembre 2024", "hint": "Règles antérieures : plafond de 3 millions $" }
+        }
+      },
+      "qualifying": {
+        "label": "Le revenu imposable de l'an dernier respectait-il la limite de revenu admissible?",
+        "hint": "Sociétés associées comprises. Cela détermine si les crédits au-delà du plafond sont en partie remboursables.",
+        "yes": "Oui",
+        "no": "Non"
+      },
+      "capital": {
+        "ccpc": { "label": "Capital imposable utilisé au Canada l'an dernier", "hint": "Sociétés associées comprises. Au-delà de 15 millions $ (10 millions $ pour les années antérieures), le plafond de dépenses diminue." },
+        "ecpc": { "label": "Revenu brut moyen des trois dernières années", "hint": "Au-delà de 15 millions $, le plafond de dépenses diminue." },
+        "other": { "label": "Capital imposable utilisé au Canada l'an dernier", "hint": "Sert aux plafonds provinciaux, s'il y a lieu." }
+      },
+      "income": { "label": "Revenu imposable de l'an dernier", "hint": "Sociétés associées comprises. Le crédit d'impôt de l'Ontario pour l'innovation diminue entre 500 000 $ et 800 000 $." },
+      "albertaBase": { "label": "Dépenses moyennes de R-D des deux années précédentes", "hint": "La subvention de l'Alberta verse 20 % sur les dépenses au-delà de ce niveau et 8 % jusqu'à ce niveau. Laissez vide pour appliquer le taux prudent de 8 % à tout." }
+    },
+    "spend": {
+      "title": "Dépenses de R-D",
+      "lead": "N'entrez que la part de chaque coût liée aux travaux de RS&DE.",
+      "salaries": { "label": "Salaires et traitements de RS&DE", "hint": "Pour les employés qui font directement la RS&DE. Excluez les primes et les avantages imposables." },
+      "contractors": { "label": "Sous-traitants sans lien de dépendance", "hint": "Sous-traitants canadiens qui font de la RS&DE pour vous. 80 % de ce montant est pris en compte." },
+      "materials": { "label": "Matériaux consommés ou transformés", "hint": "Matériaux épuisés ou rendus inutilisables pendant les travaux." },
+      "capital": { "label": "Équipement en capital", "hint": "Équipement amortissable utilisé pour la RS&DE, une fois prêt à être mis en service. Les terrains et les bâtiments sont exclus.", "hintOld": "Non admissible pour les années d'imposition commençant avant le 16 décembre 2024. Il sera exclu." },
+      "assistance": { "label": "Subventions ou aide reçues pour ces travaux", "hint": "Financement public ou autre lié à ces coûts. Il réduit le montant que vous pouvez demander." },
+      "entered": "Total entré",
+      "qualified": "Dépenses admissibles estimées"
+    },
+    "errors": {
+      "province": "Choisissez une province ou un territoire.",
+      "number": "Entrez un montant en chiffres seulement.",
+      "negative": "Les montants ne peuvent pas être négatifs.",
+      "empty": "Entrez au moins une dépense pour calculer une estimation."
+    },
+    "back": "Retour",
+    "next": "Continuer",
+    "calculate": "Calculer l'estimation",
+    "calculating": "Calcul de votre estimation…",
+    "reset": "Recommencer",
+    "recalculate": "Recalculer",
+    "edit": "Modifier les données",
+    "errorTitle": "Un problème est survenu pendant le calcul.",
+    "errorBody": "Vérifiez vos montants et réessayez."
+  },
+  "results": {
+    "title": "Votre crédit RS&DE estimé",
+    "total": "Crédit RS&DE total estimé",
+    "range": "Fourchette estimative",
+    "rangeLow": "Remboursement en argent",
+    "rangeHigh": "Avec les crédits sur l'impôt",
+    "refundable": "Remboursable",
+    "refundableHint": "Peut être versé même sans impôt à payer",
+    "nonRefundable": "Non remboursable",
+    "nonRefundableHint": "Réduit l'impôt à payer; le solde inutilisé est reporté",
+    "federal": "Fédéral",
+    "provincial": "Provincial",
+    "breakdownTitle": "Ventilation",
+    "of": "{{rate}} de {{base}}",
+    "lines": {
+      "enhanced": "CII fédéral au taux bonifié de 35 %",
+      "basic": "CII fédéral au taux de base de 15 %",
+      "oitc": "Crédit d'impôt de l'Ontario pour l'innovation (8 %)",
+      "ordtc": "Crédit d'impôt de l'Ontario pour la recherche et le développement (3,5 %)",
+      "provincial": "Crédit d'impôt pour la R-D – {{name}}",
+      "provincialRefundable": "Crédit d'impôt RS&DE – {{name}}, remboursable",
+      "provincialNonRefundable": "Crédit d'impôt RS&DE – {{name}}, non remboursable",
+      "albertaGrant": "Subvention à l'emploi en innovation de l'Alberta"
+    },
+    "limit": "Plafond de dépenses au taux bonifié : {{amount}}",
+    "noLimit": "Non admissible au taux bonifié",
+    "noProvincial": "{{name}} n'offre pas de crédit provincial de type RS&DE.",
+    "quebec": "Le crédit du Québec n'est pas inclus : ses règles doivent être confirmées.",
+    "spendTitle": "Sommaire des dépenses",
+    "spend": {
+      "entered": "Total entré",
+      "salaries": "Salaires et traitements",
+      "proxy": "Frais généraux (montant de remplacement, 55 % des salaires)",
+      "materials": "Matériaux",
+      "contracts": "Sous-traitants (80 % pris en compte)",
+      "capital": "Équipement en capital",
+      "capitalExcluded": "Équipement en capital (exclu)",
+      "assistance": "Moins l'aide reçue",
+      "qualified": "Dépenses admissibles estimées",
+      "federalBase": "Base fédérale après les crédits provinciaux"
+    },
+    "assumptionsTitle": "Hypothèses de cette estimation",
+    "confirm": "À confirmer",
+    "flags": {
+      "proxy": "Les frais généraux suivent la méthode de remplacement : 55 % des salaires de RS&DE. Ce montant est limité par vos frais généraux réels, et les salaires des employés déterminés (propriétaires de 10 % ou plus) sont plafonnés.",
+      "contract": "Les paiements aux sous-traitants sans lien de dépendance sont pris en compte à 80 %.",
+      "provincialAssistance": "Les crédits provinciaux sont traités comme une aide gouvernementale qui réduit la base fédérale.",
+      "singleProvince": "Tous les travaux de RS&DE sont réputés avoir lieu dans la province ou le territoire choisi.",
+      "associated": "Le plafond de dépenses complet est réputé disponible. Les sociétés associées se partagent un seul plafond.",
+      "phaseOut": "Le plafond de dépenses est réputé diminuer de façon linéaire entre les seuils de capital imposable.",
+      "capitalExcluded": "L'équipement en capital a été exclu : il n'est pas admissible pour les années d'imposition commençant avant le 16 décembre 2024.",
+      "ecpcOldRules": "Les sociétés publiques n'ont droit au taux bonifié que pour les années d'imposition commençant après le 15 décembre 2024; le taux de base non remboursable de 15 % a donc été utilisé.",
+      "nonRefundable": "Les sociétés autres que les SPCC et les sociétés publiques admissibles obtiennent un crédit de 15 % qui ne fait que réduire l'impôt à payer.",
+      "quebec": "Le crédit d'impôt du Québec pour salaires de R-D n'a pas pu être vérifié auprès de Revenu Québec; il n'est donc pas inclus.",
+      "bcLimit": "Le crédit remboursable de la Colombie-Britannique est réputé utiliser le même plafond de dépenses que le crédit fédéral.",
+      "skLimit": "La part remboursable de la Saskatchewan s'applique aux premiers 2 millions $ (1 million $ pour les années antérieures). La page de l'ARC mentionne aussi un maximum annuel de 1 million $.",
+      "ontarioPhaseOut": "Le plafond du crédit d'impôt de l'Ontario pour l'innovation est réputé diminuer de façon linéaire selon le revenu imposable (500 000 $ à 800 000 $) et le capital (25 à 50 millions $). L'admissibilité des sociétés autres que les SPCC doit être confirmée.",
+      "albertaPhaseOut": "La subvention de l'Alberta est réputée diminuer de façon linéaire entre 10 et 50 millions $ de capital imposable.",
+      "albertaBase": "Aucune dépense antérieure de R-D n'a été entrée; la subvention de l'Alberta applique donc 8 % à toutes les dépenses."
+    },
+    "notesTitle": "À savoir",
+    "notes": [
+      "Seuls les travaux qui visent à résoudre une incertitude technologique par une investigation systématique sont admissibles. Le développement courant ne l'est pas.",
+      "La demande est produite avec la déclaration de la société, au moyen du formulaire T661 et de l'annexe 31, au plus tard 18 mois après la fin de l'année d'imposition.",
+      "Les crédits fédéraux inutilisés peuvent être reportés sur les 3 années précédentes ou les 20 années suivantes.",
+      "L'ARC peut examiner votre demande. Le montant final est fixé par sa cotisation."
+    ],
+    "ctaTitle": "Transformez cette estimation en une demande fiable",
+    "ctaText": "Nous examinerons vos projets et vos coûts, confirmerons ce qui est admissible et vous donnerons un montant précis.",
+    "ctaButton": "Prendre rendez-vous",
+    "disclaimer": "Cette estimation sert à la planification seulement. Il ne s'agit pas d'un conseil fiscal, d'une décision de l'ARC ni d'un remboursement garanti.",
+    "sources": "Taux vérifiés auprès de sources officielles de l'ARC et des provinces le {{date}}.",
+    "sourcesLink": "Crédit d'impôt à l'investissement fédéral pour la RS&DE (ARC)"
+  },
+  "provinces": {
+    "AB": "Alberta",
+    "BC": "Colombie-Britannique",
+    "MB": "Manitoba",
+    "NB": "Nouveau-Brunswick",
+    "NL": "Terre-Neuve-et-Labrador",
+    "NS": "Nouvelle-Écosse",
+    "NT": "Territoires du Nord-Ouest",
+    "NU": "Nunavut",
+    "ON": "Ontario",
+    "PE": "Île-du-Prince-Édouard",
+    "QC": "Québec",
+    "SK": "Saskatchewan",
+    "YT": "Yukon"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Foire aux questions",
+    "lead": "Un doute subsiste? Une courte conversation suffit souvent à le dissiper.",
+    "items": [
+      { "q": "Qu'est-ce que la RS&DE?", "a": "Le programme de la recherche scientifique et du développement expérimental est un incitatif fiscal fédéral. Il accorde aux entreprises des crédits d'impôt sur une partie de leurs dépenses de recherche et développement réalisées au Canada, et la plupart des provinces y ajoutent leur propre crédit." },
+      { "q": "Qui peut être admissible?", "a": "Les sociétés de toute taille et de tout secteur peuvent présenter une demande si elles réalisent des travaux admissibles au Canada. Les sociétés privées sous contrôle canadien et, pour les années récentes, les sociétés publiques canadiennes admissibles obtiennent le taux bonifié de 35 % sur leurs dépenses jusqu'à leur plafond." },
+      { "q": "Quelles dépenses peuvent être admissibles?", "a": "Les salaires des employés qui font directement de la RS&DE, les frais généraux (généralement au moyen du montant de remplacement de 55 %), les matériaux consommés ou transformés, 80 % des paiements aux sous-traitants sans lien de dépendance et, pour les années d'imposition commençant après le 15 décembre 2024, l'équipement en capital." },
+      { "q": "Cette estimation est-elle précise?", "a": "Elle applique des taux fédéraux et provinciaux vérifiés aux montants que vous entrez, mais elle ne peut pas déterminer si vos travaux sont admissibles, comment répartir vos coûts, ni l'effet des sociétés associées et des employés déterminés sur votre demande. Voyez-la comme un point de départ, pas comme un montant final." },
+      { "q": "Qu'est-ce qu'une SPCC?", "a": "Une société privée sous contrôle canadien est une société privée résidant au Canada qui n'est pas contrôlée par des non-résidents ni par des sociétés publiques. Les SPCC ont droit au taux bonifié de 35 %, et la majeure partie de ce crédit est remboursable." },
+      { "q": "Que se passe-t-il une fois le calcul terminé?", "a": "Rien n'est transmis : vos données restent dans votre navigateur. Si vous souhaitez une évaluation précise, vous pouvez prendre rendez-vous et nous examinerons vos projets et vos coûts avec vous." },
+      { "q": "Suis-je obligé de prendre rendez-vous?", "a": "Non. Le calculateur est gratuit et ne demande aucune coordonnée. Une consultation est offerte si vous en voulez une." }
+    ]
+  },
+  "cta": {
+    "title": "Prêt à découvrir votre potentiel en RS&DE?",
+    "intro": "Nous examinerons vos projets et vos coûts et vous dirons ce qui est susceptible d'être admissible, avant tout engagement.",
+    "secondary": "Découvrir nos services RS&DE"
+  }
+}

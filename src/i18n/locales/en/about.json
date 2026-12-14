@@ -1,0 +1,104 @@
+{
+  "seo": {
+    "title": "About us",
+    "description": "Vyomoris is an independent Canadian advisory and engineering firm helping technology businesses with SR&ED claims, government funding and custom software."
+  },
+  "hero": {
+    "chip": "Independent Canadian firm",
+    "title": "Advisors and engineers for businesses that build technology.",
+    "intro": "Vyomoris is an independent firm. We help Canadian businesses claim SR&ED tax credits for their R&D, secure government funding for software projects, and design and build the software itself.",
+    "teamTitle": "One independent team",
+    "team": [
+      "SR&ED consulting",
+      "Government funding",
+      "Software engineering"
+    ]
+  },
+  "story": {
+    "vyoma": "vyoma",
+    "vyomaNote": "Sanskrit for sky, or open space",
+    "title": "Our story",
+    "note": "Company history to be supplied by Vyomoris",
+    "p1": "Vyomoris started from a simple observation. The companies doing the most demanding technical work often have the least time to document it, fund it, or build the systems that support it.",
+    "placeholder": "[Founding year, founders’ backgrounds, location and what led to starting Vyomoris. Keep it factual and specific.]",
+    "p3": "The name comes from <em>vyoma</em>, a Sanskrit word for sky or open space. It reflects how we work: stepping back to see a company’s R&D, funding and technology as one picture."
+  },
+  "vision": {
+    "title": "Our vision",
+    "text": "Every capable Canadian innovator gets the recognition and support their R&D deserves."
+  },
+  "mission": {
+    "title": "Our mission",
+    "text": "To help businesses claim, fund and build their innovation accurately, clearly and responsibly."
+  },
+  "values": {
+    "title": "The values behind our work",
+    "lead": "Four commitments that shape how we advise, how we write, and how we build.",
+    "items": [
+      [
+        "Accuracy",
+        "We describe your work as it is. We do not overstate eligibility, inflate claims or promise outcomes we cannot control."
+      ],
+      [
+        "Clarity",
+        "Tax rules, program criteria and software decisions explained in plain language, with the reasoning shown."
+      ],
+      [
+        "Partnership",
+        "We work alongside your team and leave you better organised and more capable than when we started."
+      ],
+      [
+        "Curiosity",
+        "We take the time to understand your technology. Good advice depends on it."
+      ]
+    ]
+  },
+  "philosophy": {
+    "title": "Our philosophy",
+    "quote": "Good advice starts with understanding the work. We would rather tell you a project is unlikely to qualify than build a claim on weak foundations."
+  },
+  "expertise": {
+    "title": "Our expertise",
+    "items": [
+      [
+        "SR&ED",
+        "Eligibility assessment, technical narratives and claim documentation."
+      ],
+      [
+        "Government funding",
+        "Program research, eligibility checks and application preparation."
+      ],
+      [
+        "Software engineering",
+        "Architecture, web and enterprise applications, automation and integration."
+      ]
+    ],
+    "placeholder": "[Add team members, qualifications and professional affiliations once verified.]"
+  },
+  "approach": {
+    "title": "Our approach",
+    "text": "Every engagement follows the same six steps: discover, understand, assess, strategize, execute, and support. You always know what happens next, whichever service you need.",
+    "cta": "See our process"
+  },
+  "why": {
+    "title": "Why businesses choose Vyomoris",
+    "items": [
+      [
+        "One team, three disciplines",
+        "SR&ED, funding and software decisions considered together rather than by three separate firms."
+      ],
+      [
+        "Technical understanding",
+        "Advisors who can follow engineering detail and explain it clearly to reviewers."
+      ],
+      [
+        "A transparent process",
+        "You always know what we need from you, what we will deliver and when."
+      ],
+      [
+        "Straight answers",
+        "If something is unlikely to work, you will hear it from us early, with reasons."
+      ]
+    ]
+  }
+}
