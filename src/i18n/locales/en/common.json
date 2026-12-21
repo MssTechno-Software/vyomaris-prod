@@ -12,7 +12,11 @@
     "allServices": "All services",
     "contactUs": "Contact us",
     "company": "Company",
-    "getInTouch": "Get in touch"
+    "getInTouch": "Get in touch",
+    "insightsArticles": "Articles & guides",
+    "insightsArticlesDesc": "Plain-language guides on R&D, funding and growth",
+    "knowledgeLab": "Knowledge Lab",
+    "knowledgeLabDesc": "Research, analysis and perspectives for business leaders"
   },
   "header": {
     "skip": "Skip to content",
@@ -25,9 +29,11 @@
     "hideServices": "Hide services",
     "learnMore": "Learn more",
     "megaTitle": "Not sure which applies?",
-    "megaBody": "SR&ED is a tax credit you claim for R&D you have already done. Grants are programs you apply to for future work. We help you plan both, so one doesn’t reduce the other.",
+    "megaBody": "SR&ED is a tax credit you claim for R&D you have already done. Grants, loans and investment fund what you plan to do next. We help you plan them together, so one doesn’t undercut the other.",
     "exploreAll": "Explore all services",
-    "cta": "Book a consultation"
+    "cta": "Book a consultation",
+    "showInsights": "Show insights",
+    "hideInsights": "Hide insights"
   },
   "language": {
     "label": "Language",
@@ -44,33 +50,33 @@
     "rights": "All rights reserved.",
     "privacy": "Privacy",
     "terms": "Terms",
-    "linkedin": "Vyomoris on LinkedIn (link placeholder)"
+    "linkedin": "Vyomaris on LinkedIn (link placeholder)"
   },
   "cta": {
     "title": "Tell us about your project. We’ll tell you where we can help.",
-    "intro": "A first conversation covers your technical work, your funding plans and your systems. You’ll leave with a clear view of what is realistic."
+    "intro": "A first conversation covers your technical work, your funding plans and your financial goals. You’ll leave with a clear view of what is realistic."
   },
   "a11y": {
     "breadcrumb": "Breadcrumb",
     "onThisPage": "On this page",
     "loadingPage": "Loading page…",
-    "logoHome": "Vyomoris — home",
+    "logoHome": "Vyomaris — home",
     "importantInfo": "Important information"
   },
   "placeholderTitle": "Placeholder — replace with verified company information",
-  "disclaimer": "Vyomoris is an independent advisory firm and is not affiliated with the Canada Revenue Agency or any government funding body. Information on this site is general in nature, is not tax, legal or financial advice, and may change as program rules are updated. Eligibility and outcomes are determined by the relevant authorities; no result is guaranteed.",
+  "disclaimer": "Vyomaris is an independent advisory firm and is not affiliated with the Canada Revenue Agency or any government funding body. Information on this site is general in nature, is not tax, legal or financial advice, and may change as program rules are updated. Eligibility and outcomes are determined by the relevant authorities; no result is guaranteed.",
   "seo": {
-    "defaultTitle": "Vyomoris — SR&ED Consulting, Software Funding & Software Solutions",
-    "titleSuffix": "Vyomoris"
+    "defaultTitle": "Vyomaris — SR&ED Consulting, Startup Funding & Corporate Finance",
+    "titleSuffix": "Vyomaris"
   },
   "site": {
-    "legalName": "[Vyomoris legal entity name]",
-    "tagline": "R&D tax incentives, government funding and custom software for Canadian businesses.",
-    "description": "Vyomoris helps Canadian businesses prepare well-documented SR&ED claims, secure government funding for software projects, and build custom software that fits how they work.",
+    "legalName": "[Vyomaris legal entity name]",
+    "tagline": "R&D tax incentives, startup funding and corporate finance advice for Canadian businesses.",
+    "description": "Vyomaris helps Canadian businesses prepare well-documented SR&ED claims, find suitable grants, startup financing and investment, and make sound corporate finance decisions.",
     "address": "[Street address], [City], [Province] [Postal code], Canada",
     "hours": "[Mon–Fri, 9:00–17:00 ET]",
     "responseTime": "[one business day]",
-    "foundedNote": "[Founding year and story to be provided by Vyomoris]"
+    "foundedNote": "[Founding year and story to be provided by Vyomaris]"
   },
   "notFound": {
     "seoTitle": "Page not found",
@@ -93,31 +99,31 @@
       ]
     },
     "grants": {
-      "name": "Software Grants & Funding",
-      "kind": "Government funding programs",
-      "short": "Find the government programs that fit your software roadmap, and submit applications that are clear, complete and on time.",
-      "long": "Federal, provincial and regional programs fund software innovation, hiring and technology adoption — each with its own rules and intake windows. We shortlist the programs that genuinely fit, check eligibility before you invest time, and help you prepare a strong application.",
+      "name": "Startup Investment, Grants & Funding",
+      "kind": "Grants, financing & investment",
+      "short": "Government grants, startup financing and investment opportunities, with guidance on eligibility and applications.",
+      "long": "Discover funding opportunities that help startups launch, develop innovative ideas and scale their businesses. We help founders identify suitable government grants, startup financing programmes and investment opportunities while guiding them through eligibility requirements, funding preparation and application processes.",
       "points": [
-        "Program research and shortlisting",
-        "Grant eligibility assessment",
-        "Software and innovation funding",
-        "Application preparation support",
-        "Budgets, workplans and documentation",
-        "Reporting support after approval"
+        "Government grants and contributions",
+        "Startup loans and financing",
+        "Seed and early-stage investment",
+        "Eligibility assessment",
+        "Business plans, forecasts and pitch materials",
+        "Application guidance and follow-up"
       ]
     },
-    "software": {
-      "name": "Software Solutions",
-      "kind": "Custom software & engineering",
-      "short": "Custom web and enterprise applications, automation and integrations, designed around how your business actually runs.",
-      "long": "We design, build and support software that fits your operations: customer-facing web applications, internal enterprise tools, automated workflows and the integrations that connect your systems. Architecture comes first, then steady delivery you can see.",
+    "finance": {
+      "name": "Corporate Finance Advisory",
+      "kind": "Capital, transactions & valuation",
+      "short": "Independent advice on capital planning, fundraising, acquisitions and valuation, built on financial models you can defend.",
+      "long": "Growth decisions are financial decisions: how much capital you need, what kind, when, and at what cost to ownership. We help owners and leadership teams plan capital, prepare for investors and lenders, evaluate acquisitions and understand what the business is worth, with non-dilutive funding such as SR&ED and grants counted in the plan from the start.",
       "points": [
-        "Custom software development",
-        "Web applications",
-        "Enterprise applications",
-        "Business process automation",
-        "Software architecture & integration",
-        "Digital transformation"
+        "Financial strategy & planning",
+        "Capital raising & funding advisory",
+        "Mergers & acquisitions support",
+        "Financial modelling & valuation",
+        "Investment & risk advisory",
+        "Business restructuring"
       ]
     }
   },
@@ -125,9 +131,8 @@
   "categories": {
     "All": "All",
     "SR&ED": "SR&ED",
-    "Software Funding": "Software Funding",
+    "Startup Funding": "Startup Funding",
     "Technology": "Technology",
-    "Software Development": "Software Development",
     "Business Innovation": "Business Innovation"
   },
   "validation": {

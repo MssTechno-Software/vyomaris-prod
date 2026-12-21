@@ -12,17 +12,17 @@
     },
     {
       "title": "Understand",
-      "summary": "We go deeper into your technical work, financial picture and existing systems.",
+      "summary": "We go deeper into your technical work, financial picture and existing records.",
       "detail": [
         "Technical interviews with your team",
         "Review of existing documentation",
-        "Financial and systems context"
+        "Financial and business context"
       ],
       "outcome": "A clear picture of your work and your evidence."
     },
     {
       "title": "Assess",
-      "summary": "We evaluate SR&ED potential, funding fit or software requirements — candidly.",
+      "summary": "We evaluate SR&ED potential, funding fit or financial options — candidly.",
       "detail": [
         "Eligibility and fit assessment",
         "Risk and gap identification",
@@ -42,13 +42,13 @@
     },
     {
       "title": "Execute",
-      "summary": "We prepare documentation, support applications or build your software.",
+      "summary": "We prepare documentation, support applications or build your financial model.",
       "detail": [
         "Claim and application preparation support",
-        "Software design and delivery",
+        "Financial models and funding materials",
         "Regular progress check-ins"
       ],
-      "outcome": "Well-supported submissions and working software."
+      "outcome": "Well-supported submissions and decision-ready analysis."
     },
     {
       "title": "Support & Grow",
@@ -56,18 +56,18 @@
       "detail": [
         "Support during reviews and follow-ups",
         "Year-round documentation habits",
-        "Ongoing software support"
+        "Ongoing funding and finance guidance"
       ],
       "outcome": "A long-term partner, not a one-off transaction."
     }
   ],
   "seo": {
     "title": "Our process",
-    "description": "How Vyomoris works: discover, understand, assess, strategize, execute, and support and grow."
+    "description": "How Vyomaris works: discover, understand, assess, strategize, execute, and support and grow."
   },
   "hero": {
     "title": "A clear, six-step process for every engagement.",
-    "intro": "Whether you need an SR&ED claim, a funding application or new software, the way we work is the same. You’ll always know what happens next, what we need from you, and what you’ll receive."
+    "intro": "Whether you need an SR&ED claim, a funding application or corporate finance advice, the way we work is the same. You’ll always know what happens next, what we need from you, and what you’ll receive."
   },
   "aria": "Process steps",
   "stepOf": "Step {{n}} of {{total}}",

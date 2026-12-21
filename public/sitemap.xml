@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.vyomoris.com/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.vyomoris.com/about</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.vyomoris.com/services</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.vyomoris.com/services/sred-consulting</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.vyomoris.com/services/software-grants</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.vyomoris.com/services/software-solutions</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.vyomoris.com/industries</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.vyomoris.com/process</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.vyomoris.com/insights</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.vyomoris.com/calculator</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.vyomoris.com/contact</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.vyomoris.com/</loc><lastmod>2026-12-18</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.vyomoris.com/about</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.vyomoris.com/services</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.vyomoris.com/services/sred-consulting</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.vyomoris.com/services/startup-grants-funding</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.vyomoris.com/services/corporate-finance</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.vyomoris.com/industries</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.vyomoris.com/process</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.vyomoris.com/insights</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.vyomoris.com/insights/knowledge-lab</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.vyomoris.com/calculator</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.vyomoris.com/contact</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
 </urlset>

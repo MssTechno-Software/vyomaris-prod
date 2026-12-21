@@ -1,6 +1,6 @@
-# Vyomoris website
+# Vyomaris website
 
-The corporate website for Vyomoris, covering SR&ED consulting, software grants and funding, and software solutions.
+The corporate website for Vyomaris, covering SR&ED consulting, startup investment, grants and funding, and corporate finance advisory.
 
 The frontend is complete. There is no backend yet: the enquiry form and the Insights section run on clearly labelled mock data until real APIs exist.
 
@@ -60,13 +60,14 @@ src/
     navigation/   Header (with Services mega-menu), MobileMenu
     footer/       Footer
     sections/     CtaBand, home/* sections
-    illustrations/ HeroWorkbench, EvidenceTrail, FundingRoadmap, SystemMap, MeetingTable, ArticleArt
+    illustrations/ HeroWorkbench, HeroFundingDesk, HeroFinanceDesk, EvidenceTrail, MeetingTable, ArticleArt
     visuals/      FundingPath, ResearchLoop
-  assets/photos/  optional licensed photography (hero, about, contact, sred, grants, software)
+  assets/photos/  optional licensed photography (hero, about, contact, sred, grants)
   pages/          Home, About, Services (+ 3 detail pages), Industries, Process,
                   Insights (+ Article), Contact, Legal, NotFound
   layouts/        RootLayout
   data/           site.js (company facts, placeholders), services, industries, process, navigation
+  data/fundingProgrammes.js  funding programmes and their filters (see the note at the top before updating)
   data/mock/      insights.js (sample articles, flagged isSample)
   services/       enquiries.js, insights.js: the integration boundaries
   lib/            config.js, api/client.js, api/errors.js, analytics.js, validation.js, format.js
@@ -80,7 +81,7 @@ docs/             research, architecture, launch checklist, QA report
 - In `src/data/site.js`, placeholder values are wrapped in `[brackets]`.
 - To list them all, search the code for `[` inside strings, or for `Placeholder`.
 
-See `docs/03-launch-checklist.md` for the full list of information Vyomoris needs to supply.
+See `docs/03-launch-checklist.md` for the full list of information Vyomaris needs to supply.
 
 ## Documentation
 - `docs/01-research-and-design-direction.md`: research, brand and design system

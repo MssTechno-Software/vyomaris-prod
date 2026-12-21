@@ -12,13 +12,13 @@ import { useServices } from '../../i18n/content'
 const band = {
   sred: { bg: 'bg-forest on-dark', sub: 'text-white/80', label: 'text-champagne', check: 'text-champagne', panel: 'bg-forest-deep/60 ring-1 ring-white/10', btn: 'champagne' },
   grants: { bg: 'bg-sand', sub: 'text-slate', label: 'text-gold-ink', check: 'text-emerald-ink', panel: 'bg-paper', btn: 'primary' },
-  software: { bg: 'bg-navy on-dark', sub: 'text-white/80', label: 'text-champagne', check: 'text-champagne', panel: 'bg-navy-deep ring-1 ring-white/10', btn: 'champagne' },
+  finance: { bg: 'bg-ivory', sub: 'text-slate', label: 'text-gold-ink', check: 'text-emerald-ink', panel: 'glass', btn: 'primary' },
 }
 
 /** Overview tiles shown in the hero: one colour per practice. */
 function ServiceTiles() {
   const services = useServices()
-  const tone = { sred: 'bg-forest text-white', grants: 'bg-champagne text-ink', software: 'bg-navy text-white' }
+  const tone = { sred: 'bg-forest text-white', grants: 'bg-champagne text-ink', finance: 'bg-teal text-white' }
   return (
     <ul className="grid gap-3">
       {services.map((s) => (
@@ -61,7 +61,7 @@ export default function Services() {
                 <h2 id={`${s.slug}-h`} className="text-h2 mt-3">{s.name}</h2>
                 <p className={`text-lead mt-6 ${b.sub}`}>{s.long}</p>
                 <p className={`mt-6 border-l-2 border-champagne pl-4 ${b.sub}`}><span className="font-semibold">{t('overview.bestLabel')}</span>{t(`overview.bestFor.${s.id}`)}</p>
-                <div className="mt-10"><Button to={s.to} variant={b.btn} size="lg">{t('overview.explore', { name: s.name })}</Button></div>
+                <div className="mt-10"><Button to={s.to} variant={b.btn} size="lg" className="h-auto! min-h-14 py-3 text-center whitespace-normal!">{t('overview.explore', { name: s.name })}</Button></div>
               </div>
               <div className="lg:col-span-5 lg:col-start-8">
                 <div className={`rounded-[1.5rem] p-8 md:p-10 ${b.panel}`}>

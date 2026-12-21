@@ -1,4 +1,4 @@
-import { FlaskConical, Landmark, CodeXml } from 'lucide-react'
+import { FlaskConical, Landmark, ChartNoAxesCombined } from 'lucide-react'
 
 /** Service structure. Names, descriptions and points are translated: see useServices() in src/i18n/content.js. */
 export const services = [
@@ -10,15 +10,15 @@ export const services = [
   },
   {
     id: 'grants',
-    slug: 'software-grants',
-    to: '/services/software-grants',
+    slug: 'startup-grants-funding',
+    to: '/services/startup-grants-funding',
     icon: Landmark,
   },
   {
-    id: 'software',
-    slug: 'software-solutions',
-    to: '/services/software-solutions',
-    icon: CodeXml,
+    id: 'finance',
+    slug: 'corporate-finance',
+    to: '/services/corporate-finance',
+    icon: ChartNoAxesCombined,
   },
 ]
 

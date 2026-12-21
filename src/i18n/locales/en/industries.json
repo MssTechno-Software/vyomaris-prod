@@ -10,22 +10,22 @@
       ],
       "help": {
         "sred": "Identify experimental development within sprints and document it as it happens.",
-        "grants": "Map innovation, hiring and commercialisation programs to the product roadmap.",
-        "software": "Architecture reviews, platform engineering and integration work."
+        "grants": "Map innovation, hiring and commercialisation programs to your growth plan.",
+        "finance": "Model runway, pricing and raise size before approaching investors."
       }
     },
     "startups": {
       "name": "Startups & SMEs",
-      "summary": "Growing companies that need non-dilutive capital and senior technical guidance without a large internal team.",
+      "summary": "Growing companies that need capital and senior financial guidance without a large internal team.",
       "challenges": [
         "Limited time for documentation and applications",
         "Cash flow sensitivity",
-        "Building on solid technical foundations early"
+        "Choosing between grants, loans and equity"
       ],
       "help": {
         "sred": "Lightweight documentation habits that make future claims easier.",
         "grants": "Prioritise the programs worth the effort for your stage.",
-        "software": "MVPs and first platforms built to evolve, not be rewritten."
+        "finance": "A first financial model and investor materials that hold up to questions."
       }
     },
     "research": {
@@ -39,7 +39,7 @@
       "help": {
         "sred": "Structure projects around uncertainties, hypotheses and outcomes.",
         "grants": "Consider how grants and SR&ED interact before you apply.",
-        "software": "Data pipelines, lab tooling and research platforms."
+        "finance": "Plan cash flow across long projects and several funding sources."
       }
     },
     "healthcare": {
@@ -53,7 +53,7 @@
       "help": {
         "sred": "Document technical work across long, multi-phase programs.",
         "grants": "Identify health-innovation and commercialisation programs.",
-        "software": "Secure, privacy-aware applications and integrations."
+        "finance": "Stage capital needs around development and regulatory milestones."
       }
     },
     "manufacturing": {
@@ -67,7 +67,7 @@
       "help": {
         "sred": "Distinguish experimental process development from routine engineering.",
         "grants": "Explore adoption, automation and productivity programs.",
-        "software": "Automation, MES/ERP integration and operational dashboards."
+        "finance": "Assess equipment, expansion and acquisition decisions against cash flow."
       }
     },
     "professional": {
@@ -81,25 +81,25 @@
       "help": {
         "sred": "Assess whether internal technology development involves eligible R&D.",
         "grants": "Find digital adoption and training programs.",
-        "software": "Client portals, workflow automation and system integration."
+        "finance": "Valuation, partner transitions and acquisition support."
       }
     }
   },
   "seo": {
     "title": "Industries",
-    "description": "Vyomoris works with technology and software companies, startups and SMEs, R&D organisations, healthcare and life sciences, engineering and manufacturing, and professional services."
+    "description": "Vyomaris works with technology and software companies, startups and SMEs, R&D organisations, healthcare and life sciences, engineering and manufacturing, and professional services."
   },
   "hero": {
     "chip": "Sectors we focus on",
     "title": "Industries we serve",
-    "intro": "SR&ED, funding and software questions look different in a SaaS company than on a factory floor. Here is how each of our services applies in the sectors we focus on.",
-    "note": "Sector list to be confirmed by Vyomoris",
+    "intro": "SR&ED, funding and corporate finance questions look different in a SaaS company than on a factory floor. Here is how each of our services applies in the sectors we focus on.",
+    "note": "Sector list to be confirmed by Vyomaris",
     "featured": "Featured sectors"
   },
   "practices": {
     "sred": "SR&ED",
     "grants": "Funding",
-    "software": "Software"
+    "finance": "Finance"
   },
   "challenges": "Common challenges",
   "cta": {

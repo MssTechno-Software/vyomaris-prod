@@ -1,0 +1,332 @@
+{
+  "seo": {
+    "title": "Conseil en finance d’entreprise",
+    "description": "Conseils indépendants en finance d’entreprise pour les entreprises canadiennes : stratégie financière, levée de capitaux, fusions et acquisitions, modélisation et évaluation, investissement et risques, restructuration."
+  },
+  "crumb": "Conseil en finance d’entreprise",
+  "hero": {
+    "label": "Conseil en finance d’entreprise",
+    "title": "Une réflexion financière claire pour les décisions qui façonnent votre entreprise.",
+    "intro": "Lever des capitaux, acquérir une entreprise ou restructurer une dette sont des décisions difficiles à renverser. Nous aidons les propriétaires et les équipes de direction à vérifier chaque décision à l’aide d’un modèle financier solide, en tenant compte de toutes les sources de financement, avant de s’engager.",
+    "primary": "Parler de votre situation",
+    "secondary": "Voir comment nous aidons"
+  },
+  "visual": {
+    "title": "Plan de financement",
+    "caption": "Illustratif",
+    "layers": [
+      [
+        "Flux de trésorerie d’exploitation",
+        "Financent le plan de base"
+      ],
+      [
+        "RS&DE et subventions",
+        "Non dilutifs, calendrier réaliste"
+      ],
+      [
+        "Dette",
+        "Préserve l’actionnariat, ajoute des obligations"
+      ],
+      [
+        "Capitaux propres",
+        "Pour la croissance au-delà du plan de base"
+      ]
+    ],
+    "note": "Chaque source ordonnée selon son coût, son calendrier et ses conditions"
+  },
+  "toc": {
+    "overview": "Où nous aidons",
+    "services": "Nos services",
+    "approach": "Notre façon de travailler",
+    "connected": "Une vue d’ensemble",
+    "advisors": "Vos autres conseillers",
+    "faq": "Questions"
+  },
+  "overview": {
+    "title": "Là où le conseil en finance d’entreprise fait une différence",
+    "intro": "La plupart des entreprises en croissance et des entreprises dirigées par leur propriétaire n’ont pas besoin d’une équipe de finance d’entreprise à temps plein. Elles ont besoin d’une analyse indépendante et expérimentée aux moments qui comptent.",
+    "lead": "On fait généralement appel à nous lorsqu’une décision comporte de réelles conséquences financières et que l’entreprise souhaite un regard objectif avant d’engager du temps, des capitaux ou une part de son actionnariat.",
+    "situationsTitle": "Moments où l’on fait souvent appel à nous",
+    "situations": [
+      "Planifier les deux ou trois prochaines années de croissance et le capital nécessaire",
+      "Se préparer à rencontrer des investisseurs ou des prêteurs, surtout pour la première fois",
+      "Évaluer une acquisition, une fusion ou un partenariat stratégique",
+      "Répondre à une offre non sollicitée pour l’entreprise",
+      "Faire face à une pression sur les clauses restrictives ou à une trésorerie qui se resserre",
+      "Planifier une transition de propriété ou une sortie partielle"
+    ]
+  },
+  "services": {
+    "title": "Nos services de finance d’entreprise",
+    "intro": "Six domaines de conseil, offerts séparément ou ensemble. Chacun part de la décision que vous devez prendre, et non d’un livrable standard.",
+    "challengesLabel": "Enjeux que nous abordons",
+    "valueLabel": "Notre valeur ajoutée",
+    "items": [
+      {
+        "id": "strategy",
+        "title": "Stratégie et planification financières",
+        "summary": "Traduire l’intention stratégique en plan financier : prévisions, budgets et besoins en capital que la direction peut suivre.",
+        "challenges": [
+          "Des plans de croissance qui ne se reflètent pas dans une prévision de trésorerie",
+          "Des budgets établis une fois par année et rarement revus",
+          "Une incertitude quant au capital réellement nécessaire au plan, et au moment où il le sera"
+        ],
+        "value": [
+          "Des prévisions intégrées reliant revenus, effectifs, investissements et trésorerie",
+          "Des analyses de scénarios et de sensibilité sur les hypothèses les plus déterminantes",
+          "Un plan de financement qui ordonne les sources selon leur coût et leur calendrier, y compris les flux de la RS&DE et des subventions"
+        ],
+        "cta": "Parler de votre plan financier"
+      },
+      {
+        "id": "capital",
+        "title": "Levée de capitaux et conseil en financement",
+        "summary": "Préparer votre entreprise à obtenir de la dette ou des capitaux propres à de bonnes conditions, et vous aider à choisir la combinaison qui convient.",
+        "challenges": [
+          "Une incertitude quant au type de capital adapté au stade et au risque de l’entreprise",
+          "Des documents financiers qui ne répondent pas aux questions des investisseurs et des prêteurs",
+          "Des conditions de dilution ou des clauses restrictives acceptées sans vue claire des solutions de rechange"
+        ],
+        "value": [
+          "Une évaluation des options réalistes : capitaux propres, dette de premier rang et subordonnée, financement non dilutif",
+          "La préparation du modèle financier, des documents d’information et de la salle de données",
+          "Un soutien à l’analyse des lettres d’intention avec votre conseiller juridique; lorsqu’un courtier inscrit est requis, nous travaillons à ses côtés"
+        ],
+        "cta": "Préparer une levée de capitaux"
+      },
+      {
+        "id": "ma",
+        "title": "Fusions et acquisitions (F&A)",
+        "summary": "Un soutien indépendant pour acheter une entreprise, fusionner avec elle ou vendre la vôtre, de la présélection jusqu’à la planification de l’intégration.",
+        "challenges": [
+          "Des cibles d’acquisition évaluées par enthousiasme plutôt que sur des faits",
+          "Peu de capacité interne pour mener un processus structuré tout en gérant les activités courantes",
+          "Des risques d’intégration examinés seulement après la conclusion de la transaction"
+        ],
+        "value": [
+          "La présélection des cibles et l’évaluation de l’adéquation stratégique selon des critères convenus",
+          "L’évaluation, l’analyse de la structure de la transaction et le soutien au contrôle diligent financier",
+          "La planification de l’intégration et des synergies à partir d’hypothèses réalistes de coûts et de délais"
+        ],
+        "cta": "Discuter d’une transaction"
+      },
+      {
+        "id": "modelling",
+        "title": "Modélisation financière et évaluation",
+        "summary": "Des modèles financiers transparents et des évaluations bien raisonnées, qui résistent à l’examen des conseils d’administration, des investisseurs et des acheteurs.",
+        "challenges": [
+          "Des chiffriers qu’une seule personne comprend, aux hypothèses codées en dur",
+          "Aucune vision défendable de la valeur de l’entreprise ou d’une unité d’affaires",
+          "Des décisions prises sans vérifier la sensibilité du résultat aux hypothèses clés"
+        ],
+        "value": [
+          "Des modèles structurés à trois états financiers, aux hypothèses clairement documentées",
+          "Des analyses d’évaluation selon des méthodes adaptées à l’entreprise, comme les flux de trésorerie actualisés et les comparables de marché; lorsqu’un rapport d’évaluation officiel est requis, nous travaillons avec un évaluateur d’entreprises agréé (EEE)",
+          "La revue des modèles et une passation en bonne et due forme, pour que votre équipe puisse les tenir à jour et les utiliser"
+        ],
+        "cta": "Demander une revue de modèle ou d’évaluation"
+      },
+      {
+        "id": "risk",
+        "title": "Conseil en investissement et en gestion des risques",
+        "summary": "Une évaluation structurée des investissements importants, des nouveaux systèmes et installations à l’entrée sur un marché, et des risques qui les accompagnent.",
+        "challenges": [
+          "Des dépenses d’investissement approuvées sans méthode d’évaluation cohérente",
+          "Des expositions financières, comme la concentration de la clientèle, le change ou les taux d’intérêt, jamais quantifiées",
+          "D’importants investissements technologiques justifiés par des bénéfices jamais mesurés"
+        ],
+        "value": [
+          "L’évaluation des investissements selon des critères cohérents comme la valeur actualisée nette, le délai de récupération et l’adéquation stratégique",
+          "L’identification et la quantification des principaux risques financiers, avec des mesures d’atténuation concrètes",
+          "Des revues après investissement qui comparent les résultats à l’analyse de rentabilité initiale"
+        ],
+        "cta": "Évaluer un investissement"
+      },
+      {
+        "id": "restructuring",
+        "title": "Restructuration d’entreprise",
+        "summary": "Aider les entreprises sous pression financière à stabiliser leur trésorerie, à regagner la confiance des prêteurs et des parties prenantes, et à tracer une voie crédible.",
+        "challenges": [
+          "Une pression de trésorerie à court terme qui éclipse les décisions à plus long terme",
+          "Des structures de dette ou des clauses restrictives qui ne conviennent plus à l’entreprise",
+          "Des parties prenantes qui exigent un plan crédible et bien étayé avant d’accorder leur appui"
+        ],
+        "value": [
+          "Des prévisions de trésorerie à court terme et une revue du fonds de roulement",
+          "Des options de restructuration opérationnelle et financière, évaluées sur des faits",
+          "Un plan de redressement et un soutien dans les discussions avec les prêteurs et les parties prenantes, aux côtés de vos conseillers juridiques et en insolvabilité au besoin"
+        ],
+        "cta": "Demander un examen confidentiel"
+      }
+    ]
+  },
+  "approach": {
+    "title": "Le déroulement d’un mandat",
+    "intro": "Chaque mandat est défini autour d’une décision. Vous savez toujours sur quoi nous travaillons, pourquoi, et ce que vous recevrez.",
+    "steps": [
+      [
+        "Comprendre la décision",
+        "Nous partons de la décision à prendre, de son échéancier et de ses contraintes, et convenons de ce qu’est une réponse utile."
+      ],
+      [
+        "Réunir les faits",
+        "Nous rassemblons les données financières et opérationnelles, construisons ou révisons le modèle et vérifions les hypothèses qui déterminent le résultat."
+      ],
+      [
+        "Présenter les options",
+        "Vous recevez une comparaison claire des options réalistes, avec leurs incidences financières, leurs risques et leurs compromis."
+      ],
+      [
+        "Soutenir la mise en œuvre",
+        "Si vous allez de l’avant, nous soutenons le processus auprès des investisseurs, des prêteurs, des acheteurs ou de votre conseil, aux côtés de vos autres conseillers."
+      ]
+    ]
+  },
+  "connected": {
+    "title": "Une seule vue de la croissance, du financement et de la R-D",
+    "intro": "Le conseil en finance d’entreprise est plus solide lorsqu’il tient compte de l’ensemble de l’entreprise. Comme Vyomaris travaille aussi sur la RS&DE et le financement de jeunes pousses, nous pouvons réunir ces éléments dans un même plan.",
+    "items": [
+      [
+        "Le financement non dilutif dans le plan de financement",
+        "Les remboursements de la RS&DE et les versements de subventions suivent leur propre calendrier. Nous les modélisons de façon réaliste, pour que le plan ne compte jamais sur des fonds avant leur arrivée possible.",
+        "/services/sred-consulting",
+        "Services-conseils en RS&DE"
+      ],
+      [
+        "Des subventions alignées sur la stratégie de financement",
+        "Les conditions des programmes, les exigences de contrepartie et le calendrier des remboursements influent sur le capital additionnel nécessaire. Nous les planifions ensemble.",
+        "/services/startup-grants-funding",
+        "Investissement, subventions et financement pour jeunes pousses"
+      ],
+      [
+        "Des estimations préliminaires utiles à la planification",
+        "Notre calculateur donne une première indication des crédits de RS&DE possibles, que nous vérifions ensuite dans le modèle financier avant qu’un plan s’y appuie.",
+        "/calculator",
+        "Calculateur de RS&DE"
+      ]
+    ]
+  },
+  "advisors": {
+    "title": "En collaboration avec vos conseillers",
+    "intro": "Nous complétons le travail des professionnels sur lesquels vous comptez déjà, sans les remplacer.",
+    "items": [
+      [
+        "Votre comptable",
+        "Les états financiers, les déclarations fiscales et les missions de certification demeurent confiés à votre cabinet comptable. Nous travaillons à partir de ses chiffres et coordonnons les échéances."
+      ],
+      [
+        "Votre conseiller juridique",
+        "La structuration juridique, les ententes et les questions réglementaires demeurent confiées à vos avocats. Nous fournissons l’analyse financière qui les éclaire."
+      ],
+      [
+        "Les spécialistes réglementés",
+        "Lorsqu’une transaction exige un courtier en valeurs mobilières inscrit, un évaluateur d’entreprises agréé ou un syndic autorisé en insolvabilité, nous travaillons à leurs côtés, jamais à leur place."
+      ]
+    ]
+  },
+  "faq": {
+    "title": "Questions sur le conseil en finance d’entreprise",
+    "items": [
+      {
+        "q": "Avec quel type d’entreprise travaillez-vous?",
+        "a": "Nous nous concentrons sur les entreprises canadiennes en croissance et dirigées par leur propriétaire, y compris les entreprises technologiques, qui ont besoin d’un soutien expérimenté en finance d’entreprise sans bâtir une équipe interne complète. Si une situation dépasse notre champ d’action, nous le dirons tôt."
+      },
+      {
+        "q": "Investissez-vous dans les entreprises ou leur prêtez-vous des fonds?",
+        "a": "Non. Vyomaris est un cabinet-conseil. Nous ne fournissons pas de capital, ne détenons pas de fonds de clients et n’effectuons pas d’opérations sur valeurs mobilières, ce qui garde nos conseils indépendants de toute issue de financement."
+      },
+      {
+        "q": "Pouvez-vous garantir que nous lèverons des capitaux ou conclurons une transaction?",
+        "a": "Non. Les résultats dépendent de l’entreprise, des conditions du marché et des décisions des investisseurs, des prêteurs et des contreparties. Notre rôle est de vous aider à bien vous préparer et à décider en toute connaissance de cause."
+      },
+      {
+        "q": "Comment les mandats de finance d’entreprise sont-ils facturés?",
+        "a": "[Mode de tarification à confirmer par Vyomaris, par exemple des honoraires fixes par projet ou des honoraires par mandat]"
+      },
+      {
+        "q": "Nos renseignements demeurent-ils confidentiels?",
+        "a": "Oui. Les mandats sont assortis de conditions de confidentialité, et les renseignements sensibles, notamment en matière de transactions ou de restructuration, ne sont communiqués qu’aux personnes qui en ont besoin."
+      },
+      {
+        "q": "Quel lien avec vos services de RS&DE et de financement?",
+        "a": "Chacun peut être retenu séparément. Lorsqu’ils sont combinés, nous les coordonnons pour que le financement prévu dans votre plan reflète le calendrier et les règles réels de chaque programme."
+      }
+    ]
+  },
+  "disclaimer": "Les services de conseil en finance d’entreprise constituent des conseils généraux d’affaires et de finance. Vyomaris n’est pas un courtier ni un conseiller inscrit en valeurs mobilières, ne fournit pas de capital et ne donne pas de conseils juridiques, fiscaux, comptables ou de placement réglementés. Lorsqu’une transaction exige un professionnel inscrit ou autorisé, nous travaillons à ses côtés. Aucun résultat de financement, de transaction ou d’évaluation n’est garanti.",
+  "cta": {
+    "title": "Une décision de capital, de transaction ou d’évaluation à prendre?",
+    "intro": "Commencez par une conversation confidentielle sur la décision, votre échéancier et l’information dont vous disposez. Nous vous dirons franchement où nous pouvons vous aider.",
+    "secondary": "Visiter le Laboratoire du savoir"
+  },
+  "dashboard": {
+    "title": "Tableau de bord stratégique",
+    "caption": "Illustratif",
+    "scenarios": {
+      "title": "Plan par scénarios",
+      "axis": "Position de trésorerie sur l’horizon de planification",
+      "base": "Base",
+      "cautious": "Prudent",
+      "ambitious": "Ambitieux"
+    },
+    "valuation": {
+      "title": "Vue d’évaluation",
+      "dcf": "Flux de trésorerie actualisés",
+      "comps": "Comparables de marché",
+      "range": "Fourchette raisonnée"
+    },
+    "indicators": {
+      "title": "Indicateurs de décision",
+      "items": [
+        "Autonomie de trésorerie",
+        "Dilution de l’actionnariat",
+        "Marge sur les clauses restrictives"
+      ]
+    },
+    "chips": [
+      "Financement non dilutif, calendrier réaliste",
+      "Chaque hypothèse documentée"
+    ]
+  },
+  "flow": {
+    "title": "L’affectation du capital, en une seule vue",
+    "intro": "Chaque mandat aboutit à un plan qui montre d’où vient le capital, dans quel ordre, et à quoi il sert.",
+    "sources": "Sources",
+    "plan": "Plan de financement",
+    "uses": "Affectations",
+    "usesItems": [
+      [
+        "Croissance et embauche",
+        "Produits, équipes et expansion de marché"
+      ],
+      [
+        "Acquisitions",
+        "Acquérir une capacité ou un accès au marché"
+      ],
+      [
+        "Fonds de roulement",
+        "L’écart entre les dépenses et les encaissements"
+      ]
+    ]
+  },
+  "sections": {
+    "overview": "Aperçu",
+    "capabilities": "Compétences",
+    "process": "Démarche",
+    "challenges": "Enjeux et solutions",
+    "why": "Pourquoi Vyomaris",
+    "faq": "FAQ"
+  },
+  "capabilities": {
+    "more": "Voir les enjeux et solutions"
+  },
+  "challenges": {
+    "title": "Les enjeux d’affaires, et comment nous les résolvons",
+    "intro": "Choisissez un domaine pour voir les problèmes qu’il aborde et ce que Vyomaris apporte à chacun.",
+    "tabs": "Domaines de conseil"
+  },
+  "why": {
+    "title": "Pourquoi Vyomaris",
+    "intro": "Des conseils indépendants qui tiennent compte de l’ensemble de l’entreprise, en collaboration avec les professionnels en qui vous avez déjà confiance."
+  }
+}

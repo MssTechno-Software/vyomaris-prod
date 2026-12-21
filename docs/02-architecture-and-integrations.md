@@ -23,7 +23,7 @@ UI component ──> src/services/*  ──(mock mode)──> src/data/mock/*
 Request:
 ```json
 {
-  "service": "sred | grants | software | unsure",
+  "service": "sred | grants | finance | unsure",
   "name": "string",
   "email": "string",
   "company": "string",

@@ -1,27 +1,27 @@
 {
   "seo": {
     "title": "About us",
-    "description": "Vyomoris is an independent Canadian advisory and engineering firm helping technology businesses with SR&ED claims, government funding and custom software."
+    "description": "Vyomaris is an independent Canadian advisory firm helping businesses with SR&ED claims, startup grants and funding, and corporate finance."
   },
   "hero": {
     "chip": "Independent Canadian firm",
-    "title": "Advisors and engineers for businesses that build technology.",
-    "intro": "Vyomoris is an independent firm. We help Canadian businesses claim SR&ED tax credits for their R&D, secure government funding for software projects, and design and build the software itself.",
+    "title": "Advisors for businesses that innovate and grow.",
+    "intro": "Vyomaris is an independent firm. We help Canadian businesses claim SR&ED tax credits for their R&D, find the grants, financing and investment that fit their stage, and make sound corporate finance decisions.",
     "teamTitle": "One independent team",
     "team": [
       "SR&ED consulting",
-      "Government funding",
-      "Software engineering"
+      "Startup grants & funding",
+      "Corporate finance"
     ]
   },
   "story": {
     "vyoma": "vyoma",
     "vyomaNote": "Sanskrit for sky, or open space",
     "title": "Our story",
-    "note": "Company history to be supplied by Vyomoris",
-    "p1": "Vyomoris started from a simple observation. The companies doing the most demanding technical work often have the least time to document it, fund it, or build the systems that support it.",
-    "placeholder": "[Founding year, founders’ backgrounds, location and what led to starting Vyomoris. Keep it factual and specific.]",
-    "p3": "The name comes from <em>vyoma</em>, a Sanskrit word for sky or open space. It reflects how we work: stepping back to see a company’s R&D, funding and technology as one picture."
+    "note": "Company history to be supplied by Vyomaris",
+    "p1": "Vyomaris started from a simple observation. The companies doing the most demanding technical work often have the least time to document it, fund it, or plan the finances behind it.",
+    "placeholder": "[Founding year, founders’ backgrounds, location and what led to starting Vyomaris. Keep it factual and specific.]",
+    "p3": "The name comes from <em>vyoma</em>, a Sanskrit word for sky or open space. It reflects how we work: stepping back to see a company’s R&D, funding and finances as one picture."
   },
   "vision": {
     "title": "Our vision",
@@ -29,11 +29,11 @@
   },
   "mission": {
     "title": "Our mission",
-    "text": "To help businesses claim, fund and build their innovation accurately, clearly and responsibly."
+    "text": "To help businesses claim, fund and grow their innovation accurately, clearly and responsibly."
   },
   "values": {
     "title": "The values behind our work",
-    "lead": "Four commitments that shape how we advise, how we write, and how we build.",
+    "lead": "Four commitments that shape how we advise, how we write, and how we plan.",
     "items": [
       [
         "Accuracy",
@@ -41,7 +41,7 @@
       ],
       [
         "Clarity",
-        "Tax rules, program criteria and software decisions explained in plain language, with the reasoning shown."
+        "Tax rules, program criteria and financing terms explained in plain language, with the reasoning shown."
       ],
       [
         "Partnership",
@@ -65,12 +65,12 @@
         "Eligibility assessment, technical narratives and claim documentation."
       ],
       [
-        "Government funding",
-        "Program research, eligibility checks and application preparation."
+        "Startup funding",
+        "Grants, financing and investment research, eligibility checks and application preparation."
       ],
       [
-        "Software engineering",
-        "Architecture, web and enterprise applications, automation and integration."
+        "Corporate finance",
+        "Capital planning, fundraising, transactions, valuation and financial modelling."
       ]
     ],
     "placeholder": "[Add team members, qualifications and professional affiliations once verified.]"
@@ -81,11 +81,11 @@
     "cta": "See our process"
   },
   "why": {
-    "title": "Why businesses choose Vyomoris",
+    "title": "Why businesses choose Vyomaris",
     "items": [
       [
         "One team, three disciplines",
-        "SR&ED, funding and software decisions considered together rather than by three separate firms."
+        "SR&ED, funding and corporate finance decisions considered together rather than by three separate firms."
       ],
       [
         "Technical understanding",

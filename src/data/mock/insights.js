@@ -4,9 +4,9 @@
  * Replace via a CMS (see src/services/insights.js). Content is general education,
  * not advice, and must be reviewed by a qualified professional before publishing.
  */
-export const insightCategories = ['SR&ED', 'Software Funding', 'Technology', 'Software Development', 'Business Innovation']
+export const insightCategories = ['SR&ED', 'Startup Funding', 'Technology', 'Business Innovation']
 
-const author = { name: '[Author name]', role: '[Role, Vyomoris]' }
+const author = { name: '[Author name]', role: '[Role, Vyomaris]' }
 
 export const insights = [
   {
@@ -34,7 +34,7 @@ export const insights = [
     slug: 'documenting-rd-in-agile-teams',
     title: 'Documenting R&D inside agile software teams',
     excerpt: 'Sprints, tickets and pull requests already hold much of the evidence an SR&ED claim needs. The trick is capturing uncertainty as it happens.',
-    category: 'Software Development',
+    category: 'SR&ED',
     date: '2026-10-28',
     readingMinutes: 7,
     author,
@@ -51,7 +51,7 @@ export const insights = [
     slug: 'preparing-a-funding-ready-roadmap',
     title: 'Preparing a funding-ready product roadmap',
     excerpt: 'Funding reviewers look for clarity: the problem, the innovation, the plan and the team. A well-structured roadmap answers all four.',
-    category: 'Software Funding',
+    category: 'Startup Funding',
     date: '2026-10-02',
     readingMinutes: 5,
     author,
@@ -79,18 +79,18 @@ export const insights = [
     ],
   },
   {
-    slug: 'build-vs-buy-for-growing-companies',
-    title: 'Build vs. buy: a decision framework for growing companies',
-    excerpt: 'Custom software is a strategic investment, not a default. A simple framework for deciding when to build, buy or integrate.',
+    slug: 'grant-loan-or-equity',
+    title: 'Grant, loan or equity: a decision framework for growing companies',
+    excerpt: 'Each type of funding asks for something different in return. A simple framework for deciding which one suits the decision in front of you.',
     category: 'Business Innovation',
     date: '2026-08-21',
     readingMinutes: 8,
     author,
     isSample: true,
     body: [
-      { type: 'p', text: 'Off-the-shelf software is often the right choice. Custom software earns its place when it supports a genuine differentiator or connects systems in ways packaged products cannot.' },
+      { type: 'p', text: 'Funding is rarely free of conditions. Grants come with eligibility rules and reporting, loans with repayment, and equity with shared ownership. The right choice depends on what the money is for and when you need it.' },
       { type: 'h2', text: 'Questions to ask' },
-      { type: 'ul', items: ['Is this capability a competitive differentiator?', 'How well do existing products fit the workflow?', 'What is the total cost of ownership over several years?', 'Who will maintain it?'] },
+      { type: 'ul', items: ['Is the project something a public program is designed to support?', 'Could the business repay a loan if growth were slower than planned?', 'How much ownership and control are you prepared to share?', 'When does the cash need to arrive, and when would each option realistically pay out?'] },
     ],
   },
   {

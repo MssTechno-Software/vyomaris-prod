@@ -5,7 +5,7 @@
  * src/i18n/locales/{en,fr}/common.json under `site`, and the disclaimer under `disclaimer`.
  */
 export const site = {
-  name: 'Vyomoris',
+  name: 'Vyomaris',
   email: '[hello@vyomoris.com]',
   phone: '[+1 (000) 000-0000]',
   social: { linkedin: '#' },

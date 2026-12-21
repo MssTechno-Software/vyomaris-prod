@@ -26,6 +26,101 @@ function Underline({ active }) {
   )
 }
 
+/**
+ * A compact dropdown for nav items with `children` (Insights → Articles, Knowledge Lab). Same trigger
+ * styling, hover timing and keyboard behaviour as the Services menu, in a small Liquid Glass panel.
+ */
+function NavDropdown({ item }) {
+  const { t } = useTranslation()
+  const { pathname } = useLocation()
+  const [open, setOpen] = useState(false)
+  const closeTimer = useRef()
+  const openedAt = useRef(0)
+  const triggerRef = useRef(null)
+  const panelRef = useRef(null)
+  const id = `nav-${item.key}`
+  const active = pathname === item.to || pathname.startsWith(`${item.to}/`)
+
+  useEffect(() => { setOpen(false) }, [pathname])
+  useEffect(() => {
+    if (!open) return
+    const onKey = (e) => { if (e.key === 'Escape') { setOpen(false); triggerRef.current?.focus() } }
+    const onClick = (e) => { if (!panelRef.current?.contains(e.target) && !triggerRef.current?.contains(e.target)) setOpen(false) }
+    document.addEventListener('keydown', onKey)
+    document.addEventListener('mousedown', onClick)
+    return () => { document.removeEventListener('keydown', onKey); document.removeEventListener('mousedown', onClick) }
+  }, [open])
+  useEffect(() => () => clearTimeout(closeTimer.current), [])
+
+  const show = () => { clearTimeout(closeTimer.current); if (!open) openedAt.current = Date.now(); setOpen(true) }
+  const hide = () => { closeTimer.current = setTimeout(() => setOpen(false), 180) }
+  // A click right after hover-open should not immediately close the menu.
+  const toggle = () => setOpen((v) => (v && Date.now() - openedAt.current < 600 ? true : !v))
+  const links = () => [...(panelRef.current?.querySelectorAll('a[href]') ?? [])]
+  const onKeyDown = (e) => {
+    if (e.key === 'ArrowDown') { e.preventDefault(); show(); requestAnimationFrame(() => links()[0]?.focus()) }
+  }
+  const onPanelKeyDown = (e) => {
+    const els = links(), i = els.indexOf(document.activeElement)
+    if (e.key === 'ArrowDown') { e.preventDefault(); els[(i + 1) % els.length]?.focus() }
+    if (e.key === 'ArrowUp') { e.preventDefault(); i <= 0 ? triggerRef.current?.focus() : els[i - 1]?.focus() }
+  }
+  const onBlur = (e) => {
+    const to = e.relatedTarget
+    if (to && !panelRef.current?.contains(to) && !triggerRef.current?.contains(to)) setOpen(false)
+  }
+
+  return (
+    <li className="relative" onMouseEnter={show} onMouseLeave={hide} onBlur={onBlur}>
+      <button
+        ref={triggerRef}
+        type="button"
+        aria-expanded={open}
+        aria-controls={id}
+        onClick={toggle}
+        onKeyDown={onKeyDown}
+        className={`group relative flex items-center gap-1 whitespace-nowrap px-2.5 py-2 text-[0.9rem] xl:px-3 xl:text-[0.94rem] tracking-[-0.005em] transition-colors duration-300 ${active || open ? 'text-ink' : 'text-slate hover:text-ink'}`}
+      >
+        {t(`nav.${item.key}`)}
+        <ChevronDown aria-hidden strokeWidth={2.2} className={`size-3.5 opacity-60 transition-[transform,opacity] duration-500 ease-out-expo group-hover:opacity-100 ${open ? 'rotate-180 opacity-100' : ''}`} />
+        <span aria-hidden className={`pointer-events-none absolute left-2.5 right-6.5 -bottom-0.5 xl:left-3.5 xl:right-7.5 h-[1.5px] origin-left rounded-full transition-transform duration-500 ease-out-expo ${active ? 'scale-x-100 bg-forest' : `bg-champagne ${open ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`}`} />
+      </button>
+      <AnimatePresence>
+        {open && (
+          <motion.div
+            id={id}
+            ref={panelRef}
+            onKeyDown={onPanelKeyDown}
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -6, transition: { duration: 0.18, ease: 'easeIn' } }}
+            transition={{ duration: 0.38, ease: [0.16, 1, 0.3, 1] }}
+            className="absolute left-1/2 top-full w-[22rem] -translate-x-1/2 pt-3"
+          >
+            <ul className="rounded-[1.5rem] border border-white/80 bg-ivory/[0.97] p-2 shadow-[0_1px_0_rgb(255_255_255/0.9)_inset,0_0_0_1px_rgb(32_44_48/0.05),0_30px_70px_-30px_rgb(16_55_47/0.45)] backdrop-blur-2xl backdrop-saturate-150">
+              {item.children.map((c) => (
+                <li key={c.key}>
+                  <NavLink
+                    to={c.to}
+                    end={c.end}
+                    className={({ isActive }) => `group/link block rounded-[1.1rem] px-4 py-3.5 transition-[background-color,box-shadow] duration-300 hover:bg-white hover:shadow-[0_10px_30px_-18px_rgb(32_44_48/0.35)] focus-visible:bg-white ${isActive ? 'bg-white/70' : ''}`}
+                  >
+                    <span className="flex items-center justify-between gap-3 text-[0.98rem] font-semibold tracking-[-0.01em] text-ink">
+                      {t(`nav.${c.key}`)}
+                      <ArrowRight aria-hidden className="size-3.5 text-forest opacity-0 transition-[opacity,transform] duration-300 group-hover/link:translate-x-0.5 group-hover/link:opacity-100" />
+                    </span>
+                    <span className="mt-0.5 block text-[0.85rem] leading-snug text-slate">{t(`nav.${c.descKey}`)}</span>
+                  </NavLink>
+                </li>
+              ))}
+            </ul>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </li>
+  )
+}
+
 export default function Header() {
   const { t } = useTranslation()
   const services = useServices()
@@ -103,9 +198,7 @@ export default function Header() {
     if (to && !panelRef.current?.contains(to) && !triggerRef.current?.contains(to)) setMegaOpen(false)
   }
   const servicesActive = pathname.startsWith('/services')
-  // Pages that open on a dark hero get the solid header from the start, so the nav keeps its contrast.
-  const darkTop = pathname === '/services/software-solutions'
-  const solid = scrolled || megaOpen || darkTop
+  const solid = scrolled || megaOpen
   // The logo is the way home; the desktop bar lists the sections only (the mobile menu keeps Home).
   const navItems = mainNav.filter((n) => n.to !== '/')
 
@@ -132,7 +225,9 @@ export default function Header() {
           <nav id="primary-nav" aria-label={t('header.primary')} className="hidden min-w-0 nav:block">
             <ul className="flex items-center gap-0.5">
               {navItems.map((item) =>
-                item.mega ? (
+                item.children ? (
+                  <NavDropdown key={item.key} item={item} />
+                ) : item.mega ? (
                   <li key={item.key} onMouseEnter={open} onMouseLeave={scheduleClose}>
                     <button
                       ref={triggerRef}
@@ -195,9 +290,9 @@ export default function Header() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -6, transition: { duration: 0.18, ease: 'easeIn' } }}
               transition={{ duration: 0.38, ease: [0.16, 1, 0.3, 1] }}
-              className="pointer-events-auto w-full max-w-[1080px] rounded-[1.75rem] border border-white/80 bg-ivory/[0.97] p-2.5 shadow-[0_1px_0_rgb(255_255_255/0.9)_inset,0_0_0_1px_rgb(32_44_48/0.05),0_30px_70px_-30px_rgb(16_55_47/0.45)] backdrop-blur-2xl backdrop-saturate-150"
+              className="pointer-events-auto w-full max-w-[1160px] rounded-[1.75rem] border border-white/80 bg-ivory/[0.97] p-2.5 shadow-[0_1px_0_rgb(255_255_255/0.9)_inset,0_0_0_1px_rgb(32_44_48/0.05),0_30px_70px_-30px_rgb(16_55_47/0.45)] backdrop-blur-2xl backdrop-saturate-150"
             >
-              <div className="grid grid-cols-[repeat(3,minmax(0,1fr))_17.5rem] gap-2 xl:grid-cols-[repeat(3,minmax(0,1fr))_18rem]">
+              <div className="grid grid-cols-[repeat(3,minmax(0,1fr))_17rem] gap-2 xl:grid-cols-[repeat(3,minmax(0,1fr))_19rem]">
                 <ul className="col-span-3 grid grid-cols-3">
                   {services.map((s, i) => (
                     <motion.li

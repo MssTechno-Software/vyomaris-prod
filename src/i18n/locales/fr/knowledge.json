@@ -1,0 +1,523 @@
+{
+  "seo": {
+    "title": "Laboratoire du savoir",
+    "description": "Le Laboratoire du savoir de Vyomaris : notes de recherche, analyses et cadres pratiques sur la stratégie, la finance d’entreprise, les marchés et le leadership, pour les décideurs."
+  },
+  "crumb": "Laboratoire du savoir",
+  "hero": {
+    "label": "Laboratoire du savoir",
+    "title": "Recherche, analyses et points de vue pour les décideurs d’entreprise.",
+    "intro": "Le Laboratoire du savoir est la plateforme éditoriale de Vyomaris. Il réunit des notes de recherche, des analyses et des cadres pratiques sur la stratégie, la finance d’entreprise, les marchés et le leadership, rédigés pour les propriétaires, fondateurs et dirigeants qui veulent décider avec une meilleure information.",
+    "note": "Les publications présentées sont des exemples éditoriaux à réviser et ne sont pas encore publiées",
+    "browse": "Parcourir la bibliothèque",
+    "standards": "Nos normes éditoriales"
+  },
+  "topics": {
+    "all": "Tous les sujets",
+    "industry": "Recherche et analyses sectorielles",
+    "strategy": "Stratégie et analyse d’affaires",
+    "finance": "Finance d’entreprise",
+    "market": "Veille de marché",
+    "cases": "Études de cas",
+    "leadership": "Points de vue sur le leadership",
+    "publications": "Articles et publications d’experts"
+  },
+  "formats": {
+    "brief": "Note de recherche",
+    "analysis": "Analyse",
+    "guide": "Guide",
+    "case": "Cas illustratif",
+    "perspective": "Point de vue",
+    "article": "Article d’expert"
+  },
+  "status": "Exemple éditorial · Non publié",
+  "featured": "À la une",
+  "readMore": "Lire la suite",
+  "readMoreAria": "Lire la suite : {{title}}",
+  "list": {
+    "aria": "Bibliothèque du Laboratoire du savoir",
+    "title": "La bibliothèque",
+    "filter": "Filtrer par sujet",
+    "count_one": "{{count}} publication",
+    "count_many": "{{count}} publications",
+    "count_other": "{{count}} publications",
+    "empty": "Aucune publication dans ce sujet pour l’instant.",
+    "showAll": "Afficher tous les sujets"
+  },
+  "standards": {
+    "title": "Nos normes éditoriales",
+    "intro": "Le Laboratoire du savoir n’est utile que si les lecteurs peuvent s’y fier. Ces principes s’appliquent à tout ce que nous publions.",
+    "items": [
+      [
+        "Les faits avant l’opinion",
+        "Lorsque nous citons une recherche ou des données, nous en nommons la source pour que les lecteurs puissent la vérifier. Nous ne publions aucun chiffre que nous ne pouvons attribuer."
+      ],
+      [
+        "Des formats clairement indiqués",
+        "Chaque publication est désignée comme note de recherche, analyse, guide, point de vue ou cas illustratif, pour que vous sachiez quel type de lecture vous attend."
+      ],
+      [
+        "Révisé avant publication",
+        "Les publications sont révisées par un professionnel qualifié avant leur diffusion, puis mises à jour lorsque les règles ou les conditions changent."
+      ]
+    ]
+  },
+  "article": {
+    "back": "Retour au Laboratoire du savoir",
+    "notFound": "Publication introuvable",
+    "notFoundBody": "Elle a peut-être été déplacée ou retirée.",
+    "takeaways": "Points à retenir",
+    "sample": "Exemple éditorial : contenu illustratif, pas encore révisé ni publié",
+    "topic": "Sujet",
+    "format": "Format",
+    "author": "Laboratoire du savoir Vyomaris",
+    "disclaimer": "Cette publication présente de l’information générale destinée aux décideurs d’entreprise. Elle ne constitue pas un conseil financier, de placement, juridique ou fiscal. Confirmez les règles et conditions en vigueur auprès d’un professionnel qualifié avant d’agir.",
+    "more": "À lire aussi dans le Laboratoire du savoir"
+  },
+  "cta": {
+    "title": "Une décision en cours dont nous devrions parler?",
+    "intro": "Faites-nous part de la question à laquelle vous faites face. Les sujets soulevés par les dirigeants orientent les prochaines publications du Laboratoire du savoir et, si vous avez besoin de conseils sur votre propre situation, nous pouvons aussi en discuter.",
+    "primary": "Proposer un sujet"
+  },
+  "items": {
+    "capital-plan-with-non-dilutive-funding": {
+      "title": "Tenir compte de chaque source : un plan de financement qui inclut la RS&DE et les subventions",
+      "summary": "Les capitaux propres, la dette, les crédits d’impôt et les subventions diffèrent par leur coût, leur calendrier et leurs conditions. Un plan qui les ordonne délibérément réduit à la fois la dilution et les surprises de trésorerie.",
+      "body": [
+        {
+          "type": "p",
+          "text": "La plupart des entreprises en croissance pensent au capital une source à la fois : une marge de crédit cette année, une ronde de financement l’an prochain, une demande de RS&DE au moment de la déclaration de revenus. Chaque décision peut être sensée en soi. Prises ensemble, elles peuvent laisser l’entreprise à court de liquidités au mauvais moment, ou lui faire céder plus d’actionnariat que nécessaire."
+        },
+        {
+          "type": "h2",
+          "text": "Quatre sources, quatre profils différents"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Capitaux propres : aucune obligation de remboursement, mais ils diluent l’actionnariat et s’accompagnent généralement de droits et d’attentes des investisseurs.",
+            "Dette : elle préserve l’actionnariat, mais ajoute des obligations fixes et des clauses restrictives qui limitent la marge de manœuvre lorsque les résultats déçoivent.",
+            "Crédits d’impôt à l’investissement de la RS&DE : ils sont demandés une fois les travaux admissibles réalisés et la déclaration produite, de sorte que les fonds arrivent bien après les dépenses.",
+            "Subventions et contributions : généralement liées à un projet approuvé, assorties de conditions et de redditions de comptes et, dans de nombreux programmes, versées en remboursement une fois les coûts admissibles engagés."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Aucune source n’est meilleure qu’une autre dans l’absolu. Leur coût, leur calendrier et leurs conditions diffèrent, et un bon plan reflète explicitement ces différences."
+        },
+        {
+          "type": "h2",
+          "text": "Ordonner selon le calendrier, pas seulement selon le coût"
+        },
+        {
+          "type": "p",
+          "text": "Le financement non dilutif est attrayant parce qu’il ne réduit pas l’actionnariat, mais son calendrier est sa contrainte. Si une subvention rembourse les coûts après qu’ils ont été engagés, ou si un remboursement de RS&DE dépend d’une demande produite après la fin de l’exercice, l’entreprise doit d’abord financer ces dépenses. Un plan solide montre où un financement relais est nécessaire et comment il sera assuré."
+        },
+        {
+          "type": "blockquote",
+          "text": "Comptez le financement non dilutif dans le plan, mais seulement à partir de la date où il peut réalistement arriver."
+        },
+        {
+          "type": "h2",
+          "text": "Surveiller les interactions"
+        },
+        {
+          "type": "p",
+          "text": "L’aide gouvernementale, y compris de nombreuses subventions, peut réduire les dépenses admissibles à la RS&DE. Les clauses restrictives d’un prêt peuvent limiter les nouveaux emprunts. Les conventions d’investisseurs peuvent encadrer la façon de lever des capitaux à l’avenir. Ces interactions passent facilement inaperçues lorsque chaque source est gérée par une personne différente, à un moment différent."
+        },
+        {
+          "type": "h2",
+          "text": "Un point de départ concret"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Établissez une prévision de trésorerie mensuelle qui couvre votre horizon de planification.",
+            "Placez chaque source de financement prévue au mois où les fonds sont réalistement reçus, et non au mois où elle est approuvée ou demandée.",
+            "Repérez les écarts et décidez à l’avance comment chacun sera comblé.",
+            "Revoyez le plan régulièrement, et chaque fois qu’une hypothèse importante change."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Les règles des programmes évoluent. Confirmez les exigences en vigueur auprès de l’autorité compétente ou d’un conseiller qualifié avant de compter sur une source de financement précise."
+        }
+      ],
+      "takeaways": [
+        "Les capitaux propres, la dette, la RS&DE et les subventions diffèrent par leur coût, leur calendrier et leurs conditions.",
+        "Le financement non dilutif arrive souvent après les dépenses qu’il soutient : le financement relais doit être planifié.",
+        "Les sources de financement interagissent : planifiez-les ensemble plutôt qu’une à la fois."
+      ]
+    },
+    "quality-of-earnings-what-buyers-test": {
+      "title": "La qualité des bénéfices : ce que les acheteurs et les investisseurs vérifient avant de s’engager",
+      "summary": "Le bénéfice déclaré est le point de départ d’un contrôle diligent, et non sa conclusion. Comprendre comment les bénéfices sont examinés aide les propriétaires à se préparer bien avant une transaction.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Lorsqu’un acheteur ou un investisseur examine une entreprise, le bénéfice net inscrit aux états financiers est rarement le chiffre sur lequel il s’appuie. Il veut savoir quelle part de ce bénéfice est durable, quelle part est ponctuelle et quelle part dépend de choix comptables. Ce travail s’appelle généralement un examen de la qualité des bénéfices."
+        },
+        {
+          "type": "h2",
+          "text": "Ce qu’un examen porte habituellement"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Les ajustements de normalisation : coûts ponctuels, rémunération du propriétaire supérieure ou inférieure au marché, revenus non récurrents.",
+            "La qualité des revenus : concentration de la clientèle, modalités des contrats, revenus récurrents ou par projet, et mode de constatation des revenus.",
+            "Le fonds de roulement : si les comptes clients, les stocks et les comptes fournisseurs sont à des niveaux normaux, et comment ils évoluent au cours de l’année.",
+            "La structure de coûts : quels coûts sont fixes, lesquels sont variables, et lesquels ont été reportés.",
+            "La conversion en trésorerie : la fiabilité avec laquelle les bénéfices déclarés se traduisent en flux de trésorerie d’exploitation."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Pourquoi c’est important pour la valeur"
+        },
+        {
+          "type": "p",
+          "text": "De nombreuses transactions visant des sociétés fermées sont établies en fonction d’une mesure ajustée des bénéfices, comme le BAIIA. Chaque ajustement que l’acheteur refuse réduit cette base de bénéfices et, avec elle, le prix. Les désaccords sur les ajustements sont une cause fréquente de renégociation tardive des conditions."
+        },
+        {
+          "type": "blockquote",
+          "text": "Les ajustements qui ne peuvent être étayés par des preuves sont généralement contestés, et ils le sont généralement tard."
+        },
+        {
+          "type": "h2",
+          "text": "Se préparer avant d’en avoir besoin"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Tenez des états financiers mensuels sur une base constante, rapprochés et révisés.",
+            "Documentez la justification et les preuves de tout ajustement que vous comptez proposer.",
+            "Comprenez le cycle de votre propre fonds de roulement avant qu’un acheteur l’analyse à votre place.",
+            "Séparez les dépenses personnelles et celles de l’entreprise bien à l’avance."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Un examen côté vendeur, préparé avec votre comptable et vos conseillers avant la mise en marché, vous permet de régler les questions selon votre propre échéancier plutôt que celui de l’acheteur."
+        }
+      ],
+      "takeaways": [
+        "Les acheteurs s’appuient sur des bénéfices ajustés et durables plutôt que sur le bénéfice déclaré.",
+        "Les ajustements non étayés sont une cause courante de renégociation tardive.",
+        "Préparer tôt ses registres financiers permet au propriétaire de garder la maîtrise du récit."
+      ]
+    },
+    "three-scenarios-not-one-forecast": {
+      "title": "Trois scénarios plutôt qu’une prévision : planifier dans l’incertitude",
+      "summary": "Une prévision unique inspire une fausse assurance. Un petit nombre de scénarios bien construits aide la direction à voir ses options et à convenir à l’avance de sa réaction.",
+      "body": [
+        {
+          "type": "p",
+          "text": "La plupart des plans annuels reposent sur une seule prévision. Elle devient le budget, la base des embauches et la cible à laquelle l’entreprise est mesurée. Lorsque les conditions changent, cette prévision est souvent mise de côté discrètement au lieu de servir à prendre une décision."
+        },
+        {
+          "type": "h2",
+          "text": "Ce qu’apporte la planification par scénarios"
+        },
+        {
+          "type": "p",
+          "text": "La planification par scénarios remplace une prévision unique par un petit nombre de visions de l’avenir cohérentes en elles-mêmes. Le but n’est pas de prédire laquelle se réalisera, mais de comprendre comment l’entreprise se comporte dans chacune, et quelles décisions changeraient en conséquence."
+        },
+        {
+          "type": "h2",
+          "text": "Construire des scénarios utiles"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Repérez les deux ou trois facteurs qui influent le plus sur les résultats, comme le volume des ventes, les prix, le rythme d’embauche ou un client important.",
+            "Construisez un scénario de base, un scénario prudent et un scénario ambitieux en faisant varier ces facteurs ensemble, et non une ligne à la fois.",
+            "Faites passer chaque scénario dans le modèle financier complet, y compris les besoins de trésorerie et de financement.",
+            "Convenez de seuils de déclenchement : les signaux observables qui indiquent quel scénario se concrétise."
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "La valeur d’un scénario tient moins à ses chiffres qu’à la décision que vous convenez de prendre s’il se réalise."
+        },
+        {
+          "type": "h2",
+          "text": "Transformer les scénarios en décisions"
+        },
+        {
+          "type": "p",
+          "text": "Pour chaque scénario, la direction convient à l’avance de ce qu’elle ferait : ralentir les embauches, utiliser une facilité de crédit, devancer un lancement ou chercher des capitaux additionnels. Lorsqu’un seuil est atteint, la réponse est déjà comprise et la discussion avance plus vite."
+        },
+        {
+          "type": "p",
+          "text": "Revoyez les scénarios régulièrement. À mesure que les résultats réels arrivent, l’éventail se resserre et le plan devient plus fiable."
+        }
+      ],
+      "takeaways": [
+        "Une prévision unique masque l’éventail des résultats probables.",
+        "De bons scénarios font varier les facteurs clés ensemble et se répercutent sur la trésorerie.",
+        "Convenir à l’avance des seuils et des réponses accélère les décisions."
+      ]
+    },
+    "reading-industry-research-critically": {
+      "title": "Comment lire un rapport sectoriel avant d’agir",
+      "summary": "La recherche sectorielle peut affûter une stratégie ou l’induire en erreur. Une courte liste de vérification aide les dirigeants à juger du poids à accorder à un rapport.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Les dirigeants sont entourés de recherche sectorielle : estimations de la taille des marchés, prévisions de croissance, sondages et rapports d’étalonnage. Bien utilisée, elle met les hypothèses à l’épreuve. Utilisée sans esprit critique, elle peut donner à un plan fragile l’apparence de la preuve."
+        },
+        {
+          "type": "h2",
+          "text": "Cinq questions à poser à tout rapport"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Qui l’a produit, et pourquoi? Une recherche commanditée par un fournisseur ou une association sectorielle peut être exacte, mais son cadrage reflète souvent les intérêts du commanditaire.",
+            "Comment les données ont-elles été recueillies? Vérifiez l’échantillon, les personnes interrogées et la période visée.",
+            "Comment le marché est-il défini? Les chiffres sur la taille d’un marché dépendent fortement de ce qui est inclus, et les définitions varient beaucoup d’un rapport à l’autre.",
+            "S’agit-il d’une mesure ou d’une prévision? Les prévisions reposent sur des hypothèses; trouvez-les avant de vous fier au résultat.",
+            "Cela s’applique-t-il à vous? Des moyennes nationales ou mondiales en disent parfois peu sur une région, un segment de clientèle ou une taille d’entreprise en particulier."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Privilégier les sources primaires et officielles"
+        },
+        {
+          "type": "p",
+          "text": "Au Canada, les statistiques officielles de Statistique Canada, les documents déposés par les sociétés ouvertes et l’information sur les programmes publiée directement par les ministères sont généralement plus transparents sur leurs méthodes que les résumés secondaires. Lorsqu’une source secondaire cite un chiffre, remontez à l’original."
+        },
+        {
+          "type": "blockquote",
+          "text": "Une statistique sans source, sans méthode et sans date n’est qu’une anecdote accompagnée d’un chiffre."
+        },
+        {
+          "type": "h2",
+          "text": "Se servir de la recherche pour vérifier, non pour décider"
+        },
+        {
+          "type": "p",
+          "text": "Le meilleur usage de la recherche sectorielle est de remettre en question les hypothèses internes. Si votre plan suppose une croissance bien supérieure à ce que suggèrent des sources crédibles, il doit expliquer clairement pourquoi. La recherche éclaire la décision; elle ne la prend pas."
+        }
+      ],
+      "takeaways": [
+        "Vérifiez qui a produit une recherche, comment et pourquoi, avant de vous y fier.",
+        "Les définitions de marché et les hypothèses de prévision déterminent la plupart des chiffres mis en avant.",
+        "Remontez aux sources primaires et officielles chaque fois que possible."
+      ]
+    },
+    "lightweight-market-intelligence-routine": {
+      "title": "Une routine de veille de marché légère pour les entreprises en croissance",
+      "summary": "La veille de marché n’exige pas d’équipe dédiée. Une routine simple et régulière, fondée sur des sources publiques et des conversations avec la clientèle, tient la direction mieux informée.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Les grandes organisations ont souvent des équipes qui suivent les concurrents et les marchés. C’est rarement le cas des entreprises en croissance : l’information arrive alors de façon informelle et inégale, par une vente perdue, une conversation lors d’un congrès ou une alerte de nouvelles. Une routine légère la rend systématique sans la rendre coûteuse."
+        },
+        {
+          "type": "h2",
+          "text": "Décider de ce que vous devez savoir"
+        },
+        {
+          "type": "p",
+          "text": "Partez des décisions que la veille doit éclairer : prix, orientation des produits, embauches, expansion ou partenariats. Une courte liste de questions garde l’effort ciblé et évite de recueillir de l’information que personne n’utilise."
+        },
+        {
+          "type": "h2",
+          "text": "Des sources à surveiller"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Clients et clients potentiels perdus : des conversations structurées sur les solutions qu’ils ont envisagées et les raisons de leur choix.",
+            "Signaux des concurrents : annonces de produits, pages de prix, offres d’emploi et documents publics lorsqu’ils existent.",
+            "Politiques et programmes publics : annonces de financement, consultations réglementaires et avis d’appels d’offres touchant votre secteur.",
+            "Données officielles : statistiques sur votre secteur et votre région publiées par les organismes statistiques nationaux et provinciaux.",
+            "Partenaires et fournisseurs : des changements de délais, de prix ou de demande qui annoncent souvent un mouvement plus large du marché."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "En faire une routine"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Confiez chaque source à une personne responsable.",
+            "Résumez chaque mois les constats sur une seule page : ce qui a changé, et ce que cela pourrait signifier.",
+            "Passez ce résumé en revue lors d’une réunion de direction régulière et consignez les décisions qu’il éclaire."
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "La veille n’a de valeur que si elle parvient aux décideurs à temps pour influer sur leurs décisions."
+        },
+        {
+          "type": "p",
+          "text": "Recueillez l’information uniquement auprès de sources publiques légitimes et lors de conversations ouvertes, jamais à partir de documents confidentiels appartenant à d’autres."
+        }
+      ],
+      "takeaways": [
+        "Ancrez la veille de marché dans les décisions qu’elle doit éclairer.",
+        "Les sources publiques et les conversations avec la clientèle couvrent l’essentiel des besoins.",
+        "Une personne responsable et un résumé mensuel d’une page assurent la continuité."
+      ]
+    },
+    "preparing-for-a-first-institutional-raise": {
+      "title": "Préparer une entreprise de logiciels à sa première levée de fonds institutionnelle",
+      "summary": "Un scénario composite et hypothétique qui montre comment une entreprise de logiciels en croissance pourrait préparer ses finances, son plan de financement et ses documents avant d’approcher des investisseurs institutionnels.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Il s’agit d’un cas illustratif. L’entreprise et les événements sont hypothétiques et ne décrivent ni un client ni un mandat de Vyomaris."
+        },
+        {
+          "type": "h2",
+          "text": "La situation"
+        },
+        {
+          "type": "p",
+          "text": "Une entreprise canadienne de logiciels de gestion a grandi grâce aux revenus de sa clientèle et à l’investissement de ses fondateurs. Elle a présenté des demandes de RS&DE au cours des années précédentes et a obtenu l’approbation d’un projet financé par le gouvernement. Les fondateurs souhaitent maintenant lever des capitaux propres externes pour accélérer le développement de produits et l’embauche en ventes."
+        },
+        {
+          "type": "h2",
+          "text": "Les questions qui se posent"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "De combien de capital le plan a-t-il réellement besoin, et sur quelle période?",
+            "Comment les remboursements de la RS&DE et les versements de subventions influent-ils sur le montant et le moment de la levée?",
+            "Les registres financiers sont-ils prêts pour le contrôle diligent des investisseurs?",
+            "Quelle fourchette d’évaluation est raisonnable, et qu’est-ce qui la détermine?"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Comment la préparation pourrait se dérouler"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Construire un modèle financier intégré reliant embauches, jalons de produit, revenus et trésorerie.",
+            "Placer le calendrier prévu des remboursements de la RS&DE et des subventions dans la prévision de trésorerie, et vérifier l’effet de la subvention sur la demande de RS&DE.",
+            "Préparer des données financières historiques normalisées et une explication claire des revenus récurrents.",
+            "Élaborer une vision raisonnée de l’évaluation selon des méthodes adaptées à une entreprise en phase de croissance.",
+            "Organiser une salle de données et anticiper les questions probables des investisseurs."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Ce que le cas illustre"
+        },
+        {
+          "type": "p",
+          "text": "La valeur de la préparation tient moins à un document en particulier qu’à la cohérence : le modèle, les documents et la conversation avec les investisseurs racontent la même histoire, et le financement non dilutif y est reflété avec exactitude plutôt qu’avec optimisme. Chaque entreprise est différente, et les résultats dépendent de l’entreprise, du marché et des décisions des investisseurs."
+        }
+      ],
+      "takeaways": [
+        "Déterminez le montant de la levée à partir d’un modèle intégré, et non d’un chiffre rond.",
+        "Reflétez avec exactitude le calendrier de la RS&DE et des subventions dans la prévision de trésorerie.",
+        "La cohérence entre le modèle, les documents et le discours renforce la confiance des investisseurs."
+      ]
+    },
+    "the-finance-conversation-founders-postpone": {
+      "title": "La conversation financière que les fondateurs ont tendance à reporter",
+      "summary": "Bien des fondateurs ne renforcent leur direction financière que lorsqu’une levée de fonds, une demande d’un prêteur ou un manque de liquidités les y obligent. Commencer plus tôt est généralement plus simple et moins coûteux.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Dans les premières années d’une entreprise, la finance est souvent une responsabilité à temps partiel : la tenue de livres est confiée à l’externe, le comptable prépare les états de fin d’exercice et les déclarations fiscales, et le fondateur garde les chiffres en tête. Ce modèle fonctionne jusqu’au moment où les décisions dépendent d’une information financière que personne ne produit."
+        },
+        {
+          "type": "h2",
+          "text": "Les signes que le moment est venu"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Les résultats mensuels arrivent des semaines après la fin du mois, quand ils arrivent.",
+            "Des investisseurs, des prêteurs ou un conseil posent des questions auxquelles l’entreprise ne peut répondre rapidement.",
+            "Des surprises de trésorerie surviennent alors même que l’entreprise croît.",
+            "Des décisions importantes, comme une embauche, un prix ou une acquisition, sont prises sans modèle financier."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Des options autres qu’un chef des finances à temps plein"
+        },
+        {
+          "type": "p",
+          "text": "Renforcer la direction financière ne commence pas forcément par l’embauche d’un cadre supérieur à temps plein. Parmi les options : un responsable des finances à temps partiel ou fractionné, un conseiller retenu pour une décision précise, ou l’amélioration de la tenue de livres actuelle pour produire des états de gestion à temps. Le bon choix dépend de la complexité de l’entreprise et des décisions à venir."
+        },
+        {
+          "type": "blockquote",
+          "text": "Une bonne information financière coûte le moins cher lorsqu’on la bâtit avant d’en avoir un besoin urgent."
+        },
+        {
+          "type": "h2",
+          "text": "À quoi ressemble une bonne pratique"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Des états de gestion mensuels produits selon un calendrier prévisible.",
+            "Une prévision de trésorerie continue que la direction revoit régulièrement.",
+            "Un modèle financier qui appuie les décisions importantes.",
+            "Une responsabilité claire à l’égard des processus et contrôles financiers et des relations avec les comptables, les prêteurs et les investisseurs."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La décision porte en fin de compte sur le risque et le moment. Bâtir cette capacité avant une levée de fonds ou une transaction est presque toujours plus simple que pendant."
+        }
+      ],
+      "takeaways": [
+        "Une information financière tardive et incomplète est un signal d’action.",
+        "Un chef des finances à temps plein est une option parmi d’autres, pas la seule.",
+        "La capacité financière se bâtit plus facilement avant une transaction que pendant."
+      ]
+    }
+  },
+  "about": {
+    "label": "À propos du Laboratoire du savoir",
+    "title": "Une plateforme éditoriale conçue pour éclairer les décisions",
+    "body": "Chaque publication part d’une question à laquelle les dirigeants font réellement face, et est rédigée pour être utile en elle-même, que vous fassiez appel à nous ou non."
+  },
+  "featuredSection": {
+    "label": "À la une",
+    "title": "Recherches et analyses à la une"
+  },
+  "categories": {
+    "label": "Domaines de recherche",
+    "title": "Explorer par sujet",
+    "intro": "Sept domaines d’intérêt, de la recherche sectorielle au leadership.",
+    "browse": "Parcourir : {{topic}}",
+    "descriptions": {
+      "industry": "L’évolution des secteurs, et comment lire la recherche derrière les manchettes.",
+      "strategy": "Des cadres pour planifier, établir les priorités et décider dans l’incertitude.",
+      "finance": "La planification du capital, le financement et le volet financier de la croissance.",
+      "market": "Des façons concrètes de suivre les concurrents, la clientèle et les politiques publiques.",
+      "cases": "Des exemples concrets qui montrent comment les décisions se prennent en pratique.",
+      "leadership": "Bâtir la direction et les capacités dont une entreprise en croissance a besoin.",
+      "publications": "Des articles d’experts approfondis sur des sujets qui le demandent."
+    }
+  },
+  "reports": {
+    "label": "Rapports et études de cas",
+    "title": "Rapports approfondis et cas illustratifs",
+    "intro": "Des publications plus longues : notes de recherche, articles d’experts et exemples concrets."
+  },
+  "latest": {
+    "label": "Bibliothèque",
+    "title": "Dernières publications"
+  },
+  "visual": {
+    "network": "Carte du savoir",
+    "signal": "Signal de marché",
+    "caption": "Illustratif",
+    "bringForward": "Afficher « {{title}} » au premier plan"
+  }
+}

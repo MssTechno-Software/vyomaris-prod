@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 /**
- * Editorial hero illustration: the three artefacts Vyomoris works with,
+ * Editorial hero illustration: the three artefacts Vyomaris works with,
  * laid on a desk — an R&D experiment log, a code editor and a funding
  * application — plus the SR&ED claim file they lead to. Flat, no 3D.
  */

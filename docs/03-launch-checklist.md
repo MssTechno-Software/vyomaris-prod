@@ -2,7 +2,7 @@
 
 Everything listed here is a placeholder or an unbuilt integration. The site makes **no** invented claims about clients, statistics, awards, team members, certifications or funding results. Nothing below should be filled in with guesses.
 
-## A. Company information Vyomoris needs to supply
+## A. Company information Vyomaris needs to supply
 
 | Item | Where it appears | File |
 |---|---|---|
@@ -16,15 +16,14 @@ Everything listed here is a placeholder or an unbuilt integration. The site make
 | Approval of vision, mission, values and tagline | About, Home | `About.jsx`, `site.js` |
 | Fee model for SR&ED and funding work | SR&ED FAQ | `src/pages/Services/SredConsulting.jsx` |
 | Confirmed list of industries served | Industries page, Home | `src/data/industries.js` |
-| Confirmed service scope, especially whether Vyomoris offers grant application **writing** or **guidance** only | Services pages | `src/data/services.js` |
-| Preferred technology stack and certifications | Software Solutions › Technology capabilities | `SoftwareSolutions.jsx` |
+| Confirmed service scope, especially whether Vyomaris offers grant application **writing** or **guidance** only | Services pages | `src/data/services.js` |
 | Final logo and brand identity (the current mark is interim) | Header, footer, favicon, OG image | `components/common/Logo.jsx`, `public/` |
 | Licensed professional photography (optional; illustrations are used until then) | Home hero, About, Contact, service pages | `src/assets/photos/` (slot names in its README) |
 | Case studies or testimonials, **only with written client permission** | No section yet. Add one once real material exists. | — |
 
 ## B. Professional reviews before launch
 - [ ] **Tax professional review** of all SR&ED wording: criteria, claimant types, filing-deadline description, and credit descriptions.
-- [ ] **Review of the grants content**: program examples (NRC IRAP, CanExport and others) and current availability. Program details change often.
+- [ ] **Review of the funding programmes** in `src/data/fundingProgrammes.js`, at launch and regularly after. Each entry has a `lastVerified` date. NRC IRAP and Starter Company Plus are marked `partial`: open their official pages, confirm the details, then set them to `official`.
 - [ ] **Legal counsel** to finalise the Privacy notice and Terms (currently drafts) and the site-wide disclaimer in `src/data/site.js`.
 - [ ] Replace or remove the **sample Insights articles**. They are flagged `isSample`, marked noindex, and excluded from the sitemap.
 

@@ -1,15 +1,15 @@
 {
   "intro": {
     "title": "Three services that work better together.",
-    "lead": "Most firms handle tax credits, grants or software. The decisions overlap, so we handle all three — and make sure each one supports the others.",
+    "lead": "Most firms handle tax credits, grants or corporate finance. The decisions overlap, so we handle all three — and make sure each one supports the others.",
     "links": [
       {
         "title": "Funding affects your SR&ED claim",
         "text": "Government assistance can reduce the expenditures you are able to claim. We plan grants and SR&ED together, so one doesn’t quietly undercut the other."
       },
       {
-        "title": "Software work can be R&D",
-        "text": "When your developers solve problems with no known solution, that work may qualify. We spot it while the software is being built, not months later."
+        "title": "Funding shapes your capital plan",
+        "text": "Grants, loans and investment differ in cost, timing and conditions. We line them up with your wider financial plan before you commit."
       },
       {
         "title": "One set of records serves both",
@@ -26,40 +26,41 @@
     "cta": "Explore SR&ED consulting"
   },
   "funding": {
-    "label": "Software Grants & Funding",
-    "title": "Government funding for the software you plan to build.",
-    "lead": "Programs across Canada fund software development, innovation and technology adoption. We find the ones that genuinely fit your plans and help you apply with confidence.",
-    "groups": [
+    "label": "Funding & Investment",
+    "title": "The Right Funding Can Move Your Startup Forward.",
+    "lead": "From government grants and seed funding to startup financing and investor opportunities, explore financial support designed to help businesses turn ideas into growth.",
+    "cards": [
       {
-        "title": "Programs",
-        "items": [
-          "Federal, provincial and regional funding",
-          "Software and innovation funding",
-          "Technology adoption and growth"
-        ]
+        "title": "Government Grants",
+        "text": "Discover relevant government funding programmes and grant opportunities.",
+        "link": "See grant programmes"
       },
       {
-        "title": "Our support",
-        "items": [
-          "Program research and shortlisting",
-          "Eligibility assessment",
-          "Applications and documentation"
-        ]
+        "title": "Startup Investment",
+        "text": "Explore seed funding, angel investors and early-stage investment opportunities.",
+        "link": "See investment routes"
+      },
+      {
+        "title": "Funding Guidance",
+        "text": "Understand eligibility, prepare documentation and navigate application processes.",
+        "link": "See what to prepare"
       }
     ],
-    "cta": "Explore funding support"
+    "cta": "Explore Funding Opportunities",
+    "secondary": "Talk to Our Advisors",
+    "note": "Vyomaris is independent. Funding decisions rest with each programme, lender or investor, and approval is never guaranteed."
   },
   "why": {
-    "title": "Why businesses choose Vyomoris",
+    "title": "Why businesses choose Vyomaris",
     "lead": "Funding authorities decide eligibility and outcomes. What we control is the quality, accuracy and clarity of everything you submit, and that is where we focus.",
     "reasons": [
       [
         "We understand the technical work",
-        "Our advisors can follow an engineering conversation. That matters when you need to explain technological uncertainty, or scope a software build properly."
+        "Our advisors can follow an engineering conversation. That matters when you need to explain technological uncertainty, or make the case for an innovative project."
       ],
       [
         "We plan the whole picture",
-        "Tax credits, funding and software decisions affect each other. We look at them together, so a choice in one area doesn’t cause problems in another."
+        "Tax credits, grants and financing decisions affect each other. We look at them together, so a choice in one area doesn’t cause problems in another."
       ],
       [
         "We tell you what won’t work",
@@ -73,11 +74,11 @@
   },
   "industries": {
     "title": "Industries we serve",
-    "lead": "If your business solves technical problems, our services apply. These are the sectors we focus on.",
+    "lead": "If your business solves hard problems or plans to grow, our services apply. These are the sectors we focus on.",
     "link": "How we help each industry"
   },
   "hero": {
-    "region": "Vyomoris services",
+    "region": "Vyomaris services",
     "carousel": "carousel",
     "slide": "slide",
     "slideOf": "{{n}} of {{total}}: {{label}}",
@@ -93,50 +94,18 @@
         "alt": "An R&D experiment log, a code editor and a funding application"
       },
       {
-        "label": "Software Grants & Funding",
+        "label": "Startup Investment, Grants & Funding",
         "title": "Find the Right Funding for Your Next Innovation.",
-        "body": "Explore suitable government funding opportunities and get support with eligibility, documentation and applications, from shortlist to submission.",
-        "cta": "Explore funding support",
+        "body": "Explore government grants, startup financing and investment opportunities, with guidance on eligibility, documentation and applications.",
+        "cta": "Explore funding opportunities",
         "alt": "A government funding application in progress"
       },
       {
-        "label": "Software Solutions",
-        "title": "Build Software That Moves Your Business Forward.",
-        "body": "We design and develop scalable custom software that solves real business problems, from web and enterprise applications to automation and integrations.",
-        "cta": "Explore software solutions",
-        "alt": "A custom business application dashboard"
-      }
-    ]
-  },
-  "software": {
-    "label": "Software Solutions",
-    "title": "Custom software that fits the way your business runs.",
-    "lead": "We design and build web and enterprise applications, automate repetitive work and connect the systems you already rely on. Clear architecture first, then steady delivery you can review every step of the way.",
-    "cta": "Explore software solutions",
-    "caps": [
-      {
-        "t": "Custom software development",
-        "d": "Applications built around your processes, not the other way round."
-      },
-      {
-        "t": "Web applications",
-        "d": "Fast, secure and accessible apps for customers, partners and staff."
-      },
-      {
-        "t": "Enterprise applications",
-        "d": "Internal systems with the permissions, audit trails and data your operations need."
-      },
-      {
-        "t": "Business automation",
-        "d": "Remove manual steps, re-keying and spreadsheet hand-offs."
-      },
-      {
-        "t": "Architecture & integration",
-        "d": "Connect CRM, ERP, finance and data so information flows once."
-      },
-      {
-        "t": "Digital transformation",
-        "d": "Practical roadmaps that modernise systems in sensible stages."
+        "label": "Corporate Finance Advisory",
+        "title": "Make Your Next Financial Decision With Confidence.",
+        "body": "We help owners and leadership teams plan capital, raise funds, value a business and assess acquisitions, using financial models that stand up to scrutiny.",
+        "cta": "Explore corporate finance",
+        "alt": "A financial model, a capital plan and a valuation summary"
       }
     ]
   },
@@ -173,63 +142,14 @@
   },
   "approach": {
     "title": "How we work with you",
-    "lead": "The same six steps for every engagement, whether you need an SR&ED claim, a funding application or new software.",
+    "lead": "The same six steps for every engagement, whether you need an SR&ED claim, a funding application or corporate finance advice.",
     "cta": "See our process in detail"
   },
   "insights": {
     "title": "Insights",
-    "lead": "Practical guidance on R&D tax incentives, funding programs and software projects. Current articles are samples.",
+    "lead": "Practical guidance on R&D tax incentives, funding programs and growth decisions. Current articles are samples.",
     "all": "All insights",
     "error": "Insights couldn’t load. Refresh the page to try again."
-  },
-  "platform": {
-    "aria": "Illustration: a custom software platform connecting web applications, enterprise systems, business automation, integrations, data management and custom development",
-    "url": "platform.yourcompany.ca",
-    "release": "Release 2.4",
-    "modules": {
-      "web": "Web Applications",
-      "enterprise": "Enterprise Systems",
-      "automation": "Business Automation",
-      "integrations": "Integrations",
-      "data": "Data Management",
-      "custom": "Custom Development"
-    },
-    "views": {
-      "dashboard": "Dashboard",
-      "workflows": "Workflows",
-      "integrations": "Integrations"
-    },
-    "orders": "Orders",
-    "automated": "Automated",
-    "uptime": "Uptime",
-    "throughput": "Throughput, last 12 weeks",
-    "steps": [
-      "New client intake",
-      "Validate details",
-      "Route for approval",
-      "Sync to ERP"
-    ],
-    "done": "Done",
-    "running": "Running",
-    "queued": "Queued",
-    "rows": [
-      [
-        "CRM",
-        "2,418 records"
-      ],
-      [
-        "ERP",
-        "864 orders"
-      ],
-      [
-        "Accounting",
-        "312 invoices"
-      ],
-      [
-        "Data warehouse",
-        "Nightly sync"
-      ]
-    ]
   },
   "journey": {
     "stage": "Stage {{n}}",
@@ -258,39 +178,10 @@
       }
     ]
   },
-  "roadmap": {
-    "title": "Funding roadmap",
-    "example": "Example year",
-    "quarters": [
-      "Q1",
-      "Q2",
-      "Q3",
-      "Q4"
-    ],
-    "caption": "Illustrative only. Real programs, intake windows and eligibility vary and change often.",
-    "rows": [
-      {
-        "lane": "Product R&D",
-        "label": "Innovation program"
-      },
-      {
-        "lane": "Hiring developers",
-        "label": "Wage subsidy"
-      },
-      {
-        "lane": "Technology adoption",
-        "label": "Digital adoption program"
-      },
-      {
-        "lane": "New markets",
-        "label": "Export program"
-      }
-    ]
-  },
   "art": {
     "workbench": {
       "title": "An R&D experiment log, a code editor and a funding application",
-      "desc": "The working documents behind an SR&ED claim, a government funding application and a software build.",
+      "desc": "The working documents behind an SR&ED claim and a government funding application.",
       "log": "Experiment log",
       "project": "Project 07, image-matching pipeline",
       "hypothesis": "Hypothesis",
@@ -312,12 +203,60 @@
       "yourShare": "Your share",
       "shortlist": "Program shortlist"
     },
-    "software": {
-      "title": "A custom business application dashboard, its source code and a successful release",
-      "release": "Release 2.4",
-      "live": "Live",
-      "orders": "Orders processed",
-      "platform": "Custom platform"
+    "finance": {
+      "title": "A financial model with a growth forecast, a capital plan and a valuation summary",
+      "model": "Financial model",
+      "scenario": "Three-year forecast",
+      "capital": "Capital plan",
+      "mix": [
+        "Equity",
+        "Debt",
+        "Non-dilutive"
+      ],
+      "valuation": "Valuation range",
+      "low": "Low",
+      "high": "High",
+      "ready": "Board summary"
     }
+  },
+  "finance": {
+    "label": "Corporate Finance Advisory",
+    "title": "Financial decisions, made with the whole picture in view.",
+    "lead": "Raising capital, acquiring a business or restructuring debt are decisions that are hard to reverse. We help owners and leadership teams test them against a sound financial model before committing.",
+    "note": "Where SR&ED credits or grants are part of the plan, we model their timing alongside debt and equity, so non-dilutive funding is counted, not assumed.",
+    "cta": "Explore Corporate Finance Advisory",
+    "secondary": "Discuss a decision",
+    "areas": [
+      [
+        "Financial strategy & planning",
+        "Forecasts, budgets and capital plans that tie strategy to cash."
+      ],
+      [
+        "Capital raising & funding",
+        "Investor- and lender-ready materials, and a clear view of the options."
+      ],
+      [
+        "Mergers & acquisitions",
+        "Target screening, valuation, diligence support and integration planning."
+      ],
+      [
+        "Modelling & valuation",
+        "Financial models and valuations built to withstand scrutiny."
+      ],
+      [
+        "Investment & risk",
+        "Structured appraisal of major investments and the risks attached."
+      ],
+      [
+        "Business restructuring",
+        "Cash stabilisation and a credible plan for lenders and stakeholders."
+      ]
+    ]
+  },
+  "knowledgeLab": {
+    "label": "Knowledge Lab",
+    "title": "Research and perspectives for the decisions ahead.",
+    "lead": "Knowledge Lab is our editorial platform: research notes, analysis and practical frameworks for owners, founders and executives, written to be useful on their own.",
+    "cta": "Visit Knowledge Lab"
   }
 }

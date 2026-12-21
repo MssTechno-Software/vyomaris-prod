@@ -7,7 +7,7 @@ import Button from '../../ui/Button'
 import Visual from '../../common/Visual'
 import HeroWorkbench from '../../illustrations/HeroWorkbench'
 import HeroFundingDesk from '../../illustrations/HeroFundingDesk'
-import HeroSoftwareDesk from '../../illustrations/HeroSoftwareDesk'
+import HeroFinanceDesk from '../../illustrations/HeroFinanceDesk'
 import { useServices } from '../../../i18n/content'
 
 const EASE = [0.16, 1, 0.3, 1]
@@ -16,19 +16,19 @@ const SLIDE_MS = 6500
 const tileTone = {
   sred: 'bg-forest text-white hover:bg-forest-deep',
   grants: 'bg-champagne text-ink hover:bg-[#d2b47e]',
-  software: 'bg-navy text-white hover:bg-navy-deep',
+  finance: 'bg-navy text-white hover:bg-navy-deep',
 }
 
 /**
  * Hero slides. Each changes the headline, supporting copy, service CTA and the active card together.
  * `slot` lets a licensed photo replace the illustration: drop e.g. hero.jpg / hero-funding.jpg /
- * hero-software.jpg into src/assets/photos/ (see the README there).
+ * hero-finance.jpg into src/assets/photos/ (see the README there).
  * `face` is the card's surface; `glow` tints the ambient light while the slide is active.
  */
 const slideDefs = [
   { id: 'sred', cta: { to: '/services/sred-consulting' }, slot: 'hero', Art: HeroWorkbench, face: 'bg-forest', glow: 'rgb(23 75 67 / 0.30)' },
-  { id: 'grants', cta: { to: '/services/software-grants' }, slot: 'hero-funding', Art: HeroFundingDesk, face: 'bg-teal', glow: 'rgb(216 188 138 / 0.42)' },
-  { id: 'software', cta: { to: '/services/software-solutions' }, slot: 'hero-software', Art: HeroSoftwareDesk, face: 'bg-navy', glow: 'rgb(36 55 71 / 0.26)' },
+  { id: 'grants', cta: { to: '/services/startup-grants-funding' }, slot: 'hero-funding', Art: HeroFundingDesk, face: 'bg-teal', glow: 'rgb(216 188 138 / 0.42)' },
+  { id: 'finance', cta: { to: '/services/corporate-finance' }, slot: 'hero-finance', Art: HeroFinanceDesk, face: 'bg-navy', glow: 'rgb(36 55 71 / 0.26)' },
 ]
 const N = slideDefs.length
 
@@ -166,7 +166,8 @@ export default function HomeHero() {
   const [[index, dir], setSlide] = useState([0, 1])
   const [paused, setPaused] = useState(false)
   const [first, setFirst] = useState(true)
-  const services = useServices()
+  // The tiles mirror the carousel's slides one-to-one, so only services with a slide appear here.
+  const services = useServices().filter((s) => slideDefs.some((d) => d.id === s.id))
   const sectionRef = useRef(null)
   const prevPos = useRef({})
   // Copy for each slide comes from the active language; structure (links, art) from slideDefs.
@@ -227,8 +228,12 @@ export default function HomeHero() {
 
   return (
     <section ref={sectionRef} className="relative isolate overflow-x-clip bg-ivory pt-28 md:pt-32" aria-roledescription={t('hero.carousel')} aria-label={t('hero.region')}>
-      {/* Atmosphere: soft light that drifts and takes on the active service's tone */}
-      <motion.div aria-hidden style={{ y: lightY }} className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
+      {/* Atmosphere: soft light that drifts and takes on the active service's tone.
+          The clip lives on a static frame and only the inner layer moves: if the parallax layer clipped
+          itself, its clip box would travel with it and the bottom ivory fade would slide up to 140px
+          over the next section (the section only clips horizontally, so the tiles can hang below it). */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
+      <motion.div style={{ y: lightY }} className="absolute inset-0">
         {/* One drifting light; its tint crossfades between services */}
         <div className="absolute -right-[10%] top-[6%] h-[42rem] w-[52rem] animate-[drift_18s_ease-in-out_infinite] will-change-transform">
           {slideDefs.map((d, i) => (
@@ -245,6 +250,7 @@ export default function HomeHero() {
         <div className="absolute -left-[12%] -top-[10%] h-[40rem] w-[44rem] animate-[drift_22s_ease-in-out_infinite_reverse] will-change-transform bg-[radial-gradient(closest-side,rgb(255_255_255/0.9),transparent)]" />
         <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-b from-transparent to-ivory" />
       </motion.div>
+      </div>
 
       <motion.div
         className="container-x grid items-center gap-12 pb-20 lg:grid-cols-12 lg:gap-10 lg:pb-28"

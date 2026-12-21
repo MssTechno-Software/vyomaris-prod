@@ -1,19 +1,16 @@
 {
   "heroResearch": "Équipe de recherche en sarrau discutant d’une expérience près d’équipement de laboratoire",
   "heroFunding": "Mains rédigeant un plan de projet sur papier à côté d’un ordinateur portable",
-  "heroSoftware": "Développeurs de logiciels travaillant ensemble devant de grands écrans dans un bureau lumineux",
   "sredLab": "Ingénieur travaillant sur un ordinateur portable entouré de prototypes matériels dans un laboratoire de R-D",
   "fundingPlanning": "Équipe planifiant une feuille de route de projet avec des notes autocollantes au mur",
-  "aboutHero": "Conseillers et équipe d’un client en séance de travail autour d’une table de réunion",
+  "aboutHero": "Des conseillers et un ingénieur examinent ensemble un projet sur leurs ordinateurs portables, devant la ligne d’horizon de Toronto",
   "aboutStory": "Une petite équipe travaillant ensemble sur des ordinateurs portables autour d’une même table",
   "aboutDetail": "Main prenant des notes techniques dans un carnet",
   "serviceSred": "Chercheur examinant des échantillons au microscope",
   "serviceGrants": "Planification d’un budget de projet sur papier à côté d’un ordinateur portable",
-  "serviceSoftware": "Développeurs de logiciels travaillant ensemble devant de grands écrans",
   "sredBench": "Paillasse de laboratoire avec de l’équipement de recherche",
   "sredRecords": "Dossiers techniques rédigés à un bureau",
   "grantsPlanning": "Graphique de croissance esquissé sur papier avec une règle et un stylo",
-  "softwareCode": "Code source sur l’écran d’un ordinateur portable",
   "processWorkshop": "Une équipe examinant le travail ensemble sur des ordinateurs portables",
   "industryTechnology": "Ordinateur portable affichant du code dans un espace de travail lumineux",
   "industryStartups": "Équipe de jeune pousse planifiant sur un mur de notes autocollantes",
@@ -24,6 +21,5 @@
   "insightSred": "Scientifique examinant des échantillons au microscope",
   "insightFunding": "Documents financiers, calculatrice et stylo sur un bureau",
   "insightTechnology": "Gros plan d’une carte de circuit imprimé",
-  "insightSoftware": "Ordinateur portable affichant du code source sur un bureau épuré",
   "insightInnovation": "Collègues échangeant des idées autour d’une table dans un bureau ouvert"
 }

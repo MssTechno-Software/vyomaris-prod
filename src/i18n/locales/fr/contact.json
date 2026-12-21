@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Nous joindre",
-    "description": "Communiquez avec Vyomoris au sujet des services-conseils en RS&DE, du financement logiciel ou des solutions logicielles. Parlez-nous de votre projet et nous vous répondrons."
+    "description": "Communiquez avec Vyomaris au sujet de la RS&DE, des subventions et du financement de jeunes pousses ou du conseil en finance d’entreprise. Parlez-nous de votre projet et nous vous répondrons."
   },
   "titleConsult": "Réservez une consultation.",
   "title": "Parlez-nous de votre projet.",
@@ -41,8 +41,8 @@
     "phone": "Téléphone",
     "optional": "Facultatif",
     "message": "Comment pouvons-nous vous aider?",
-    "messageHint": "Par exemple : les projets sur lesquels vous travaillez, le financement que vous envisagez ou ce que vous souhaitez faire développer.",
-    "consent": "J’accepte que Vyomoris communique avec moi au sujet de cette demande, comme le décrit l’<privacy>avis de confidentialité</privacy>.",
+    "messageHint": "Par exemple : les projets sur lesquels vous travaillez, le financement que vous envisagez ou la décision financière que vous devez prendre.",
+    "consent": "J’accepte que Vyomaris communique avec moi au sujet de cette demande, comme le décrit l’<privacy>avis de confidentialité</privacy>.",
     "sending": "Envoi en cours…",
     "retry": "Réessayer l’envoi",
     "send": "Envoyer la demande",

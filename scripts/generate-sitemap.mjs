@@ -7,8 +7,9 @@ const site = (process.env.SITE_URL || process.env.VITE_SITE_URL || 'https://www.
 const today = new Date().toISOString().slice(0, 10)
 const routes = [
   ['/', '1.0'], ['/about', '0.8'], ['/services', '0.9'],
-  ['/services/sred-consulting', '0.9'], ['/services/software-grants', '0.9'], ['/services/software-solutions', '0.9'],
-  ['/industries', '0.7'], ['/process', '0.7'], ['/insights', '0.7'], ['/calculator', '0.8'], ['/contact', '0.8'],
+  ['/services/sred-consulting', '0.9'], ['/services/startup-grants-funding', '0.9'],
+  ['/services/corporate-finance', '0.9'],
+  ['/industries', '0.7'], ['/process', '0.7'], ['/insights', '0.7'], ['/insights/knowledge-lab', '0.7'], ['/calculator', '0.8'], ['/contact', '0.8'],
 ]
 // Sample (placeholder) articles are excluded until real content is published.
 const articles = insights.filter((a) => !a.isSample).map((a) => [`/insights/${a.slug}`, '0.6', a.date])

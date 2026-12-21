@@ -13,7 +13,7 @@ import { Stagger, StaggerItem } from '../../components/motion/InView'
 import { industryImage } from '../../data/media'
 import { useIndustries } from '../../i18n/content'
 
-const practices = ['sred', 'grants', 'software']
+const practices = ['sred', 'grants', 'finance']
 
 /** Hero panel: four sector photographs in a mosaic, each with a glass name label that links to its section. */
 function IndustryMosaic() {

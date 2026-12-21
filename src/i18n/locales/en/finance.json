@@ -1,0 +1,332 @@
+{
+  "seo": {
+    "title": "Corporate Finance Advisory",
+    "description": "Independent corporate finance advice for Canadian businesses: financial strategy, capital raising, M&A, financial modelling and valuation, investment and risk, and restructuring."
+  },
+  "crumb": "Corporate Finance Advisory",
+  "hero": {
+    "label": "Corporate Finance Advisory",
+    "title": "Clear financial thinking for the decisions that shape your business.",
+    "intro": "Raising capital, buying a business or restructuring debt are hard to reverse. We help owners and leadership teams test each decision against a sound financial model, with every funding source counted, before they commit.",
+    "primary": "Discuss your situation",
+    "secondary": "See how we help"
+  },
+  "visual": {
+    "title": "Capital plan",
+    "caption": "Illustrative",
+    "layers": [
+      [
+        "Operating cash flow",
+        "Funds the base plan"
+      ],
+      [
+        "SR&ED and grants",
+        "Non-dilutive, timed realistically"
+      ],
+      [
+        "Debt",
+        "Preserves ownership, adds obligations"
+      ],
+      [
+        "Equity",
+        "For growth beyond the base plan"
+      ]
+    ],
+    "note": "Each source sequenced by cost, timing and conditions"
+  },
+  "toc": {
+    "overview": "Where we help",
+    "services": "Our services",
+    "approach": "How we work",
+    "connected": "One view of the business",
+    "advisors": "Your other advisors",
+    "faq": "Questions"
+  },
+  "overview": {
+    "title": "Where corporate finance advice makes a difference",
+    "intro": "Most owner-managed and growing companies do not need a full-time corporate finance team. They need experienced, independent analysis at the moments that matter.",
+    "lead": "We are typically brought in when a decision carries real financial consequences and the business wants an objective view before committing time, capital or ownership.",
+    "situationsTitle": "Typical moments we are brought in",
+    "situations": [
+      "Planning the next two to three years of growth and the capital it requires",
+      "Preparing to approach investors or lenders, especially for the first time",
+      "Evaluating an acquisition, merger or strategic partnership",
+      "Responding to an unsolicited offer for the business",
+      "Facing covenant pressure or a tightening cash position",
+      "Planning an ownership transition or a partial exit"
+    ]
+  },
+  "services": {
+    "title": "Our corporate finance services",
+    "intro": "Six areas of advice, engaged on their own or together. Each starts with the decision you need to make, not a standard deliverable.",
+    "challengesLabel": "Challenges we address",
+    "valueLabel": "How we add value",
+    "items": [
+      {
+        "id": "strategy",
+        "title": "Financial Strategy & Planning",
+        "summary": "Turning strategic intent into a financial plan: forecasts, budgets and capital requirements that leadership can manage against.",
+        "challenges": [
+          "Growth plans that are not reflected in a cash-flow forecast",
+          "Budgets built once a year and rarely revisited",
+          "Uncertainty about how much capital the plan really needs, and when"
+        ],
+        "value": [
+          "Integrated forecasts linking revenue, headcount, capital spending and cash",
+          "Scenario and sensitivity analysis on the assumptions that matter most",
+          "A capital plan that sequences funding by cost and timing, including SR&ED and grant cash flows"
+        ],
+        "cta": "Discuss your financial plan"
+      },
+      {
+        "id": "capital",
+        "title": "Capital Raising & Funding Advisory",
+        "summary": "Preparing your business to raise debt or equity on sound terms, and helping you choose the mix of capital that fits.",
+        "challenges": [
+          "Uncertainty about which type of capital suits the stage and risk of the business",
+          "Financial materials that do not answer the questions investors and lenders ask",
+          "Dilution or covenant terms accepted without a clear view of the alternatives"
+        ],
+        "value": [
+          "An assessment of the realistic options: equity, senior and subordinated debt, and non-dilutive funding",
+          "Preparation of the financial model, information materials and data room",
+          "Support in evaluating term sheets with your legal counsel; where a registered dealer is required, we work alongside one"
+        ],
+        "cta": "Prepare for a raise"
+      },
+      {
+        "id": "ma",
+        "title": "Mergers & Acquisitions (M&A)",
+        "summary": "Independent support for buying, merging with or selling a business, from early screening through to integration planning.",
+        "challenges": [
+          "Acquisition targets assessed on enthusiasm rather than evidence",
+          "Limited internal capacity to run a structured process alongside day-to-day operations",
+          "Integration risks considered only after the deal has closed"
+        ],
+        "value": [
+          "Target screening and strategic-fit assessment against agreed criteria",
+          "Valuation, deal-structure analysis and financial due diligence support",
+          "Integration and synergy planning built on realistic cost and timing assumptions"
+        ],
+        "cta": "Talk through a transaction"
+      },
+      {
+        "id": "modelling",
+        "title": "Financial Modelling & Valuation",
+        "summary": "Transparent financial models and well-reasoned valuations that hold up to scrutiny from boards, investors and buyers.",
+        "challenges": [
+          "Spreadsheets only one person understands, with assumptions hard-coded throughout",
+          "No defensible view of what the business, or a business unit, is worth",
+          "Decisions taken without testing how sensitive the outcome is to key assumptions"
+        ],
+        "value": [
+          "Structured three-statement models with clearly documented assumptions",
+          "Valuation analysis using methods suited to the business, such as discounted cash flow and market comparables; where a formal valuation report is required, we coordinate with a Chartered Business Valuator",
+          "Model reviews and a proper handover, so your team can maintain and use the model"
+        ],
+        "cta": "Request a model or valuation review"
+      },
+      {
+        "id": "risk",
+        "title": "Investment & Risk Advisory",
+        "summary": "A structured evaluation of major investments, from new systems and facilities to market entry, and of the risks that come with them.",
+        "challenges": [
+          "Capital spending approved without a consistent appraisal method",
+          "Financial exposures, such as customer concentration, currency or interest rates, that are never quantified",
+          "Large technology investments justified on benefits that are never measured"
+        ],
+        "value": [
+          "Investment appraisal on consistent criteria such as net present value, payback and strategic fit",
+          "Identification and quantification of key financial risks, with practical mitigation options",
+          "Post-investment reviews that track outcomes against the original business case"
+        ],
+        "cta": "Evaluate an investment"
+      },
+      {
+        "id": "restructuring",
+        "title": "Business Restructuring",
+        "summary": "Helping businesses under financial pressure stabilise cash, regain the confidence of lenders and stakeholders, and set a credible path forward.",
+        "challenges": [
+          "Short-term cash pressure crowding out longer-term decisions",
+          "Debt structures or covenants that no longer fit the business",
+          "Stakeholders who need a credible, well-evidenced plan before they will support it"
+        ],
+        "value": [
+          "Short-term cash-flow forecasting and a working-capital review",
+          "Operational and financial restructuring options, assessed on evidence",
+          "A turnaround plan and support in lender and stakeholder discussions, alongside your legal and insolvency advisors where required"
+        ],
+        "cta": "Request a confidential review"
+      }
+    ]
+  },
+  "approach": {
+    "title": "How an engagement works",
+    "intro": "Every engagement is scoped to a decision. You always know what we are working on, why, and what you will receive.",
+    "steps": [
+      [
+        "Understand the decision",
+        "We start with the decision in front of you, its timeline and its constraints, and agree what a useful answer looks like."
+      ],
+      [
+        "Build the evidence",
+        "We gather financial and operating data, build or review the model, and test the assumptions that drive the outcome."
+      ],
+      [
+        "Set out the options",
+        "You receive a clear comparison of the realistic options, with their financial impact, risks and trade-offs."
+      ],
+      [
+        "Support execution",
+        "If you go ahead, we support the process with investors, lenders, buyers or your board, alongside your other advisors."
+      ]
+    ]
+  },
+  "connected": {
+    "title": "One view of growth, funding and R&D",
+    "intro": "Corporate finance advice is stronger when it sees the whole business. Because Vyomaris also works on SR&ED and startup funding, we can bring those pieces into the same plan.",
+    "items": [
+      [
+        "Non-dilutive funding in the capital plan",
+        "SR&ED refunds and grant payments arrive on their own timelines. We model them realistically, so the plan never relies on cash before it can arrive.",
+        "/services/sred-consulting",
+        "SR&ED Consulting"
+      ],
+      [
+        "Grants that fit the financing strategy",
+        "Program conditions, matching requirements and reimbursement timing affect how much other capital you need. We plan them together.",
+        "/services/startup-grants-funding",
+        "Startup Investment, Grants & Funding"
+      ],
+      [
+        "Early estimates you can plan around",
+        "Our calculator gives a first indication of potential SR&ED credits, which we then test in the financial model before any plan relies on it.",
+        "/calculator",
+        "SR&ED calculator"
+      ]
+    ]
+  },
+  "advisors": {
+    "title": "Working alongside your advisors",
+    "intro": "We complement, rather than replace, the professionals you already rely on.",
+    "items": [
+      [
+        "Your accountant",
+        "Financial statements, tax filings and assurance stay with your accounting firm. We work from their figures and coordinate on timing."
+      ],
+      [
+        "Your legal counsel",
+        "Legal structuring, agreements and regulatory matters stay with your lawyers. We provide the financial analysis that informs them."
+      ],
+      [
+        "Regulated specialists",
+        "Where a transaction requires a registered securities dealer, a Chartered Business Valuator or a licensed insolvency trustee, we work alongside them, never in their place."
+      ]
+    ]
+  },
+  "faq": {
+    "title": "Questions about corporate finance advisory",
+    "items": [
+      {
+        "q": "What kind of business do you work with?",
+        "a": "We focus on owner-managed and growing Canadian businesses, including technology companies, that need experienced corporate finance support without building a full in-house team. If a situation is outside our scope, we will say so early."
+      },
+      {
+        "q": "Do you invest in or lend to businesses?",
+        "a": "No. Vyomaris is an advisory firm. We do not provide capital, hold client funds or trade securities, which keeps our advice independent of any particular financing outcome."
+      },
+      {
+        "q": "Can you guarantee that we will raise capital or complete a transaction?",
+        "a": "No. Outcomes depend on the business, market conditions and the decisions of investors, lenders and counterparties. Our role is to help you prepare thoroughly and decide with clear information."
+      },
+      {
+        "q": "How are corporate finance engagements priced?",
+        "a": "[Fee approach to be confirmed by Vyomaris, for example fixed-scope project fees or engagement-based fees]"
+      },
+      {
+        "q": "Is our information kept confidential?",
+        "a": "Yes. Engagements are covered by confidentiality terms, and sensitive information, particularly around transactions or restructuring, is shared only with the people who need it."
+      },
+      {
+        "q": "How does this relate to your SR&ED and funding services?",
+        "a": "Each can be engaged on its own. When used together, we coordinate them so the funding in your financial plan reflects the real timing and rules of each program."
+      }
+    ]
+  },
+  "disclaimer": "Corporate finance advisory services are general business and financial advice. Vyomaris is not a registered securities dealer or adviser, does not provide capital, and does not provide legal, tax, accounting or regulated investment advice. Where a transaction requires a registered or licensed professional, we work alongside one. No financing, transaction or valuation outcome is guaranteed.",
+  "cta": {
+    "title": "Facing a capital, transaction or valuation decision?",
+    "intro": "Start with a confidential conversation about the decision, your timeline and the information you have. We will tell you plainly where we can help.",
+    "secondary": "Visit Knowledge Lab"
+  },
+  "dashboard": {
+    "title": "Strategy dashboard",
+    "caption": "Illustrative",
+    "scenarios": {
+      "title": "Scenario plan",
+      "axis": "Cash position across the planning horizon",
+      "base": "Base",
+      "cautious": "Cautious",
+      "ambitious": "Ambitious"
+    },
+    "valuation": {
+      "title": "Valuation view",
+      "dcf": "Discounted cash flow",
+      "comps": "Market comparables",
+      "range": "Reasoned range"
+    },
+    "indicators": {
+      "title": "Decision indicators",
+      "items": [
+        "Cash runway",
+        "Ownership dilution",
+        "Covenant headroom"
+      ]
+    },
+    "chips": [
+      "Non-dilutive funding, timed realistically",
+      "Every assumption documented"
+    ]
+  },
+  "flow": {
+    "title": "Capital allocation in one view",
+    "intro": "Every engagement ends in a plan that shows where capital comes from, in what order, and what it is for.",
+    "sources": "Sources",
+    "plan": "Capital plan",
+    "uses": "Uses",
+    "usesItems": [
+      [
+        "Growth & hiring",
+        "Product, people and market expansion"
+      ],
+      [
+        "Acquisitions",
+        "Buying capability or market access"
+      ],
+      [
+        "Working capital",
+        "The gap between spending and cash received"
+      ]
+    ]
+  },
+  "sections": {
+    "overview": "Overview",
+    "capabilities": "Capabilities",
+    "process": "Process",
+    "challenges": "Challenges & solutions",
+    "why": "Why Vyomaris",
+    "faq": "FAQ"
+  },
+  "capabilities": {
+    "more": "See challenges & solutions"
+  },
+  "challenges": {
+    "title": "Business challenges, and how we resolve them",
+    "intro": "Choose an area to see the problems it addresses and what Vyomaris brings to each.",
+    "tabs": "Advisory areas"
+  },
+  "why": {
+    "title": "Why Vyomaris",
+    "intro": "Independent advice that sees the whole business, and works alongside the professionals you already trust."
+  }
+}

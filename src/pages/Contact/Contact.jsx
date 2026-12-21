@@ -13,7 +13,7 @@ import { submitEnquiry } from '../../services/enquiries'
 import { toUserMessage } from '../../lib/api/errors'
 import { isMockMode } from '../../lib/config'
 
-const serviceValues = ['sred', 'grants', 'software', 'unsure']
+const serviceValues = ['sred', 'grants', 'finance', 'unsure']
 
 const schema = {
   service: [rules.choice('service')],

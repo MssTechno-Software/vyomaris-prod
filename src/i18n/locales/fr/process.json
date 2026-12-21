@@ -12,17 +12,17 @@
     },
     {
       "title": "Comprendre",
-      "summary": "Nous approfondissons vos travaux techniques, votre situation financière et vos systèmes existants.",
+      "summary": "Nous approfondissons vos travaux techniques, votre situation financière et vos dossiers existants.",
       "detail": [
         "Entrevues techniques avec votre équipe",
         "Examen de la documentation existante",
-        "Contexte financier et technologique"
+        "Contexte financier et commercial"
       ],
       "outcome": "Un portrait clair de vos travaux et de vos preuves."
     },
     {
       "title": "Évaluer",
-      "summary": "Nous évaluons en toute franchise le potentiel RS&DE, l’admissibilité au financement ou vos besoins logiciels.",
+      "summary": "Nous évaluons en toute franchise le potentiel RS&DE, l’admissibilité au financement ou vos options financières.",
       "detail": [
         "Évaluation de l’admissibilité et de la pertinence",
         "Repérage des risques et des lacunes",
@@ -42,13 +42,13 @@
     },
     {
       "title": "Réaliser",
-      "summary": "Nous préparons la documentation, appuyons vos demandes ou développons votre logiciel.",
+      "summary": "Nous préparons la documentation, appuyons vos demandes ou bâtissons votre modèle financier.",
       "detail": [
         "Soutien à la préparation des demandes et des réclamations",
-        "Conception et livraison du logiciel",
+        "Modèles financiers et documents de financement",
         "Suivis réguliers de l’avancement"
       ],
-      "outcome": "Des demandes bien étayées et un logiciel fonctionnel."
+      "outcome": "Des demandes bien étayées et des analyses prêtes pour la décision."
     },
     {
       "title": "Accompagner et croître",
@@ -56,18 +56,18 @@
       "detail": [
         "Soutien lors des examens et des suivis",
         "Bonnes pratiques de documentation toute l’année",
-        "Soutien logiciel continu"
+        "Accompagnement continu en financement et en finance"
       ],
       "outcome": "Un partenaire à long terme, pas une transaction ponctuelle."
     }
   ],
   "seo": {
     "title": "Notre processus",
-    "description": "La méthode Vyomoris : découvrir, comprendre, évaluer, planifier, réaliser, puis accompagner et croître."
+    "description": "La méthode Vyomaris : découvrir, comprendre, évaluer, planifier, réaliser, puis accompagner et croître."
   },
   "hero": {
     "title": "Un processus clair en six étapes pour chaque mandat.",
-    "intro": "Qu’il s’agisse d’une demande RS&DE, d’une demande de financement ou d’un nouveau logiciel, notre façon de travailler reste la même. Vous savez toujours ce qui s’en vient, ce dont nous avons besoin de vous et ce que vous recevrez."
+    "intro": "Qu’il s’agisse d’une demande RS&DE, d’une demande de financement ou d’un conseil en finance d’entreprise, notre façon de travailler reste la même. Vous savez toujours ce qui s’en vient, ce dont nous avons besoin de vous et ce que vous recevrez."
   },
   "aria": "Étapes du processus",
   "stepOf": "Étape {{n}} sur {{total}}",

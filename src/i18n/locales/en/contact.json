@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Contact us",
-    "description": "Contact Vyomoris about SR&ED consulting, software funding or software solutions. Tell us about your project and we’ll respond."
+    "description": "Contact Vyomaris about SR&ED consulting, startup grants and funding, or corporate finance advisory. Tell us about your project and we’ll respond."
   },
   "titleConsult": "Book a consultation.",
   "title": "Tell us about your project.",
@@ -39,8 +39,8 @@
     "phone": "Phone",
     "optional": "Optional",
     "message": "How can we help?",
-    "messageHint": "For example: the projects you’re working on, funding you’re considering, or what you need built.",
-    "consent": "I agree that Vyomoris may contact me about this enquiry, as described in the <privacy>privacy notice</privacy>.",
+    "messageHint": "For example: the projects you’re working on, the funding you’re considering, or the financial decision you’re facing.",
+    "consent": "I agree that Vyomaris may contact me about this enquiry, as described in the <privacy>privacy notice</privacy>.",
     "sending": "Sending enquiry…",
     "retry": "Try sending again",
     "send": "Send enquiry",

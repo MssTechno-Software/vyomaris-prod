@@ -35,7 +35,7 @@ export default function PanelHero({ crumbs, title, intro, actions, visual, image
               ))}
             </ol>
           </motion.nav>
-          <h1 className="text-display mt-8 max-w-[17ch] lg:text-[clamp(2.75rem,1.2rem+2.6vw,4.1rem)]">
+          <h1 className="text-display mt-8 max-w-[22ch] text-balance lg:text-[clamp(2.75rem,1.2rem+2.6vw,4.1rem)]">
             <MaskedHeadline text={title} reduce={reduce} delay={0.08} />
           </h1>
           {intro && <motion.p {...step(0.4)} className="text-lead mt-6 max-w-[35rem] text-slate">{intro}</motion.p>}

@@ -1,11 +1,10 @@
-import { FlaskConical, Landmark, Cpu, CodeXml, Lightbulb } from 'lucide-react'
+import { FlaskConical, Landmark, Cpu, Lightbulb } from 'lucide-react'
 
 /** Flat, category-coded cover art for articles (no stock imagery needed). */
 const styles = {
   'SR&ED': { bg: 'bg-forest', fg: 'text-champagne', line: 'bg-white/15', icon: FlaskConical },
-  'Software Funding': { bg: 'bg-champagne', fg: 'text-forest', line: 'bg-ink/10', icon: Landmark },
+  'Startup Funding': { bg: 'bg-champagne', fg: 'text-forest', line: 'bg-ink/10', icon: Landmark },
   Technology: { bg: 'bg-forest', fg: 'text-sage', line: 'bg-white/15', icon: Cpu },
-  'Software Development': { bg: 'bg-navy', fg: 'text-champagne', line: 'bg-white/15', icon: CodeXml },
   'Business Innovation': { bg: 'bg-emerald', fg: 'text-white', line: 'bg-white/20', icon: Lightbulb },
 }
 

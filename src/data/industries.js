@@ -1,6 +1,6 @@
 import { Cpu, Rocket, Microscope, HeartPulse, Factory, Briefcase } from 'lucide-react'
 
-/** Sector structure; text is translated (industries namespace, `items`). Sectors listed here are PROPOSED and should be confirmed by Vyomoris before launch. */
+/** Sector structure; text is translated (industries namespace, `items`). Sectors listed here are PROPOSED and should be confirmed by Vyomaris before launch. */
 export const industries = [
   {
     id: 'technology',

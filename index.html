@@ -7,9 +7,9 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon.png" />
     <meta name="theme-color" content="#ffffff" />
     <!-- Per-route title/description/OG tags are rendered by <Seo/> (React 19 metadata hoisting). These are defaults for crawlers that do not run JS. -->
-    <title>Vyomoris — SR&amp;ED Consulting, Software Funding &amp; Software Solutions</title>
-    <meta name="description" data-static content="Vyomoris helps innovative companies identify SR&amp;ED tax incentives, navigate software funding programs, and build the software that drives their growth." />
-    <meta property="og:site_name" content="Vyomoris" />
+    <title>Vyomaris — SR&amp;ED Consulting, Startup Funding &amp; Corporate Finance</title>
+    <meta name="description" data-static content="Vyomaris helps Canadian businesses prepare SR&amp;ED claims, find suitable grants, startup financing and investment, and make sound corporate finance decisions." />
+    <meta property="og:site_name" content="Vyomaris" />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="/og-image.png" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -75,7 +75,7 @@
         </div>
         <span class="vy-pl-bar" aria-hidden="true"><span class="vy-pl-fill"></span></span>
       </div>
-      <span class="vy-sr" id="vy-pl-label">Loading Vyomoris</span>
+      <span class="vy-sr" id="vy-pl-label">Loading Vyomaris</span>
     </div>
     <script>
       // Runs before the app: lock scroll, mark repeat loads in this session, localise the status, add a failsafe.
@@ -84,14 +84,14 @@
         d.classList.add('vy-loading');
         try {
           if (sessionStorage.getItem('vy_seen')) d.classList.add('vy-quick');
-          if (localStorage.getItem('vyomoris_language') === 'fr') { d.lang = 'fr-CA'; document.getElementById('vy-pl-label').textContent = 'Chargement de Vyomoris'; }
+          if (localStorage.getItem('vyomoris_language') === 'fr') { d.lang = 'fr-CA'; document.getElementById('vy-pl-label').textContent = 'Chargement de Vyomaris'; }
         } catch (e) {}
         // If the app cannot start, never leave visitors behind the loader.
         setTimeout(function () { if (document.getElementById('vy-preloader')) { el.classList.add('is-done'); d.classList.remove('vy-loading'); setTimeout(function () { el.remove(); }, 1100); } }, 12000);
       })();
     </script>
     <div id="root"></div>
-    <noscript>Vyomoris requires JavaScript for the best experience. Contact: [contact email placeholder]</noscript>
+    <noscript>Vyomaris requires JavaScript for the best experience. Contact: [contact email placeholder]</noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

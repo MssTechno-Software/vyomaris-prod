@@ -4,7 +4,7 @@ import PhotoFrame from '../../components/common/PhotoFrame'
 import Placeholder, { PlaceholderNote } from '../../components/common/Placeholder'
 import { FadeUp, Stagger, StaggerItem } from '../../components/motion/InView'
 import { media } from '../../data/media'
-import { FlaskConical, Landmark, CodeXml } from 'lucide-react'
+import { FlaskConical, Landmark, ChartNoAxesCombined } from 'lucide-react'
 import CtaBand from '../../components/sections/CtaBand'
 import Button from '../../components/ui/Button'
 import { Trans, useTranslation } from 'react-i18next'
@@ -27,7 +27,7 @@ export default function About() {
           <div className="glass absolute bottom-4 left-4 right-4 z-10 rounded-[1.25rem] p-4 sm:bottom-6 sm:left-6 sm:right-auto sm:w-72 sm:p-5">
             <p className="text-[0.75rem] font-semibold uppercase tracking-[0.12em] text-gold-ink">{t('hero.teamTitle')}</p>
             <ul className="mt-3 grid gap-2 text-[0.92rem] text-ink">
-              {t('hero.team', { returnObjects: true }).map((label, i) => [[FlaskConical, Landmark, CodeXml][i], label]).map(([I, label]) => (
+              {t('hero.team', { returnObjects: true }).map((label, i) => [[FlaskConical, Landmark, ChartNoAxesCombined][i], label]).map(([I, label]) => (
                 <li key={label} className="flex items-center gap-2.5"><span className="grid size-7 place-items-center rounded-lg bg-forest text-champagne"><I aria-hidden className="size-3.5" /></span>{label}</li>
               ))}
             </ul>

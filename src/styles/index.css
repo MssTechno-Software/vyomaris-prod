@@ -229,7 +229,7 @@
   :where(.group):hover &, :where(.group):focus-visible & { background-size: 100% 1px; }
 }
 
-/* Data-flow dashes along connector lines (Software Solutions visual). */
+/* Data-flow dashes along connector lines. */
 @keyframes dashflow { to { stroke-dashoffset: -64; } }
 /* Soft light that drifts across emerald / navy bands. */
 @keyframes drift {

@@ -1,0 +1,522 @@
+{
+  "seo": {
+    "title": "Knowledge Lab",
+    "description": "Knowledge Lab by Vyomaris: research notes, analysis and practical frameworks on strategy, corporate finance, markets and leadership for business decision-makers."
+  },
+  "crumb": "Knowledge Lab",
+  "hero": {
+    "label": "Knowledge Lab",
+    "title": "Research, analysis and perspectives for business decision-makers.",
+    "intro": "Knowledge Lab is the Vyomaris editorial platform. It brings together research notes, analysis and practical frameworks on strategy, corporate finance, markets and leadership, written for owners, founders and executives who want to decide with better information.",
+    "note": "Pieces shown are editorial samples for review and are not yet published",
+    "browse": "Browse the library",
+    "standards": "Our editorial standards"
+  },
+  "topics": {
+    "all": "All topics",
+    "industry": "Industry Research & Insights",
+    "strategy": "Business Strategy & Analysis",
+    "finance": "Corporate Finance Insights",
+    "market": "Market Intelligence",
+    "cases": "Case Studies",
+    "leadership": "Leadership Perspectives",
+    "publications": "Expert Articles & Publications"
+  },
+  "formats": {
+    "brief": "Research note",
+    "analysis": "Analysis",
+    "guide": "Guide",
+    "case": "Illustrative case",
+    "perspective": "Perspective",
+    "article": "Expert article"
+  },
+  "status": "Editorial sample · Not yet published",
+  "featured": "Featured",
+  "readMore": "Read more",
+  "readMoreAria": "Read more: {{title}}",
+  "list": {
+    "aria": "Knowledge Lab library",
+    "title": "The library",
+    "filter": "Filter by topic",
+    "count_one": "{{count}} piece",
+    "count_other": "{{count}} pieces",
+    "empty": "No pieces in this topic yet.",
+    "showAll": "Show all topics"
+  },
+  "standards": {
+    "title": "Our editorial standards",
+    "intro": "Knowledge Lab is only useful if readers can trust it. These principles apply to everything we publish.",
+    "items": [
+      [
+        "Evidence before opinion",
+        "Where we cite research or data, we name the source so readers can check it. We do not publish figures we cannot attribute."
+      ],
+      [
+        "Clearly labelled formats",
+        "Every piece is labelled as a research note, analysis, guide, perspective or illustrative case, so you know what kind of reading it is."
+      ],
+      [
+        "Reviewed before publishing",
+        "Pieces are reviewed for accuracy by a qualified professional before publication, and updated when rules or conditions change."
+      ]
+    ]
+  },
+  "article": {
+    "back": "Back to Knowledge Lab",
+    "notFound": "Piece not found",
+    "notFoundBody": "It may have moved or been removed.",
+    "takeaways": "Key takeaways",
+    "sample": "Editorial sample: illustrative content, not yet reviewed or published",
+    "topic": "Topic",
+    "format": "Format",
+    "author": "Vyomaris Knowledge Lab",
+    "disclaimer": "This piece is general information for business decision-makers. It is not financial, investment, legal or tax advice. Confirm current rules and conditions with a qualified professional before acting.",
+    "more": "More from Knowledge Lab"
+  },
+  "cta": {
+    "title": "Working through a decision we should write about?",
+    "intro": "Tell us the question you are facing. Topics raised by business leaders help shape what Knowledge Lab covers next, and if you need advice on your own situation, we can talk about that too.",
+    "primary": "Suggest a topic"
+  },
+  "items": {
+    "capital-plan-with-non-dilutive-funding": {
+      "title": "Counting every source: a capital plan that includes SR&ED and grants",
+      "summary": "Equity, debt, tax credits and grants differ in cost, timing and conditions. A capital plan that sequences them deliberately reduces both dilution and cash surprises.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Most growing companies think about capital one source at a time: a bank line this year, an equity round next year, an SR&ED claim when the tax return is filed. Each decision may be sensible on its own. Taken together, they can leave the business short of cash at the wrong moment, or giving up more ownership than it needed to."
+        },
+        {
+          "type": "h2",
+          "text": "Four sources, four different profiles"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Equity: no repayment obligation, but it dilutes ownership and usually brings investor rights and expectations.",
+            "Debt: preserves ownership, but adds fixed obligations and covenants that limit flexibility when results fall short.",
+            "SR&ED investment tax credits: claimed after eligible work is done and the tax return is filed, so the cash arrives well after the spending.",
+            "Grants and contributions: usually tied to an approved project, with conditions and reporting, and in many programs paid as a reimbursement after eligible costs are incurred."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "No source is better than another in the abstract. Their cost, timing and conditions differ, and a good plan reflects those differences explicitly."
+        },
+        {
+          "type": "h2",
+          "text": "Sequence by timing, not only by cost"
+        },
+        {
+          "type": "p",
+          "text": "Non-dilutive funding is attractive because it does not reduce ownership, but timing is its constraint. If a grant reimburses costs after they are incurred, or an SR&ED refund depends on a claim filed after year-end, the business must fund that spending first. A sound capital plan shows where bridging is needed and how it will be provided."
+        },
+        {
+          "type": "blockquote",
+          "text": "Count non-dilutive funding in the plan, but only from the date it can realistically arrive."
+        },
+        {
+          "type": "h2",
+          "text": "Watch the interactions"
+        },
+        {
+          "type": "p",
+          "text": "Government assistance, including many grants, can reduce the expenditures eligible for SR&ED. Loan covenants may restrict new borrowing. Investor agreements can limit how future capital is raised. These interactions are easy to miss when each source is handled by a different person at a different time."
+        },
+        {
+          "type": "h2",
+          "text": "A practical starting point"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Build a monthly cash-flow forecast that covers your planning horizon.",
+            "Place each expected funding source in the month cash is realistically received, not the month it is approved or claimed.",
+            "Identify the gaps and decide in advance how each one will be bridged.",
+            "Revisit the plan regularly, and whenever a major assumption changes."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Program rules change. Confirm current requirements with the relevant authority or a qualified advisor before relying on any specific source of funding."
+        }
+      ],
+      "takeaways": [
+        "Equity, debt, SR&ED and grants differ in cost, timing and conditions.",
+        "Non-dilutive funding often arrives after the spending it supports, so bridging must be planned.",
+        "Funding sources interact: plan them together rather than one at a time."
+      ]
+    },
+    "quality-of-earnings-what-buyers-test": {
+      "title": "Quality of earnings: what buyers and investors test before they commit",
+      "summary": "Reported profit is where a diligence review starts, not where it ends. Understanding how earnings are tested helps owners prepare long before a transaction.",
+      "body": [
+        {
+          "type": "p",
+          "text": "When a buyer or investor reviews a business, the net income in the financial statements is rarely the figure they rely on. They want to know how much of that profit is sustainable, how much is one-off, and how much depends on accounting choices. This work is usually called a quality of earnings review."
+        },
+        {
+          "type": "h2",
+          "text": "What a review typically examines"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Normalisation adjustments: one-time costs, owner compensation above or below market, and non-recurring revenue.",
+            "Revenue quality: customer concentration, contract terms, recurring versus project revenue, and how revenue is recognised.",
+            "Working capital: whether receivables, inventory and payables are at normal levels, and how they move through the year.",
+            "Cost structure: which costs are fixed, which are variable, and which have been deferred.",
+            "Cash conversion: how reliably reported earnings turn into operating cash flow."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Why it matters to value"
+        },
+        {
+          "type": "p",
+          "text": "Many private-company transactions are priced with reference to an adjusted earnings measure such as EBITDA. Every adjustment the buyer does not accept lowers that earnings base, and with it the price. Disputes over adjustments are a frequent reason for terms to be renegotiated late in a process."
+        },
+        {
+          "type": "blockquote",
+          "text": "Adjustments that cannot be supported with evidence tend to be challenged, and they tend to be challenged late."
+        },
+        {
+          "type": "h2",
+          "text": "Preparing before you need to"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Keep monthly financial statements on a consistent basis, reconciled and reviewed.",
+            "Document the rationale and evidence for any adjustment you expect to propose.",
+            "Understand your own working-capital pattern before a buyer analyses it for you.",
+            "Separate personal and business expenses well in advance."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A sell-side review, prepared with your accountant and advisors before going to market, lets you address issues on your own timeline rather than the buyer’s."
+        }
+      ],
+      "takeaways": [
+        "Buyers rely on adjusted, sustainable earnings rather than reported profit.",
+        "Unsupported adjustments are a common cause of late renegotiation.",
+        "Preparing financial records early keeps owners in control of the story."
+      ]
+    },
+    "three-scenarios-not-one-forecast": {
+      "title": "Three scenarios, not one forecast: planning under uncertainty",
+      "summary": "A single forecast invites false confidence. A small set of well-built scenarios helps leadership teams see their options and agree in advance on how to respond.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Most annual plans rest on a single forecast. It becomes the budget, the basis for hiring and the number the business is measured against. When conditions change, the forecast is often quietly set aside rather than used to make a decision."
+        },
+        {
+          "type": "h2",
+          "text": "What scenario planning adds"
+        },
+        {
+          "type": "p",
+          "text": "Scenario planning replaces one forecast with a small number of internally consistent views of the future. The aim is not to predict which will happen, but to understand how the business performs in each, and which decisions would change as a result."
+        },
+        {
+          "type": "h2",
+          "text": "Building useful scenarios"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Identify the two or three drivers that most affect results, such as sales volume, pricing, hiring pace or a key customer.",
+            "Build a base, a cautious and an ambitious case by moving those drivers together, not one line at a time.",
+            "Run each scenario through the full financial model, including cash and financing needs.",
+            "Agree trigger points: the observable signals that tell you which scenario is unfolding."
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "The value of a scenario lies less in its numbers than in the decision you agree to make if it happens."
+        },
+        {
+          "type": "h2",
+          "text": "Turning scenarios into decisions"
+        },
+        {
+          "type": "p",
+          "text": "For each scenario, leadership agrees in advance what it would do: slow hiring, draw on a credit facility, accelerate a launch or seek additional capital. When a trigger point is reached, the response is already understood and the discussion moves faster."
+        },
+        {
+          "type": "p",
+          "text": "Review the scenarios regularly. As actual results arrive, the range narrows and the plan becomes more reliable."
+        }
+      ],
+      "takeaways": [
+        "A single forecast hides the range of likely outcomes.",
+        "Good scenarios move key drivers together and flow through to cash.",
+        "Agreeing trigger points and responses in advance speeds up decisions."
+      ]
+    },
+    "reading-industry-research-critically": {
+      "title": "How to read an industry report before acting on it",
+      "summary": "Industry research can sharpen a strategy or mislead it. A short checklist helps executives judge how much weight a report deserves.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Executives are surrounded by industry research: market-size estimates, growth forecasts, surveys and benchmark reports. Used well, it tests assumptions. Used uncritically, it can give a weak plan the appearance of evidence."
+        },
+        {
+          "type": "h2",
+          "text": "Five questions to ask of any report"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Who produced it, and why? Research sponsored by vendors or industry bodies can be accurate, but its framing often reflects the sponsor’s interests.",
+            "How was the data gathered? Check the sample, who was surveyed and the period covered.",
+            "How is the market defined? Market-size figures depend heavily on what is included, and definitions vary widely between reports.",
+            "Is it a measurement or a forecast? Forecasts embed assumptions; find them before relying on the result.",
+            "Does it apply to you? National or global averages may say little about a particular region, customer segment or company size."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Prefer primary and official sources"
+        },
+        {
+          "type": "p",
+          "text": "In Canada, official statistics from Statistics Canada, public company filings and program information published directly by government departments are generally more transparent about their methods than secondary summaries. When a secondary source quotes a figure, trace it back to the original."
+        },
+        {
+          "type": "blockquote",
+          "text": "A statistic without a source, a method and a date is an anecdote with a number attached."
+        },
+        {
+          "type": "h2",
+          "text": "Use research to test, not to decide"
+        },
+        {
+          "type": "p",
+          "text": "The best use of industry research is to challenge internal assumptions. If your plan assumes growth well ahead of what credible sources suggest, the plan needs a clear explanation of why. Research informs the decision; it does not make it."
+        }
+      ],
+      "takeaways": [
+        "Check who produced research, how and why before relying on it.",
+        "Market definitions and forecast assumptions drive most headline figures.",
+        "Trace figures back to primary and official sources wherever possible."
+      ]
+    },
+    "lightweight-market-intelligence-routine": {
+      "title": "A lightweight market-intelligence routine for growing companies",
+      "summary": "Market intelligence does not require a dedicated team. A simple, regular routine built on public sources and customer conversations keeps leadership better informed.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Large organisations often have teams that track competitors and markets. Growing companies rarely do, so intelligence arrives informally and unevenly: through a lost deal, a conference conversation or a news alert. A lightweight routine makes it systematic without making it expensive."
+        },
+        {
+          "type": "h2",
+          "text": "Decide what you need to know"
+        },
+        {
+          "type": "p",
+          "text": "Start with the decisions intelligence should inform: pricing, product direction, hiring, expansion or partnerships. A short list of questions keeps the effort focused and avoids collecting information nobody uses."
+        },
+        {
+          "type": "h2",
+          "text": "Sources worth monitoring"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Customers and lost prospects: structured conversations about the alternatives they considered and why they chose as they did.",
+            "Competitor signals: product announcements, pricing pages, job postings and public filings where available.",
+            "Public policy and programs: funding announcements, regulatory consultations and procurement notices relevant to your sector.",
+            "Official data: statistics on your industry and region from national and provincial statistical agencies.",
+            "Partners and suppliers: changes in lead times, pricing or demand that often signal wider market movement."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Make it a routine"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Give each source a named owner.",
+            "Summarise findings monthly on a single page: what changed, and what it might mean.",
+            "Review the summary at a regular leadership meeting and record the decisions it informs."
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "Intelligence only matters if it reaches the people making decisions, in time to affect them."
+        },
+        {
+          "type": "p",
+          "text": "Gather information only from legitimate public sources and open conversations, never from confidential material that belongs to others."
+        }
+      ],
+      "takeaways": [
+        "Anchor market intelligence to the decisions it should inform.",
+        "Public sources and customer conversations cover most needs.",
+        "A named owner and a monthly one-page summary keep it going."
+      ]
+    },
+    "preparing-for-a-first-institutional-raise": {
+      "title": "Preparing a software company for its first institutional raise",
+      "summary": "A composite, hypothetical scenario showing how a growing software business might prepare its finances, funding plan and materials before approaching institutional investors.",
+      "body": [
+        {
+          "type": "p",
+          "text": "This is an illustrative case. The company and events are hypothetical and do not describe a Vyomaris client or engagement."
+        },
+        {
+          "type": "h2",
+          "text": "The situation"
+        },
+        {
+          "type": "p",
+          "text": "A Canadian business-software company has grown on customer revenue and founder investment. It has claimed SR&ED in previous years and has been approved for a government-funded project. The founders now want to raise outside equity to accelerate product development and sales hiring."
+        },
+        {
+          "type": "h2",
+          "text": "The questions it faces"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "How much capital does the plan actually require, and over what period?",
+            "How do SR&ED refunds and grant payments affect the size and timing of the raise?",
+            "Are the financial records ready for investor due diligence?",
+            "What valuation range is reasonable, and what drives it?"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "How preparation might proceed"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Build an integrated financial model linking hiring, product milestones, revenue and cash.",
+            "Place the expected timing of SR&ED refunds and grant reimbursements in the cash forecast, and check how the grant affects the SR&ED claim.",
+            "Prepare normalised historical financials and a clear explanation of recurring revenue.",
+            "Develop a reasoned valuation view using methods suited to a growth-stage company.",
+            "Organise a data room and anticipate the questions investors are likely to ask."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "What the case illustrates"
+        },
+        {
+          "type": "p",
+          "text": "The value of preparation lies less in any single document than in consistency: the model, the materials and the conversation with investors tell the same story, and non-dilutive funding is reflected accurately rather than optimistically. Every company’s situation differs, and outcomes depend on the business, the market and the decisions of investors."
+        }
+      ],
+      "takeaways": [
+        "Size the raise from an integrated model, not a round number.",
+        "Reflect SR&ED and grant timing accurately in the cash forecast.",
+        "Consistency between model, materials and narrative builds investor confidence."
+      ]
+    },
+    "the-finance-conversation-founders-postpone": {
+      "title": "The finance conversation founders tend to postpone",
+      "summary": "Many founders strengthen financial leadership only when a raise, a lender request or a cash squeeze forces it. Starting earlier is usually easier and less costly.",
+      "body": [
+        {
+          "type": "p",
+          "text": "In a company’s early years, finance is often a part-time responsibility: bookkeeping is outsourced, the accountant prepares year-end statements and tax filings, and the founder holds the numbers in their head. That model works until the business reaches a point where decisions depend on financial information nobody is producing."
+        },
+        {
+          "type": "h2",
+          "text": "Signs the moment has arrived"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Monthly results arrive weeks after month-end, if at all.",
+            "Investors, lenders or a board ask questions the business cannot answer quickly.",
+            "Cash surprises occur even though the business is growing.",
+            "Major decisions, such as hiring, pricing or an acquisition, are made without a financial model behind them."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Options short of a full-time CFO"
+        },
+        {
+          "type": "p",
+          "text": "Strengthening financial leadership does not have to begin with a senior full-time hire. Options include a part-time or fractional finance lead, an advisor engaged for a specific decision, or upgrading existing bookkeeping to produce timely management accounts. The right choice depends on the complexity of the business and the decisions ahead."
+        },
+        {
+          "type": "blockquote",
+          "text": "Good financial information is cheapest to build before it is urgently needed."
+        },
+        {
+          "type": "h2",
+          "text": "What good looks like"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Monthly management accounts delivered on a predictable schedule.",
+            "A rolling cash-flow forecast that leadership reviews regularly.",
+            "A financial model that supports major decisions.",
+            "Clear ownership of finance processes, controls and relationships with accountants, lenders and investors."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The decision is ultimately about risk and timing. Building this capability before a raise or a transaction is almost always easier than building it during one."
+        }
+      ],
+      "takeaways": [
+        "Late, incomplete financial information is a signal to act.",
+        "A full-time CFO is one option among several, not the only one.",
+        "Finance capability is easier to build before a transaction than during it."
+      ]
+    }
+  },
+  "about": {
+    "label": "About Knowledge Lab",
+    "title": "An editorial platform built to inform decisions",
+    "body": "Each piece starts from a question business leaders actually face, and is written to be useful on its own, whether or not you ever work with us."
+  },
+  "featuredSection": {
+    "label": "Featured",
+    "title": "Featured research and insights"
+  },
+  "categories": {
+    "label": "Research areas",
+    "title": "Explore by topic",
+    "intro": "Seven areas of focus, from industry research to leadership.",
+    "browse": "Browse {{topic}}",
+    "descriptions": {
+      "industry": "How sectors are changing, and how to read the research behind the headlines.",
+      "strategy": "Frameworks for planning, prioritising and deciding under uncertainty.",
+      "finance": "Capital planning, funding and the financial side of growth.",
+      "market": "Practical ways to track competitors, customers and policy.",
+      "cases": "Worked examples that show how decisions come together in practice.",
+      "leadership": "Building the leadership and capabilities a growing company needs.",
+      "publications": "Longer-form expert articles on topics that call for depth."
+    }
+  },
+  "reports": {
+    "label": "Reports & case studies",
+    "title": "In-depth reports and illustrative cases",
+    "intro": "Longer-form pieces: research notes, expert articles and worked examples."
+  },
+  "latest": {
+    "label": "Library",
+    "title": "Latest insights"
+  },
+  "visual": {
+    "network": "Knowledge map",
+    "signal": "Market signal",
+    "caption": "Illustrative",
+    "bringForward": "Bring “{{title}}” to the front"
+  }
+}

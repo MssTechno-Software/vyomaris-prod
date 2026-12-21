@@ -2,13 +2,16 @@
  * TEMPORARY IMAGERY — single source of truth for every photo on the site.
  *
  * All images are currently served from the Unsplash CDN (free to use under the Unsplash licence).
- * To replace one with a Vyomoris photo, change only its `src`:
+ * To replace one with a Vyomaris photo, change only its `src`:
  *   - a local file:  import heroLab from '../assets/photos/hero-lab.webp'  →  src: heroLab
  *   - another CDN:   src: 'https://cdn.example.com/hero-lab.jpg'
  * Components never hard-code URLs, so nothing else needs to change.
  *
  * `tone` is the brand colour shown while the image loads and if it fails to load.
  */
+import aboutHeroTeam from '../assets/photos/about-hero-team.webp'
+import aboutOfficeToronto from '../assets/photos/about-office-toronto.webp'
+
 const unsplash = (id) => `https://images.unsplash.com/photo-${id}`
 
 export const media = {
@@ -22,11 +25,6 @@ export const media = {
     src: unsplash('1454165804606-c3d57bc86b40'),
     alt: 'Hands drafting a project plan on paper beside a laptop',
     tone: 'sand',
-  },
-  heroSoftware: {
-    src: unsplash('1551434678-e076c223a692'),
-    alt: 'Software developers working together at large monitors in a bright office',
-    tone: 'navy',
   },
 
   /* Section imagery */
@@ -42,17 +40,15 @@ export const media = {
   },
 
   /* Inner pages */
-  aboutHero: { src: unsplash('1542744173-8e7e53415bb0'), alt: 'Advisors and a client team in a working session around a meeting table', tone: 'forest' },
+  aboutHero: { src: aboutHeroTeam, alt: 'Advisors and an engineer reviewing a project together at laptops, with the Toronto skyline behind them', tone: 'forest' },
   aboutStory: { src: unsplash('1522071820081-009f0129c71c'), alt: 'A small team working together at laptops around one table', tone: 'sand' },
   aboutDetail: { src: unsplash('1484480974693-6ca0a78fb36b'), alt: 'Hand writing technical notes in a notebook', tone: 'sand' },
-  aboutPhilosophy: { src: unsplash('1497366216548-37526070297c'), alt: '', tone: 'forest' },
+  aboutPhilosophy: { src: aboutOfficeToronto, alt: '', tone: 'forest' },
   serviceSred: { src: unsplash('1582719471384-894fbb16e074'), alt: 'Researcher examining samples under a microscope', tone: 'forest' },
   serviceGrants: { src: unsplash('1454165804606-c3d57bc86b40'), alt: 'Planning a project budget on paper beside a laptop', tone: 'sand' },
-  serviceSoftware: { src: unsplash('1551434678-e076c223a692'), alt: 'Software developers working together at large monitors', tone: 'navy' },
   sredBench: { src: unsplash('1579154204601-01588f351e67'), alt: 'Laboratory bench with research equipment', tone: 'forest' },
   sredRecords: { src: unsplash('1434030216411-0b793f4b4173'), alt: 'Technical records being written up at a desk', tone: 'sand' },
   grantsPlanning: { src: unsplash('1543286386-713bdd548da4'), alt: 'Growth chart sketched on paper with a ruler and pen', tone: 'sand' },
-  softwareCode: { src: unsplash('1555066931-4365d14bab8c'), alt: 'Source code on a laptop screen', tone: 'navy' },
   processWorkshop: { src: unsplash('1531482615713-2afd69097998'), alt: 'A team reviewing work together at laptops', tone: 'forest' },
   contactMeeting: { src: unsplash('1556761175-b413da4baf72'), alt: '', tone: 'forest' },
 
@@ -80,11 +76,6 @@ export const media = {
     alt: 'Close-up of a printed circuit board',
     tone: 'navy',
   },
-  insightSoftware: {
-    src: unsplash('1498050108023-c5249f4df085'),
-    alt: 'Laptop showing source code on a clean desk',
-    tone: 'navy',
-  },
   insightInnovation: {
     src: unsplash('1556761175-b413da4baf72'),
     alt: 'Colleagues discussing ideas around a table in an open office',
@@ -97,9 +88,8 @@ export const mediaKey = new Map(Object.entries(media).map(([k, v]) => [v, k]))
 
 export const insightCover = {
   'SR&ED': media.insightSred,
-  'Software Funding': media.insightFunding,
+  'Startup Funding': media.insightFunding,
   Technology: media.insightTechnology,
-  'Software Development': media.insightSoftware,
   'Business Innovation': media.insightInnovation,
 }
 

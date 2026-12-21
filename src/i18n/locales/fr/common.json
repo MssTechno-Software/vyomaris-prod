@@ -12,7 +12,11 @@
     "allServices": "Tous les services",
     "contactUs": "Nous joindre",
     "company": "Entreprise",
-    "getInTouch": "Communiquer avec nous"
+    "getInTouch": "Communiquer avec nous",
+    "insightsArticles": "Articles et guides",
+    "insightsArticlesDesc": "Des guides clairs sur la R-D, le financement et la croissance",
+    "knowledgeLab": "Laboratoire du savoir",
+    "knowledgeLabDesc": "Recherche, analyses et points de vue pour les dirigeants"
   },
   "header": {
     "skip": "Passer au contenu",
@@ -25,9 +29,11 @@
     "hideServices": "Masquer les services",
     "learnMore": "En savoir plus",
     "megaTitle": "Vous ne savez pas lequel s’applique?",
-    "megaBody": "La RS&DE est un crédit d’impôt que vous demandez pour des travaux de R-D déjà réalisés. Les subventions sont des programmes auxquels vous postulez pour des travaux à venir. Nous vous aidons à planifier les deux, pour que l’un ne réduise pas l’autre.",
+    "megaBody": "La RS&DE est un crédit d’impôt que vous demandez pour des travaux de R-D déjà réalisés. Les subventions, les prêts et l’investissement financent vos projets à venir. Nous vous aidons à les planifier ensemble, pour que l’un ne nuise pas à l’autre.",
     "exploreAll": "Voir tous les services",
-    "cta": "Prendre rendez-vous"
+    "cta": "Prendre rendez-vous",
+    "showInsights": "Afficher les ressources",
+    "hideInsights": "Masquer les ressources"
   },
   "language": {
     "label": "Langue",
@@ -44,33 +50,33 @@
     "rights": "Tous droits réservés.",
     "privacy": "Confidentialité",
     "terms": "Conditions",
-    "linkedin": "Vyomoris sur LinkedIn (lien à venir)"
+    "linkedin": "Vyomaris sur LinkedIn (lien à venir)"
   },
   "cta": {
     "title": "Parlez-nous de votre projet. Nous vous dirons où nous pouvons vous aider.",
-    "intro": "Une première conversation porte sur vos travaux techniques, vos projets de financement et vos systèmes. Vous repartirez avec une vision claire de ce qui est réaliste."
+    "intro": "Une première conversation porte sur vos travaux techniques, vos projets de financement et vos objectifs financiers. Vous repartirez avec une vision claire de ce qui est réaliste."
   },
   "a11y": {
     "breadcrumb": "Fil d’Ariane",
     "onThisPage": "Sur cette page",
     "loadingPage": "Chargement de la page…",
-    "logoHome": "Vyomoris — accueil",
+    "logoHome": "Vyomaris — accueil",
     "importantInfo": "Renseignements importants"
   },
   "placeholderTitle": "Contenu provisoire — à remplacer par des renseignements vérifiés sur l’entreprise",
-  "disclaimer": "Vyomoris est un cabinet-conseil indépendant, sans lien avec l’Agence du revenu du Canada ni avec aucun organisme gouvernemental de financement. L’information présentée sur ce site est de nature générale, ne constitue pas un avis fiscal, juridique ou financier, et peut évoluer selon les modifications apportées aux programmes. L’admissibilité et les résultats sont déterminés par les autorités compétentes; aucun résultat n’est garanti.",
+  "disclaimer": "Vyomaris est un cabinet-conseil indépendant, sans lien avec l’Agence du revenu du Canada ni avec aucun organisme gouvernemental de financement. L’information présentée sur ce site est de nature générale, ne constitue pas un avis fiscal, juridique ou financier, et peut évoluer selon les modifications apportées aux programmes. L’admissibilité et les résultats sont déterminés par les autorités compétentes; aucun résultat n’est garanti.",
   "seo": {
-    "defaultTitle": "Vyomoris — Services-conseils en RS&DE, financement et solutions logicielles",
-    "titleSuffix": "Vyomoris"
+    "defaultTitle": "Vyomaris — RS&DE, financement de jeunes pousses et finance d’entreprise",
+    "titleSuffix": "Vyomaris"
   },
   "site": {
-    "legalName": "[Dénomination légale de Vyomoris]",
-    "tagline": "Incitatifs fiscaux à la R-D, financement gouvernemental et logiciels sur mesure pour les entreprises canadiennes.",
-    "description": "Vyomoris aide les entreprises canadiennes à préparer des demandes de RS&DE bien documentées, à obtenir du financement gouvernemental pour leurs projets logiciels et à concevoir des logiciels sur mesure adaptés à leur façon de travailler.",
+    "legalName": "[Dénomination légale de Vyomaris]",
+    "tagline": "Incitatifs fiscaux à la R-D, financement de jeunes pousses et conseil en finance d’entreprise pour les entreprises canadiennes.",
+    "description": "Vyomaris aide les entreprises canadiennes à préparer des demandes de RS&DE bien documentées, à repérer les subventions, le financement et l’investissement qui leur conviennent, et à prendre des décisions financières éclairées.",
     "address": "[Adresse], [Ville], [Province] [Code postal], Canada",
     "hours": "[Lun–ven, 9 h à 17 h HE]",
     "responseTime": "[un jour ouvrable]",
-    "foundedNote": "[Année de fondation et historique à fournir par Vyomoris]"
+    "foundedNote": "[Année de fondation et historique à fournir par Vyomaris]"
   },
   "notFound": {
     "seoTitle": "Page introuvable",
@@ -93,31 +99,31 @@
       ]
     },
     "grants": {
-      "name": "Subventions et financement logiciel",
-      "kind": "Programmes de financement gouvernemental",
-      "short": "Trouvez les programmes gouvernementaux adaptés à votre feuille de route logicielle et déposez des demandes claires, complètes et dans les délais.",
-      "long": "Des programmes fédéraux, provinciaux et régionaux financent l’innovation logicielle, l’embauche et l’adoption de technologies — chacun avec ses propres règles et périodes de dépôt. Nous retenons les programmes qui vous conviennent réellement, vérifions l’admissibilité avant que vous y consacriez du temps et vous aidons à préparer une demande solide.",
+      "name": "Investissement, subventions et financement pour jeunes pousses",
+      "kind": "Subventions, financement et investissement",
+      "short": "Subventions gouvernementales, financement de démarrage et occasions d’investissement, avec un accompagnement sur l’admissibilité et les demandes.",
+      "long": "Découvrez des possibilités de financement qui aident les jeunes pousses à se lancer, à développer des idées novatrices et à croître. Nous aidons les fondateurs à repérer les subventions gouvernementales, les programmes de financement de démarrage et les occasions d’investissement qui leur conviennent, et nous les guidons dans les critères d’admissibilité, la préparation du dossier et le processus de demande.",
       "points": [
-        "Recherche et présélection de programmes",
-        "Évaluation de l’admissibilité aux subventions",
-        "Financement du logiciel et de l’innovation",
-        "Soutien à la préparation des demandes",
-        "Budgets, plans de travail et documentation",
-        "Soutien à la reddition de comptes après l’approbation"
+        "Subventions et contributions gouvernementales",
+        "Prêts et financement de démarrage",
+        "Investissement d’amorçage et de démarrage",
+        "Évaluation de l’admissibilité",
+        "Plans d’affaires, prévisions et présentations aux investisseurs",
+        "Accompagnement et suivi des demandes"
       ]
     },
-    "software": {
-      "name": "Solutions logicielles",
-      "kind": "Logiciels sur mesure et ingénierie",
-      "short": "Applications Web et d’entreprise sur mesure, automatisation et intégrations, conçues selon le fonctionnement réel de votre entreprise.",
-      "long": "Nous concevons, développons et soutenons des logiciels adaptés à vos activités : applications Web pour vos clients, outils internes d’entreprise, flux de travail automatisés et intégrations qui relient vos systèmes. L’architecture d’abord, puis une livraison régulière et visible.",
+    "finance": {
+      "name": "Conseil en finance d’entreprise",
+      "kind": "Capital, transactions et évaluation",
+      "short": "Des conseils indépendants en planification du capital, en financement, en acquisitions et en évaluation, appuyés sur des modèles financiers que vous pouvez défendre.",
+      "long": "Les décisions de croissance sont des décisions financières : combien de capital il vous faut, de quel type, à quel moment et à quel coût pour l’actionnariat. Nous aidons les propriétaires et les équipes de direction à planifier leur capital, à se préparer aux discussions avec les investisseurs et les prêteurs, à évaluer des acquisitions et à comprendre la valeur de leur entreprise, en intégrant dès le départ le financement non dilutif comme la RS&DE et les subventions.",
       "points": [
-        "Développement de logiciels sur mesure",
-        "Applications Web",
-        "Applications d’entreprise",
-        "Automatisation des processus d’affaires",
-        "Architecture logicielle et intégration",
-        "Transformation numérique"
+        "Stratégie et planification financières",
+        "Levée de capitaux et conseil en financement",
+        "Soutien aux fusions et acquisitions",
+        "Modélisation financière et évaluation",
+        "Conseil en investissement et en gestion des risques",
+        "Restructuration d’entreprise"
       ]
     }
   },
@@ -125,9 +131,8 @@
   "categories": {
     "All": "Tous",
     "SR&ED": "RS&DE",
-    "Software Funding": "Financement logiciel",
+    "Startup Funding": "Financement de jeunes pousses",
     "Technology": "Technologie",
-    "Software Development": "Développement logiciel",
     "Business Innovation": "Innovation d’entreprise"
   },
   "validation": {

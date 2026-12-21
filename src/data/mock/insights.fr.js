@@ -3,7 +3,7 @@
  * Same rules as insights.js: sample content only, to be reviewed before publishing.
  * Fields given here replace the English ones; anything omitted falls back to English.
  */
-const author = { name: '[Nom de l’auteur]', role: '[Poste, Vyomoris]' }
+const author = { name: '[Nom de l’auteur]', role: '[Poste, Vyomaris]' }
 
 export const insightsFr = {
   'sred-is-not-a-grant': {
@@ -55,14 +55,14 @@ export const insightsFr = {
       { type: 'ul', items: ['Cartographier le flux de travail actuel et ses transferts.', 'Éliminer la double saisie grâce à l’intégration.', 'Automatiser les étapes fondées sur des règles.', 'Évaluer ensuite où l’IA apporte une valeur mesurable.'] },
     ],
   },
-  'build-vs-buy-for-growing-companies': {
-    title: 'Développer ou acheter : un cadre de décision pour les entreprises en croissance',
-    excerpt: 'Le logiciel sur mesure est un investissement stratégique, pas un réflexe. Un cadre simple pour décider quand développer, acheter ou intégrer.',
+  'grant-loan-or-equity': {
+    title: 'Subvention, prêt ou capitaux propres : un cadre de décision pour les entreprises en croissance',
+    excerpt: 'Chaque type de financement demande quelque chose de différent en retour. Un cadre simple pour choisir celui qui convient à votre décision.',
     author,
     body: [
-      { type: 'p', text: 'Un logiciel commercial est souvent le bon choix. Le logiciel sur mesure se justifie lorsqu’il soutient un véritable avantage distinctif ou qu’il relie des systèmes d’une façon que les produits commerciaux ne permettent pas.' },
+      { type: 'p', text: 'Le financement est rarement sans conditions. Les subventions comportent des règles d’admissibilité et des rapports, les prêts un remboursement, et les capitaux propres un partage de la propriété. Le bon choix dépend de l’usage des fonds et du moment où vous en avez besoin.' },
       { type: 'h2', text: 'Questions à se poser' },
-      { type: 'ul', items: ['Cette capacité constitue-t-elle un avantage concurrentiel?', 'Dans quelle mesure les produits existants conviennent-ils au flux de travail?', 'Quel est le coût total de possession sur plusieurs années?', 'Qui en assurera la maintenance?'] },
+      { type: 'ul', items: ['Le projet correspond-il à ce qu’un programme public vise à soutenir?', 'L’entreprise pourrait-elle rembourser un prêt si la croissance était plus lente que prévu?', 'Quelle part de propriété et de contrôle êtes-vous prêt à partager?', 'Quand les fonds doivent-ils arriver, et quand chaque option pourrait-elle réellement être versée?'] },
     ],
   },
   'what-cra-means-by-technological-uncertainty': {

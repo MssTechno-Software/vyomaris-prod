@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router'
 
 /**
- * Vyomoris logo, from public/Logo1.png (the master file: mark and wordmark in one lockup).
+ * Vyomaris logo, from public/Logo1.png (the master file: mark and wordmark in one lockup).
  * Optimised copies live in public/brand/logo-full-{56,112,168}.{webp,png}: trimmed, with 1x/2x/3x
  * sizes and WebP plus a PNG fallback. To update the logo, regenerate those files from the master;
  * every page uses this component.

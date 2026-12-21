@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { services } from '../data/services'
 import { industries } from '../data/industries'
 import { processSteps } from '../data/process'
+import { knowledgeEntries } from '../data/knowledgeLab'
 
 /*
  * Language-aware content. Structure (ids, routes, icons) stays in src/data; the words come from the
@@ -28,6 +29,16 @@ export function useIndustries() {
   const { t, i18n } = useTranslation('industries')
   return useMemo(
     () => industries.map((ind) => ({ ...ind, ...t(`items.${ind.id}`, { returnObjects: true }) })),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [i18n.resolvedLanguage],
+  )
+}
+
+/** Knowledge Lab entries with translated title, summary, body and takeaways. */
+export function useKnowledgeLab() {
+  const { t, i18n } = useTranslation('knowledge')
+  return useMemo(
+    () => knowledgeEntries.map((e) => ({ ...e, ...t(`items.${e.slug}`, { returnObjects: true }) })),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [i18n.resolvedLanguage],
   )

@@ -1,0 +1,294 @@
+{
+  "seo": {
+    "title": "Startup Grants & Funding in Canada",
+    "description": "Compare government grants, startup loans and seed investment in Canada, checked against official sources, with help on eligibility and applications."
+  },
+  "crumb": "Startup Investment, Grants & Funding",
+  "hero": {
+    "label": "Startup Investment, Grants & Funding",
+    "title": "Turning Startup Ambitions Into Funded Opportunities",
+    "intro": "Access the right funding opportunities for your business journey. Explore government grants, startup financing, seed funding and investment programmes with expert guidance from VYOMARIS.",
+    "primary": "Explore Funding Opportunities",
+    "secondary": "Book a Consultation",
+    "panelTitle": "Four kinds of funding",
+    "panelChip": "{{count}} programmes, last checked {{date}}"
+  },
+  "opportunities": {
+    "eyebrow": "Funding opportunities",
+    "title": "Government grants, startup financing and investment opportunities.",
+    "intro": "Most startups combine more than one source over time. These are the four routes we look at first.",
+    "cards": [
+      {
+        "title": "Government Grants",
+        "points": ["Non-repayable grants, where applicable", "Innovation and research grants", "Regional startup support programmes", "Business development grants"],
+        "link": "See grants"
+      },
+      {
+        "title": "Startup Financing",
+        "points": ["Startup loans", "Small business financing", "Government-backed loan programmes", "Working capital financing"],
+        "link": "See loans"
+      },
+      {
+        "title": "Seed & Early-Stage Investment",
+        "points": ["Pre-seed funding", "Seed investment", "Angel investor opportunities", "Venture capital programmes"],
+        "link": "See investment"
+      },
+      {
+        "title": "Business Growth & Expansion Funding",
+        "points": ["Expansion financing", "Export development support", "Market-entry assistance", "Growth-stage investment opportunities"],
+        "link": "See expansion-stage funding"
+      }
+    ]
+  },
+  "types": {
+    "title": "Know what you are applying for",
+    "intro": "The label matters: each type has a different cost, and only some of it is money you keep.",
+    "items": [
+      { "name": "Grant", "repay": "Not repaid if you meet the conditions", "text": "Applied for, often competitive, and usually tied to a specific project with reporting." },
+      { "name": "Loan", "repay": "Repaid with interest", "text": "Government-backed loans share the lender’s risk. You still owe the full amount." },
+      { "name": "Equity investment", "repay": "Not repaid, but you give up ownership", "text": "Angels and funds invest in exchange for shares, and usually a say in the business." },
+      { "name": "Tax credit", "repay": "Claimed after the work is done", "text": "SR&ED is a tax incentive, not a grant. You claim it through your tax return.", "link": "About SR&ED" }
+    ]
+  },
+  "programmes": {
+    "eyebrow": "Government funding programmes",
+    "title": "Canadian programmes, checked against official sources.",
+    "intro": "Each entry shows who provides the funding, what it costs you and when we last checked it. Programmes change without notice, so confirm the details on the official page before you apply.",
+    "independence": "Vyomaris is not affiliated with any provider listed here, and a listing is not an endorsement or a sign that you qualify."
+  },
+  "finder": {
+    "title": "Find Funding That Fits Your Startup",
+    "any": "Any",
+    "reset": "Clear filters",
+    "results_one": "{{count}} programme",
+    "results_other": "{{count}} programmes",
+    "stageNote": "Stages are our reading of each programme’s published criteria. They help you narrow the list and do not confirm eligibility.",
+    "emptyTitle": "No listed programme matches all of these filters.",
+    "emptyBody": "That doesn’t mean nothing exists. Try removing a filter, or ask us to look further.",
+    "emptyCta": "Ask an advisor",
+    "labels": { "type": "Funding type", "stage": "Startup stage", "location": "Location", "amount": "Maximum funding", "status": "Application status" },
+    "options": {
+      "type": { "grant": "Grants & contributions", "loan": "Loans", "repayable": "Repayable contributions", "equity": "Equity investment" },
+      "stage": { "idea": "Idea Stage", "preseed": "Pre-Seed", "seed": "Seed Stage", "early": "Early Growth", "expansion": "Expansion Stage" },
+      "location": { "ON": "Ontario", "AB": "Alberta", "other": "Elsewhere in Canada" },
+      "amount": { "upTo50k": "Up to $50,000", "upTo350k": "$50,001 to $350,000", "over350k": "Over $350,000", "unpublished": "No set maximum published" },
+      "status": { "open": "Accepting applications", "local": "Varies by centre or lender", "confirm": "Confirm with provider", "closed": "Currently closed", "indirect": "No direct applications" }
+    }
+  },
+  "card": {
+    "badge": { "grant": "Grant or contribution", "loan": "Loan", "repayable": "Repayable contribution", "equity": "Equity investment" },
+    "amount": "Funding",
+    "upTo": "Up to {{max}}",
+    "range": "{{min}} to {{max}}",
+    "amountNone": "No set maximum published",
+    "repayment": "Repayment",
+    "details": "Eligibility and details",
+    "eligibility": "Published requirements include",
+    "stages": "Business stages",
+    "geography": "Where",
+    "industry": "Industry",
+    "industries": { "all": "Open across industries, subject to the provider’s exclusions", "tech": "Technology-based businesses" },
+    "deadline": "Deadline",
+    "source": "Source note",
+    "official": "Official page",
+    "officialAria": "Official page for {{name}} (opens in a new tab)",
+    "verified": "Last verified {{date}}",
+    "partial": "Partly verified {{date}}"
+  },
+  "items": {
+    "nrc-irap": {
+      "name": "NRC Industrial Research Assistance Program (NRC IRAP)",
+      "provider": "National Research Council of Canada",
+      "description": "Innovation advice and potential project funding for eligible Canadian small and medium-sized businesses developing technology.",
+      "eligibility": ["Incorporated, for-profit business operating in Canada", "500 or fewer full-time-equivalent employees", "Sole proprietorships, partnerships, cooperatives and unlimited or limited liability corporations are not supported", "Meeting these minimums does not guarantee support or funding"],
+      "geography": "Canada",
+      "repayment": "Confirm the terms with NRC IRAP. They are set in the funding agreement.",
+      "deadline": "Not published. Start by contacting NRC IRAP.",
+      "sourceNotes": "Requirements come from search extracts of NRC pages. We could not open the main programme page directly, so check it before relying on these details."
+    },
+    "starter-company-plus": {
+      "name": "Starter Company Plus",
+      "provider": "Government of Ontario, through local Small Business Enterprise Centres",
+      "description": "Training, mentoring and the opportunity to apply for a grant to start, expand or buy a small business in Ontario.",
+      "eligibility": ["Aged 18 or older and living in Ontario", "Canadian citizen or permanent resident, and not attending school full-time", "A contribution of your own. The amount and form vary by centre", "Local rules on location, time in business and training hours", "Grants are limited and not every participant receives one"],
+      "geography": "Ontario, through the centre serving your area",
+      "repayment": "Offered as a grant. Confirm the conditions with your local centre.",
+      "deadline": "Set by each local centre",
+      "sourceNotes": "Checked on the Hamilton and London centre pages, whose rules differ. We could not open the main Ontario.ca page directly."
+    },
+    "alberta-venture-development": {
+      "name": "Venture Development Grant",
+      "provider": "Alberta Innovates",
+      "description": "Grant funding for Alberta companies working to commercialise a differentiated, technology-based innovation.",
+      "eligibility": ["For-profit corporation or partnership registered in Alberta, with an Alberta footprint", "Fewer than 250 employees and less than $50 million in annual revenue", "Cash contribution of at least 25% of eligible project costs", "Minimum innovation readiness levels, with evidence", "No active grant under certain other Alberta Innovates programmes"],
+      "geography": "Alberta",
+      "repayment": "Offered as a grant. The page does not state repayment terms, so check the investment agreement.",
+      "deadline": "Continuous intake",
+      "sourceNotes": "Replaces the Micro Voucher Program, which closed in 2026. Not intended for general working capital or routine operations."
+    },
+    "canexport-smes": {
+      "name": "CanExport SMEs",
+      "provider": "Trade Commissioner Service, Government of Canada",
+      "description": "Shares the cost of export activities for Canadian small and medium-sized businesses entering new international markets.",
+      "eligibility": ["Meaningful economic ties to Canada", "Capacity to grow internationally", "Full criteria are in the applicant’s guide for each intake"],
+      "geography": "Canadian businesses targeting markets abroad",
+      "repayment": "Cost-shared funding. Repayment terms are not stated on the programme page.",
+      "deadline": "No date published for the next intake",
+      "sourceNotes": "The provider states that the programme is currently closed and that all 2026–27 applications have been processed."
+    },
+    "csbfp": {
+      "name": "Canada Small Business Financing Program (CSBFP)",
+      "provider": "Innovation, Science and Economic Development Canada, through banks, credit unions and caisses populaires",
+      "description": "A loan programme, not a grant. The government shares the risk with lenders so small businesses can borrow more easily.",
+      "eligibility": ["Small business or startup operating in Canada", "Gross annual revenue of $10 million or less", "Corporations, sole proprietors, partnerships and cooperatives can apply", "Farming businesses are directed to a different programme", "The lender alone decides whether to approve the loan"],
+      "geography": "Canada",
+      "repayment": "Repaid to the lender with interest, plus a 2% registration fee",
+      "deadline": "None published",
+      "sourceNotes": "Up to $1 million in term loans, of which up to $500,000 for equipment and leasehold improvements, plus up to $150,000 as a line of credit. Apply to a lender, not to the government."
+    },
+    "futurpreneur": {
+      "name": "Futurpreneur Startup Program",
+      "provider": "Futurpreneur, with financing from BDC",
+      "description": "Startup loan financing with up to two years of one-to-one mentorship for young entrepreneurs.",
+      "eligibility": ["Aged 18 to 39 when you apply", "Canadian citizen or permanent resident living in Canada", "Business not yet operating, or operating full-time for 24 months or less", "Complete business plan and cash flow", "Personal credit check"],
+      "geography": "Business registered and operating in Canada",
+      "repayment": "Repaid with interest over five years, interest-only in the first year",
+      "deadline": "None published",
+      "sourceNotes": "Combines up to $25,000 from Futurpreneur and up to $50,000 from BDC. Conditions apply."
+    },
+    "women-loan-fund": {
+      "name": "Women Entrepreneurship Loan Fund",
+      "provider": "Government of Canada, through WEOC, NACCA, Nventure and Evol",
+      "description": "Loans, not grants, to help women entrepreneurs start or grow a business.",
+      "eligibility": ["Women entrepreneurs starting or growing a business", "Each delivery organisation sets and publishes its own criteria"],
+      "geography": "Canada, through the delivery organisation serving your area or community",
+      "repayment": "A loan to be repaid. Terms are set by the delivery organisation.",
+      "deadline": "None published",
+      "sourceNotes": "The official page lists four delivery organisations as currently accepting loan applications. Confirm ownership requirements with each."
+    },
+    "bdc-startup": {
+      "name": "BDC Start-up Financing",
+      "provider": "Business Development Bank of Canada (BDC)",
+      "description": "A business loan for young companies that already generate revenue. BDC is a lender, so this is not a government grant.",
+      "eligibility": ["Based in Canada", "At least 12 consecutive months in operation", "Generating revenue", "Good credit history"],
+      "geography": "Canada",
+      "repayment": "Repaid with interest. Interest-only payments may be available for up to the first 12 months.",
+      "deadline": "None published",
+      "sourceNotes": "Subject to loan approval. Conditions apply."
+    },
+    "bdc-small-business": {
+      "name": "BDC Small Business Loan",
+      "provider": "Business Development Bank of Canada (BDC)",
+      "description": "An online business loan for established, profitable companies that need working capital or want to grow.",
+      "eligibility": ["Business located in Canada", "At least 24 months in business", "Annual revenue of at least $100,000, or $250,000 for loans above $100,000", "Currently profitable", "Personal credit score of 600 or higher"],
+      "geography": "Canada",
+      "repayment": "Repaid with interest over five to eight years, depending on the amount",
+      "deadline": "None published",
+      "sourceNotes": "Two tiers: up to $100,000, and above $100,000 to $350,000."
+    },
+    "feddev-ontario": {
+      "name": "FedDev Ontario funding for businesses",
+      "provider": "Federal Economic Development Agency for Southern Ontario",
+      "description": "Interest-free funding for established businesses to scale up, raise productivity or reach new markets. It is repaid, so it is not a grant.",
+      "eligibility": ["For-profit business located and operating in southern Ontario", "Incorporated for at least three years", "Between 5 and 500 full-time employees", "Normally covers up to 50% of eligible project costs"],
+      "geography": "Southern Ontario",
+      "repayment": "Interest-free and unconditionally repayable, normally starting one year after the project ends",
+      "deadline": "None published",
+      "sourceNotes": "Suited to growing and established businesses rather than new startups."
+    },
+    "bdc-capital": {
+      "name": "BDC Capital venture investment",
+      "provider": "BDC Capital, the investment arm of BDC",
+      "description": "Venture capital funds that invest in Canadian technology companies in exchange for equity.",
+      "eligibility": ["Canadian technology innovators", "Each fund sets its own focus and stage", "Investment is selective and follows a due-diligence process"],
+      "geography": "Canada",
+      "repayment": "Not repaid like a loan. Investors receive an ownership stake.",
+      "deadline": "None published",
+      "sourceNotes": "Stage, amount and process are not published on the overview page. Check the page of the relevant fund."
+    },
+    "early-growth-strategy": {
+      "name": "Canada’s Early and Growth Stage Investment Strategy",
+      "provider": "Innovation, Science and Economic Development Canada",
+      "description": "A $750 million federal strategy to increase investment in Canadian companies. The page describes no way for a startup to apply.",
+      "eligibility": ["$75 million pre-seed and seed stream", "$675 million later and growth-stage stream to strengthen domestic funds", "No company eligibility criteria published yet"],
+      "geography": "Canada",
+      "repayment": "Investment capital. Terms are not published.",
+      "deadline": "No application intake published",
+      "sourceNotes": "Consultation on the growth stream closed on November 23, 2026, and design continues. The related Venture and Growth Capital Catalyst Initiative invests in funds, not directly in companies."
+    }
+  },
+  "eligibility": {
+    "eyebrow": "Startup eligibility",
+    "title": "What funders usually look at.",
+    "intro": "Every programme sets its own rules, and no single checklist applies to all of them. These are the points that come up most often.",
+    "items": [
+      ["Registration and incorporation", "Some programmes accept sole proprietors. Others, such as NRC IRAP, require a corporation."],
+      ["Location", "Where you are registered, operate and spend the money can all matter."],
+      ["Startup maturity", "Limits run both ways: a maximum age for some, a minimum track record for others."],
+      ["Industry", "Certain sectors are excluded or served by separate programmes."],
+      ["Revenue and finances", "Lenders look at revenue and credit. Grants often ask you to fund part of the project."],
+      ["Innovation goals", "Innovation programmes look for new or improved technology, not routine work."],
+      ["Founder eligibility", "Age, residency, ownership share and time commitment may apply."],
+      ["Business plan", "Reviewers want a credible market, model and path to results."],
+      ["Project scope", "Clear activities, costs and dates. Many programmes exclude costs incurred before approval."]
+    ],
+    "ctaTitle": "Find Out Which Funding Opportunities May Suit Your Startup",
+    "ctaBody": "Tell us about your business and we’ll look at which programmes are worth your time. Only the provider can confirm that you qualify.",
+    "ctaButton": "Start an enquiry"
+  },
+  "process": {
+    "eyebrow": "How VYOMARIS helps",
+    "title": "From first conversation to submitted application.",
+    "intro": "Select a step to see what happens and who does what.",
+    "note": "Vyomaris provides guidance and assistance. Each programme, lender or investor makes its own decision, and we cannot guarantee approval."
+  },
+  "path": {
+    "aria": "How Vyomaris helps, step by step",
+    "stageOf": "Step {{n}} of {{total}}",
+    "yourRole": "Your role",
+    "stages": [
+      { "title": "Understand Your Business", "body": "We assess your startup, your business objectives and what you need the money to do.", "you": "Share your plans, numbers and timeline", "us": "A clear picture of your funding needs" },
+      { "title": "Identify Funding Opportunities", "body": "We research relevant grants, financing and investment programmes, and rule out poor fits early.", "you": "Tell us your priorities and limits", "us": "A shortlist with the reasons behind it" },
+      { "title": "Assess Eligibility", "body": "We review each programme’s criteria against your situation and flag gaps before you invest time.", "you": "Answer eligibility questions", "us": "A candid view of fit and risk" },
+      { "title": "Prepare Your Application", "body": "We support your funding proposal, business plan, documentation and pitch materials.", "you": "Provide facts, figures and approvals", "us": "Drafting, structure and review" },
+      { "title": "Application Guidance", "body": "You submit through the official channel. We guide you through submission and follow-up questions.", "you": "Submit and respond to the funder", "us": "Preparation and follow-up support" }
+    ]
+  },
+  "documents": {
+    "eyebrow": "Required documents",
+    "title": "What to have ready.",
+    "intro": "Requirements vary by programme, so check the official list each time. Preparing these early makes most applications faster.",
+    "items": [
+      ["Business registration documents", "Proof of registration or incorporation"],
+      ["Business plan", "Market, model, team and goals"],
+      ["Executive summary", "The case for your business in a page or two"],
+      ["Financial projections", "Revenue, costs and key assumptions"],
+      ["Cash flow forecasts", "When money comes in and goes out"],
+      ["Project proposal", "Activities, budget, milestones and outcomes"],
+      ["Pitch deck", "Mainly for investors, and some programmes"],
+      ["Founder and management profiles", "Relevant experience and roles"],
+      ["Supporting documentation", "Quotes, contracts, financial statements or letters of support"]
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Startup funding questions",
+    "items": [
+      { "q": "What is the difference between a startup grant and a startup loan?", "a": "A grant does not have to be repaid as long as you meet its conditions, but it is usually competitive and tied to a specific project. A loan must be repaid with interest, even when the government backs it. The Canada Small Business Financing Program, for example, is a loan programme." },
+      { "q": "Can a startup apply for funding before generating revenue?", "a": "Sometimes. Futurpreneur considers businesses that are not yet operating, and some Starter Company Plus centres support new businesses. Other options need a track record: BDC’s start-up financing asks for at least 12 months in operation and revenue." },
+      { "q": "Are government grants available for early-stage startups?", "a": "Yes, but they are limited and selective. Examples include Starter Company Plus in Ontario, with grants of up to $5,000, and Alberta Innovates’ Venture Development Grant for technology companies. Many larger programmes are meant for established businesses." },
+      { "q": "How do I know whether my startup is eligible?", "a": "Compare your business with the criteria on the programme’s official page, then confirm with the provider. We can help you read the criteria and spot gaps, but only the provider can confirm eligibility." },
+      { "q": "Do all funding programmes require incorporation?", "a": "No. NRC IRAP requires an incorporated, for-profit business, while the Canada Small Business Financing Program also accepts sole proprietors, partnerships and cooperatives. Check before you incorporate only to apply." },
+      { "q": "Can startups receive multiple funding opportunities?", "a": "Often, yes, within limits. Many programmes cap the total share of a project that government money can cover, and grants can reduce the costs you can claim under SR&ED. Disclose all funding and plan the combination in advance." },
+      { "q": "Does VYOMARIS guarantee funding approval?", "a": "No. Approval rests with each programme, lender or investor. We help you choose suitable options and prepare a clear, complete and accurate application." },
+      { "q": "What documents are required for startup funding?", "a": "It depends on the programme. Common requests are registration documents, a business plan, financial projections, a cash flow forecast and founder profiles. Grants usually add a project proposal and budget, and investors expect a pitch deck." },
+      { "q": "How long does a funding application take?", "a": "It varies widely. BDC advertises approval in under 10 days for small business loans up to $100,000, while competitive grants can take several months from opening to decision. Allow extra time to prepare your documents." },
+      { "q": "Can established businesses also explore funding opportunities?", "a": "Yes. Options include the Canada Small Business Financing Program, BDC’s small business loan and FedDev Ontario’s repayable contributions. For larger raises or acquisitions, our Corporate Finance Advisory service may be a better starting point." }
+    ]
+  },
+  "disclaimer": "Vyomaris is an independent advisory firm. It is not a government body, lender or official funding provider, and it is not affiliated with the programmes listed. Information is general, was checked on the dates shown and may have changed. Funding decisions are made by each provider, and no outcome is guaranteed.",
+  "cta": {
+    "title": "Your Next Business Milestone Starts With the Right Funding Strategy.",
+    "intro": "Let VYOMARIS help you explore funding opportunities and prepare for your next stage of business growth."
+  }
+}

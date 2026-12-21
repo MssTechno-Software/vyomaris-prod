@@ -18,6 +18,8 @@ export default function MobileMenu({ open, onClose }) {
   const { pathname } = useLocation()
   const items = mainNav.filter((n) => n.to !== '/' || pathname !== '/')
   const [servicesOpen, setServicesOpen] = useState(() => pathname.startsWith('/services'))
+  // Other expandable groups (e.g. Insights → Knowledge Lab), open by default on their own pages.
+  const [groupOpen, setGroupOpen] = useState(() => Object.fromEntries(mainNav.filter((n) => n.children).map((n) => [n.key, pathname.startsWith(n.to)])))
 
   useEffect(() => {
     if (!open) return
@@ -69,7 +71,58 @@ export default function MobileMenu({ open, onClose }) {
             <ul className="divide-y divide-line border-y border-line">
               {items.map((item, i) => (
                 <motion.li key={item.key} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.04 * i, duration: 0.4 }}>
-                  {item.mega ? (
+                  {item.children ? (
+                    <>
+                      <div className="flex items-center justify-between">
+                        <NavLink
+                          to={item.to}
+                          end
+                          onClick={onClose}
+                          className={({ isActive }) => `flex-1 py-4 text-2xl tracking-[-0.02em] ${isActive ? 'text-forest' : 'text-ink'}`}
+                        >
+                          {t(`nav.${item.key}`)}
+                        </NavLink>
+                        <button
+                          type="button"
+                          onClick={() => setGroupOpen((g) => ({ ...g, [item.key]: !g[item.key] }))}
+                          aria-expanded={!!groupOpen[item.key]}
+                          aria-controls={`mobile-${item.key}`}
+                          aria-label={groupOpen[item.key] ? t(`header.hide${item.key[0].toUpperCase()}${item.key.slice(1)}`) : t(`header.show${item.key[0].toUpperCase()}${item.key.slice(1)}`)}
+                          className="-mr-2 grid size-11 place-items-center rounded-full text-slate transition-colors hover:bg-ivory"
+                        >
+                          <ChevronDown aria-hidden className={`size-5 transition-transform duration-300 ${groupOpen[item.key] ? 'rotate-180' : ''}`} />
+                        </button>
+                      </div>
+                      <AnimatePresence initial={false}>
+                        {groupOpen[item.key] && (
+                          <motion.div
+                            id={`mobile-${item.key}`}
+                            initial={{ height: 0, opacity: 0 }}
+                            animate={{ height: 'auto', opacity: 1 }}
+                            exit={{ height: 0, opacity: 0 }}
+                            transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+                            className="overflow-hidden"
+                          >
+                            <ul className="mb-4 grid gap-1.5 rounded-2xl bg-ivory p-2">
+                              {item.children.map((c) => (
+                                <li key={c.key}>
+                                  <NavLink
+                                    to={c.to}
+                                    end={c.end}
+                                    onClick={onClose}
+                                    className={({ isActive }) => `block rounded-xl p-3 transition-colors ${isActive ? 'bg-white' : 'hover:bg-white'}`}
+                                  >
+                                    <span className="block text-base font-medium text-ink">{t(`nav.${c.key}`)}</span>
+                                    <span className="block text-sm text-gold-ink">{t(`nav.${c.descKey}`)}</span>
+                                  </NavLink>
+                                </li>
+                              ))}
+                            </ul>
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+                    </>
+                  ) : item.mega ? (
                     <>
                       <div className="flex items-center justify-between">
                         <NavLink

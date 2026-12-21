@@ -1,0 +1,295 @@
+{
+  "seo": {
+    "title": "Subventions et financement de jeunes pousses au Canada",
+    "description": "Comparez les subventions gouvernementales, les prêts de démarrage et l’investissement d’amorçage au Canada, vérifiés auprès de sources officielles, avec un accompagnement pour vos demandes."
+  },
+  "crumb": "Investissement, subventions et financement",
+  "hero": {
+    "label": "Investissement, subventions et financement",
+    "title": "Transformer les ambitions des jeunes pousses en projets financés",
+    "intro": "Accédez aux possibilités de financement adaptées à votre parcours. Explorez les subventions gouvernementales, le financement de démarrage, le capital d’amorçage et les programmes d’investissement avec l’accompagnement de VYOMARIS.",
+    "primary": "Explorer le financement",
+    "secondary": "Réserver une consultation",
+    "panelTitle": "Quatre types de financement",
+    "panelChip": "{{count}} programmes, dernière vérification le {{date}}"
+  },
+  "opportunities": {
+    "eyebrow": "Possibilités de financement",
+    "title": "Subventions gouvernementales, financement de démarrage et occasions d’investissement.",
+    "intro": "La plupart des jeunes pousses combinent plusieurs sources au fil du temps. Voici les quatre voies que nous examinons en premier.",
+    "cards": [
+      {
+        "title": "Subventions gouvernementales",
+        "points": ["Subventions non remboursables, le cas échéant", "Subventions à l’innovation et à la recherche", "Programmes régionaux d’aide au démarrage", "Subventions au développement d’entreprise"],
+        "link": "Voir les subventions"
+      },
+      {
+        "title": "Financement de démarrage",
+        "points": ["Prêts de démarrage", "Financement de petites entreprises", "Programmes de prêts garantis par l’État", "Financement du fonds de roulement"],
+        "link": "Voir les prêts"
+      },
+      {
+        "title": "Investissement d’amorçage et de démarrage",
+        "points": ["Financement de préamorçage", "Investissement d’amorçage", "Anges investisseurs", "Programmes de capital de risque"],
+        "link": "Voir l’investissement"
+      },
+      {
+        "title": "Financement de la croissance et de l’expansion",
+        "points": ["Financement de l’expansion", "Soutien au développement des exportations", "Aide à l’entrée sur de nouveaux marchés", "Investissement au stade de la croissance"],
+        "link": "Voir le financement d’expansion"
+      }
+    ]
+  },
+  "types": {
+    "title": "Sachez ce que vous demandez",
+    "intro": "Le terme compte : chaque type a un coût différent, et seule une partie est de l’argent que vous conservez.",
+    "items": [
+      { "name": "Subvention", "repay": "Non remboursée si les conditions sont respectées", "text": "Elle se demande, est souvent concurrentielle et est habituellement liée à un projet précis, avec des rapports à produire." },
+      { "name": "Prêt", "repay": "Remboursé avec intérêts", "text": "Les prêts garantis par l’État partagent le risque du prêteur. Vous devez tout de même la somme entière." },
+      { "name": "Investissement en capital", "repay": "Non remboursé, mais vous cédez une part de propriété", "text": "Les anges et les fonds investissent en échange d’actions et, habituellement, d’un droit de regard." },
+      { "name": "Crédit d’impôt", "repay": "Demandé une fois les travaux réalisés", "text": "La RS&DE est un incitatif fiscal, pas une subvention. Vous la demandez dans votre déclaration de revenus.", "link": "À propos de la RS&DE" }
+    ]
+  },
+  "programmes": {
+    "eyebrow": "Programmes de financement gouvernementaux",
+    "title": "Des programmes canadiens, vérifiés auprès de sources officielles.",
+    "intro": "Chaque fiche indique qui offre le financement, ce qu’il vous coûte et la date de notre dernière vérification. Les programmes changent sans préavis : confirmez les détails sur la page officielle avant de présenter une demande.",
+    "independence": "Vyomaris n’est affiliée à aucun des organismes présentés ici. La présence d’un programme dans cette liste ne constitue ni une recommandation ni une indication que vous y êtes admissible."
+  },
+  "finder": {
+    "title": "Trouvez le financement adapté à votre jeune pousse",
+    "any": "Tous",
+    "reset": "Effacer les filtres",
+    "results_one": "{{count}} programme",
+    "results_many": "{{count}} programmes",
+    "results_other": "{{count}} programmes",
+    "stageNote": "Les stades reflètent notre lecture des critères publiés de chaque programme. Ils servent à préciser la liste et ne confirment pas l’admissibilité.",
+    "emptyTitle": "Aucun programme de la liste ne correspond à tous ces filtres.",
+    "emptyBody": "Cela ne veut pas dire qu’il n’existe rien. Retirez un filtre ou demandez-nous de pousser la recherche.",
+    "emptyCta": "Consulter un conseiller",
+    "labels": { "type": "Type de financement", "stage": "Stade de l’entreprise", "location": "Emplacement", "amount": "Financement maximal", "status": "État des demandes" },
+    "options": {
+      "type": { "grant": "Subventions et contributions", "loan": "Prêts", "repayable": "Contributions remboursables", "equity": "Investissement en capital" },
+      "stage": { "idea": "Idée", "preseed": "Préamorçage", "seed": "Amorçage", "early": "Début de croissance", "expansion": "Expansion" },
+      "location": { "ON": "Ontario", "AB": "Alberta", "other": "Ailleurs au Canada" },
+      "amount": { "upTo50k": "Jusqu’à 50 000 $", "upTo350k": "De 50 001 $ à 350 000 $", "over350k": "Plus de 350 000 $", "unpublished": "Aucun maximum publié" },
+      "status": { "open": "Demandes acceptées", "local": "Selon le centre ou le prêteur", "confirm": "À confirmer auprès de l’organisme", "closed": "Actuellement fermé", "indirect": "Aucune demande directe" }
+    }
+  },
+  "card": {
+    "badge": { "grant": "Subvention ou contribution", "loan": "Prêt", "repayable": "Contribution remboursable", "equity": "Investissement en capital" },
+    "amount": "Financement",
+    "upTo": "Jusqu’à {{max}}",
+    "range": "De {{min}} à {{max}}",
+    "amountNone": "Aucun maximum publié",
+    "repayment": "Remboursement",
+    "details": "Admissibilité et détails",
+    "eligibility": "Exigences publiées, entre autres",
+    "stages": "Stades de l’entreprise",
+    "geography": "Où",
+    "industry": "Secteur",
+    "industries": { "all": "Ouvert à tous les secteurs, sous réserve des exclusions de l’organisme", "tech": "Entreprises axées sur la technologie" },
+    "deadline": "Date limite",
+    "source": "Note sur la source",
+    "official": "Page officielle",
+    "officialAria": "Page officielle : {{name}} (s’ouvre dans un nouvel onglet)",
+    "verified": "Dernière vérification : {{date}}",
+    "partial": "Vérification partielle : {{date}}"
+  },
+  "items": {
+    "nrc-irap": {
+      "name": "Programme d’aide à la recherche industrielle (PARI CNRC)",
+      "provider": "Conseil national de recherches du Canada",
+      "description": "Des conseils en innovation et un financement de projet possible pour les PME canadiennes admissibles qui développent des technologies.",
+      "eligibility": ["Entreprise constituée en société, à but lucratif et exerçant ses activités au Canada", "500 employés équivalents temps plein ou moins", "Les entreprises individuelles, les sociétés de personnes, les coopératives et les sociétés à responsabilité limitée ou illimitée ne sont pas soutenues", "Le respect de ces exigences minimales ne garantit ni soutien ni financement"],
+      "geography": "Canada",
+      "repayment": "Confirmez les modalités auprès du PARI CNRC. Elles sont fixées dans l’entente de financement.",
+      "deadline": "Non publiée. Commencez par communiquer avec le PARI CNRC.",
+      "sourceNotes": "Les exigences proviennent d’extraits de recherche des pages du CNRC. Nous n’avons pas pu ouvrir directement la page principale du programme : consultez-la avant de vous y fier."
+    },
+    "starter-company-plus": {
+      "name": "Starter Company Plus",
+      "provider": "Gouvernement de l’Ontario, par l’entremise des centres locaux d’aide aux petites entreprises",
+      "description": "De la formation, du mentorat et la possibilité de demander une subvention pour lancer, agrandir ou acheter une petite entreprise en Ontario.",
+      "eligibility": ["Avoir au moins 18 ans et habiter en Ontario", "Être citoyen canadien ou résident permanent, et ne pas étudier à temps plein", "Une contribution de votre part, dont le montant et la forme varient selon le centre", "Des règles locales sur l’emplacement, l’ancienneté de l’entreprise et les heures de formation", "Les subventions sont limitées et ne sont pas accordées à tous les participants"],
+      "geography": "Ontario, par l’entremise du centre de votre région",
+      "repayment": "Offert sous forme de subvention. Confirmez les conditions auprès de votre centre local.",
+      "deadline": "Fixée par chaque centre local",
+      "sourceNotes": "Vérifié sur les pages des centres de Hamilton et de London, dont les règles diffèrent. Nous n’avons pas pu ouvrir directement la page principale d’Ontario.ca."
+    },
+    "alberta-venture-development": {
+      "name": "Venture Development Grant",
+      "provider": "Alberta Innovates",
+      "description": "Une subvention pour les entreprises albertaines qui cherchent à commercialiser une innovation technologique distinctive.",
+      "eligibility": ["Société ou société de personnes à but lucratif, enregistrée et présente en Alberta", "Moins de 250 employés et moins de 50 millions de dollars de revenus annuels", "Contribution en argent d’au moins 25 % des coûts admissibles du projet", "Niveaux minimaux de maturité de l’innovation, preuves à l’appui", "Aucune subvention active dans certains autres programmes d’Alberta Innovates"],
+      "geography": "Alberta",
+      "repayment": "Offert sous forme de subvention. La page ne précise pas de modalités de remboursement : vérifiez l’entente d’investissement.",
+      "deadline": "Réception continue des demandes",
+      "sourceNotes": "Remplace le Micro Voucher Program, fermé en 2026. Ne vise pas le fonds de roulement général ni les activités courantes."
+    },
+    "canexport-smes": {
+      "name": "CanExport PME",
+      "provider": "Service des délégués commerciaux, gouvernement du Canada",
+      "description": "Partage le coût des activités d’exportation des PME canadiennes qui percent de nouveaux marchés internationaux.",
+      "eligibility": ["Liens économiques significatifs avec le Canada", "Capacité de croître à l’international", "Les critères complets figurent dans le guide du demandeur de chaque période de réception"],
+      "geography": "Entreprises canadiennes visant des marchés étrangers",
+      "repayment": "Financement à frais partagés. La page du programme ne précise pas de modalités de remboursement.",
+      "deadline": "Aucune date publiée pour la prochaine période de réception",
+      "sourceNotes": "L’organisme indique que le programme est actuellement fermé et que toutes les demandes de 2026-2027 ont été traitées."
+    },
+    "csbfp": {
+      "name": "Programme de financement des petites entreprises du Canada (PFPEC)",
+      "provider": "Innovation, Sciences et Développement économique Canada, par l’entremise des banques et des caisses",
+      "description": "Un programme de prêts, pas une subvention. L’État partage le risque avec les prêteurs pour faciliter l’emprunt des petites entreprises.",
+      "eligibility": ["Petite entreprise ou jeune pousse exerçant ses activités au Canada", "Revenus annuels bruts de 10 millions de dollars ou moins", "Sociétés, entreprises individuelles, sociétés de personnes et coopératives peuvent présenter une demande", "Les entreprises agricoles sont dirigées vers un autre programme", "Seul le prêteur décide d’approuver le prêt"],
+      "geography": "Canada",
+      "repayment": "Remboursé au prêteur avec intérêts, plus des droits d’enregistrement de 2 %",
+      "deadline": "Aucune date publiée",
+      "sourceNotes": "Jusqu’à 1 million de dollars en prêts à terme, dont au plus 500 000 $ pour le matériel et les améliorations locatives, plus une marge de crédit d’au plus 150 000 $. La demande se fait auprès d’un prêteur, pas du gouvernement."
+    },
+    "futurpreneur": {
+      "name": "Programme de démarrage de Futurpreneur",
+      "provider": "Futurpreneur, avec du financement de BDC",
+      "description": "Un prêt de démarrage accompagné d’un mentorat individuel d’une durée maximale de deux ans pour les jeunes entrepreneurs.",
+      "eligibility": ["Avoir de 18 à 39 ans au moment de la demande", "Être citoyen canadien ou résident permanent et habiter au Canada", "Entreprise pas encore en activité, ou exploitée à temps plein depuis 24 mois ou moins", "Plan d’affaires et flux de trésorerie complets", "Vérification du crédit personnel"],
+      "geography": "Entreprise enregistrée et exploitée au Canada",
+      "repayment": "Remboursé avec intérêts sur cinq ans, intérêts seulement la première année",
+      "deadline": "Aucune date publiée",
+      "sourceNotes": "Combine jusqu’à 25 000 $ de Futurpreneur et jusqu’à 50 000 $ de BDC. Des conditions s’appliquent."
+    },
+    "women-loan-fund": {
+      "name": "Fonds de prêts pour les femmes en entrepreneuriat",
+      "provider": "Gouvernement du Canada, par l’entremise de WEOC, de l’ANSAF (NACCA), de Nventure et d’Evol",
+      "description": "Des prêts, et non des subventions, pour aider les femmes entrepreneures à lancer ou à faire croître une entreprise.",
+      "eligibility": ["Femmes entrepreneures qui lancent ou font croître une entreprise", "Chaque organisme de prestation établit et publie ses propres critères"],
+      "geography": "Canada, par l’entremise de l’organisme qui dessert votre région ou votre communauté",
+      "repayment": "Un prêt à rembourser. Les modalités sont fixées par l’organisme de prestation.",
+      "deadline": "Aucune date publiée",
+      "sourceNotes": "La page officielle indique que quatre organismes de prestation acceptent actuellement les demandes de prêt. Confirmez les exigences de propriété auprès de chacun."
+    },
+    "bdc-startup": {
+      "name": "Financement de démarrage de BDC",
+      "provider": "Banque de développement du Canada (BDC)",
+      "description": "Un prêt d’affaires pour les jeunes entreprises qui génèrent déjà des revenus. BDC est un prêteur : il ne s’agit pas d’une subvention gouvernementale.",
+      "eligibility": ["Entreprise établie au Canada", "Au moins 12 mois consécutifs d’activité", "Génère des revenus", "Bons antécédents de crédit"],
+      "geography": "Canada",
+      "repayment": "Remboursé avec intérêts. Des versements d’intérêts seulement peuvent être offerts pendant les 12 premiers mois au plus.",
+      "deadline": "Aucune date publiée",
+      "sourceNotes": "Sous réserve de l’approbation du prêt. Des conditions s’appliquent."
+    },
+    "bdc-small-business": {
+      "name": "Prêt aux petites entreprises de BDC",
+      "provider": "Banque de développement du Canada (BDC)",
+      "description": "Un prêt d’affaires en ligne pour les entreprises établies et rentables qui ont besoin de fonds de roulement ou qui veulent croître.",
+      "eligibility": ["Entreprise située au Canada", "Au moins 24 mois d’activité", "Revenus annuels d’au moins 100 000 $, ou de 250 000 $ pour un prêt de plus de 100 000 $", "Entreprise actuellement rentable", "Cote de crédit personnelle de 600 ou plus"],
+      "geography": "Canada",
+      "repayment": "Remboursé avec intérêts sur cinq à huit ans, selon le montant",
+      "deadline": "Aucune date publiée",
+      "sourceNotes": "Deux paliers : jusqu’à 100 000 $, et de plus de 100 000 $ à 350 000 $."
+    },
+    "feddev-ontario": {
+      "name": "Financement de FedDev Ontario pour les entreprises",
+      "provider": "Agence fédérale de développement économique pour le Sud de l’Ontario",
+      "description": "Un financement sans intérêt pour aider les entreprises établies à prendre de l’expansion, à gagner en productivité ou à percer de nouveaux marchés. Il se rembourse : ce n’est pas une subvention.",
+      "eligibility": ["Entreprise à but lucratif située et exploitée dans le sud de l’Ontario", "Constituée en société depuis au moins trois ans", "De 5 à 500 employés à temps plein", "Couvre normalement jusqu’à 50 % des coûts admissibles du projet"],
+      "geography": "Sud de l’Ontario",
+      "repayment": "Sans intérêt et remboursable sans condition, normalement à partir d’un an après la fin du projet",
+      "deadline": "Aucune date publiée",
+      "sourceNotes": "Convient aux entreprises établies et en croissance plutôt qu’aux nouvelles jeunes pousses."
+    },
+    "bdc-capital": {
+      "name": "Capital de risque de BDC Capital",
+      "provider": "BDC Capital, la branche d’investissement de BDC",
+      "description": "Des fonds de capital de risque qui investissent dans des entreprises technologiques canadiennes en échange d’une participation.",
+      "eligibility": ["Innovateurs technologiques canadiens", "Chaque fonds définit ses propres priorités et stades", "L’investissement est sélectif et passe par un contrôle diligent"],
+      "geography": "Canada",
+      "repayment": "Ne se rembourse pas comme un prêt. Les investisseurs reçoivent une part de propriété.",
+      "deadline": "Aucune date publiée",
+      "sourceNotes": "Le stade, le montant et le processus ne figurent pas sur la page d’aperçu. Consultez la page du fonds concerné."
+    },
+    "early-growth-strategy": {
+      "name": "Stratégie canadienne d’investissement aux premiers stades et au stade de la croissance (traduction libre)",
+      "provider": "Innovation, Sciences et Développement économique Canada",
+      "description": "Une stratégie fédérale de 750 millions de dollars pour accroître l’investissement dans les entreprises canadiennes. La page ne décrit aucun moyen pour une jeune pousse de présenter une demande.",
+      "eligibility": ["Volet de préamorçage et d’amorçage de 75 millions de dollars", "Volet des stades avancés et de la croissance de 675 millions de dollars pour renforcer les fonds canadiens", "Aucun critère d’admissibilité publié pour les entreprises"],
+      "geography": "Canada",
+      "repayment": "Capital d’investissement. Les modalités ne sont pas publiées.",
+      "deadline": "Aucune période de réception publiée",
+      "sourceNotes": "La consultation sur le volet de la croissance a pris fin le 23 novembre 2026 et la conception se poursuit. L’initiative fédérale connexe de capital de risque et de croissance investit dans des fonds, pas directement dans des entreprises."
+    }
+  },
+  "eligibility": {
+    "eyebrow": "Admissibilité des jeunes pousses",
+    "title": "Ce que les bailleurs de fonds examinent habituellement.",
+    "intro": "Chaque programme établit ses propres règles, et aucune liste ne s’applique à tous. Voici les éléments qui reviennent le plus souvent.",
+    "items": [
+      ["Enregistrement et constitution", "Certains programmes acceptent les entreprises individuelles. D’autres, comme le PARI CNRC, exigent une société."],
+      ["Emplacement", "Le lieu d’enregistrement, d’exploitation et de dépense des fonds peut compter."],
+      ["Maturité de l’entreprise", "Les limites vont dans les deux sens : un âge maximal pour certains, une expérience minimale pour d’autres."],
+      ["Secteur d’activité", "Certains secteurs sont exclus ou relèvent de programmes distincts."],
+      ["Revenus et finances", "Les prêteurs examinent les revenus et le crédit. Les subventions exigent souvent que vous financiez une partie du projet."],
+      ["Objectifs d’innovation", "Les programmes d’innovation visent une technologie nouvelle ou améliorée, pas des travaux courants."],
+      ["Admissibilité des fondateurs", "L’âge, la résidence, la part de propriété et le temps consacré peuvent entrer en compte."],
+      ["Plan d’affaires", "Les évaluateurs veulent un marché, un modèle et un parcours crédibles."],
+      ["Portée du projet", "Des activités, des coûts et des dates clairs. Bien des programmes excluent les coûts engagés avant l’approbation."]
+    ],
+    "ctaTitle": "Découvrez quelles possibilités de financement pourraient convenir à votre jeune pousse",
+    "ctaBody": "Parlez-nous de votre entreprise et nous verrons quels programmes méritent votre temps. Seul l’organisme peut confirmer votre admissibilité.",
+    "ctaButton": "Envoyer une demande"
+  },
+  "process": {
+    "eyebrow": "Comment VYOMARIS vous aide",
+    "title": "De la première conversation au dépôt de la demande.",
+    "intro": "Sélectionnez une étape pour voir ce qui se passe et qui fait quoi.",
+    "note": "Vyomaris offre des conseils et de l’accompagnement. Chaque programme, prêteur ou investisseur prend sa propre décision, et nous ne pouvons pas garantir l’approbation."
+  },
+  "path": {
+    "aria": "Comment Vyomaris vous aide, étape par étape",
+    "stageOf": "Étape {{n}} sur {{total}}",
+    "yourRole": "Votre rôle",
+    "stages": [
+      { "title": "Comprendre votre entreprise", "body": "Nous évaluons votre jeune pousse, vos objectifs d’affaires et l’usage prévu des fonds.", "you": "Présenter vos plans, vos chiffres et votre échéancier", "us": "Un portrait clair de vos besoins de financement" },
+      { "title": "Repérer les possibilités de financement", "body": "Nous recherchons les subventions, le financement et les programmes d’investissement pertinents, et écartons tôt ceux qui ne conviennent pas.", "you": "Nous indiquer vos priorités et vos limites", "us": "Une liste restreinte, motifs à l’appui" },
+      { "title": "Évaluer l’admissibilité", "body": "Nous comparons les critères de chaque programme à votre situation et signalons les lacunes avant que vous y consacriez du temps.", "you": "Répondre aux questions d’admissibilité", "us": "Un avis franc sur l’adéquation et les risques" },
+      { "title": "Préparer votre demande", "body": "Nous vous aidons avec la proposition de financement, le plan d’affaires, la documentation et la présentation aux investisseurs.", "you": "Fournir les faits, les chiffres et les approbations", "us": "Rédaction, structure et révision" },
+      { "title": "Accompagner la demande", "body": "Vous déposez la demande par le canal officiel. Nous vous guidons pour le dépôt et les questions de suivi.", "you": "Déposer la demande et répondre à l’organisme", "us": "Préparation et soutien au suivi" }
+    ]
+  },
+  "documents": {
+    "eyebrow": "Documents requis",
+    "title": "Ce qu’il faut préparer.",
+    "intro": "Les exigences varient selon le programme : consultez la liste officielle chaque fois. Préparer ces documents tôt accélère la plupart des demandes.",
+    "items": [
+      ["Documents d’enregistrement", "Preuve d’enregistrement ou de constitution"],
+      ["Plan d’affaires", "Marché, modèle, équipe et objectifs"],
+      ["Sommaire exécutif", "L’essentiel de votre entreprise en une page ou deux"],
+      ["Projections financières", "Revenus, coûts et hypothèses clés"],
+      ["Prévisions de trésorerie", "Les entrées et les sorties d’argent dans le temps"],
+      ["Proposition de projet", "Activités, budget, jalons et résultats"],
+      ["Présentation aux investisseurs", "Surtout pour les investisseurs et certains programmes"],
+      ["Profils des fondateurs et de la direction", "Expérience pertinente et rôles"],
+      ["Pièces justificatives", "Soumissions, contrats, états financiers ou lettres d’appui"]
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Questions sur le financement de jeunes pousses",
+    "items": [
+      { "q": "Quelle est la différence entre une subvention et un prêt de démarrage?", "a": "Une subvention n’a pas à être remboursée si vous en respectez les conditions, mais elle est habituellement concurrentielle et liée à un projet précis. Un prêt doit être remboursé avec intérêts, même s’il est garanti par l’État. Le Programme de financement des petites entreprises du Canada, par exemple, est un programme de prêts." },
+      { "q": "Une jeune pousse peut-elle demander du financement avant de générer des revenus?", "a": "Parfois. Futurpreneur considère les entreprises qui ne sont pas encore en activité, et certains centres Starter Company Plus soutiennent les nouvelles entreprises. D’autres options exigent des antécédents : le financement de démarrage de BDC demande au moins 12 mois d’activité et des revenus." },
+      { "q": "Existe-t-il des subventions gouvernementales pour les jeunes pousses en démarrage?", "a": "Oui, mais elles sont limitées et sélectives. Par exemple, Starter Company Plus, en Ontario, offre des subventions allant jusqu’à 5 000 $, et Alberta Innovates offre le Venture Development Grant aux entreprises technologiques. Bien des programmes plus importants visent les entreprises établies." },
+      { "q": "Comment savoir si ma jeune pousse est admissible?", "a": "Comparez votre entreprise aux critères de la page officielle du programme, puis confirmez auprès de l’organisme. Nous pouvons vous aider à lire les critères et à repérer les lacunes, mais seul l’organisme peut confirmer l’admissibilité." },
+      { "q": "Tous les programmes de financement exigent-ils la constitution en société?", "a": "Non. Le PARI CNRC exige une société à but lucratif, tandis que le Programme de financement des petites entreprises du Canada accepte aussi les entreprises individuelles, les sociétés de personnes et les coopératives. Vérifiez avant de vous constituer en société uniquement pour présenter une demande." },
+      { "q": "Une jeune pousse peut-elle obtenir plusieurs financements?", "a": "Souvent, oui, dans certaines limites. Bien des programmes plafonnent la part totale d’un projet que les fonds publics peuvent couvrir, et les subventions peuvent réduire les coûts que vous réclamez au titre de la RS&DE. Déclarez tous vos financements et planifiez leur combinaison à l’avance." },
+      { "q": "VYOMARIS garantit-elle l’approbation du financement?", "a": "Non. L’approbation relève de chaque programme, prêteur ou investisseur. Nous vous aidons à choisir des options pertinentes et à préparer une demande claire, complète et exacte." },
+      { "q": "Quels documents faut-il pour obtenir du financement de démarrage?", "a": "Cela dépend du programme. On demande souvent les documents d’enregistrement, un plan d’affaires, des projections financières, des prévisions de trésorerie et les profils des fondateurs. Les subventions ajoutent habituellement une proposition de projet et un budget, et les investisseurs s’attendent à une présentation." },
+      { "q": "Combien de temps prend une demande de financement?", "a": "Cela varie beaucoup. BDC annonce une approbation en moins de 10 jours pour les prêts aux petites entreprises d’au plus 100 000 $, alors qu’une subvention concurrentielle peut prendre plusieurs mois, de l’ouverture à la décision. Prévoyez du temps pour préparer vos documents." },
+      { "q": "Les entreprises établies peuvent-elles aussi explorer le financement?", "a": "Oui. Il y a notamment le Programme de financement des petites entreprises du Canada, le prêt aux petites entreprises de BDC et les contributions remboursables de FedDev Ontario. Pour une levée plus importante ou une acquisition, notre service de conseil en finance d’entreprise peut être un meilleur point de départ." }
+    ]
+  },
+  "disclaimer": "Vyomaris est un cabinet-conseil indépendant. Elle n’est ni un organisme gouvernemental, ni un prêteur, ni un bailleur de fonds officiel, et n’est affiliée à aucun des programmes présentés. L’information est de nature générale, a été vérifiée aux dates indiquées et peut avoir changé. Les décisions de financement relèvent de chaque organisme, et aucun résultat n’est garanti.",
+  "cta": {
+    "title": "Votre prochaine étape d’affaires commence par la bonne stratégie de financement.",
+    "intro": "Laissez VYOMARIS vous aider à explorer les possibilités de financement et à préparer votre prochaine phase de croissance."
+  }
+}
