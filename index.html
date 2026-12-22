@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png?v=2" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon.png?v=2" />
     <meta name="theme-color" content="#ffffff" />
     <!-- Per-route title/description/OG tags are rendered by <Seo/> (React 19 metadata hoisting). These are defaults for crawlers that do not run JS. -->
     <title>Vyomaris — SR&amp;ED Consulting, Startup Funding &amp; Corporate Finance</title>
@@ -14,7 +14,7 @@
     <meta property="og:image" content="/og-image.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <!-- Brand preloader: critical styles inline so it paints before any script or stylesheet. Dismissed by src/lib/preloader.js. -->
-    <link rel="preload" as="image" href="/brand/logo-full-168.webp" type="image/webp" />
+    <link rel="preload" as="image" imagesrcset="/brand/vyomaris-full-light-420.webp 1x, /brand/vyomaris-full-light-840.webp 2x" type="image/webp" />
     <style>
       html.vy-loading { overflow: hidden; }
       #vy-preloader { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; overflow: hidden;
@@ -28,12 +28,12 @@
       .vy-pl-halo { position: absolute; left: 50%; top: 38%; width: min(560px, 120vw); aspect-ratio: 2 / 1; translate: -50% -50%; pointer-events: none;
         background: radial-gradient(closest-side, rgba(216,188,138,.38), rgba(216,188,138,.10) 55%, transparent);
         opacity: 0; animation: vy-fade 1.4s ease .15s forwards, vy-breathe 3.6s ease-in-out 1.5s infinite alternate; }
-      .vy-pl-logo { position: relative; height: clamp(48px, 6.4vw, 84px); aspect-ratio: 2038 / 588; opacity: 0; transform: scale(.94); filter: blur(6px);
+      .vy-pl-logo { position: relative; width: clamp(264px, 32vw, 420px); aspect-ratio: 840 / 287; opacity: 0; transform: scale(.94); filter: blur(6px);
         animation: vy-logo-in 1.1s cubic-bezier(.16,1,.3,1) .12s forwards; }
       .vy-pl-logo img { display: block; width: 100%; height: 100%; object-fit: contain; user-select: none; }
       /* Light sweep, masked to the logo's own shape so it only crosses the artwork */
       .vy-pl-sweep { position: absolute; inset: 0; pointer-events: none;
-        -webkit-mask: url(/brand/logo-full-168.png) center / contain no-repeat; mask: url(/brand/logo-full-168.png) center / contain no-repeat;
+        -webkit-mask: url(/brand/vyomaris-full-light-840.webp) center / contain no-repeat; mask: url(/brand/vyomaris-full-light-840.webp) center / contain no-repeat;
         background: linear-gradient(105deg, transparent 38%, rgba(255,255,255,.9) 50%, transparent 62%) no-repeat; background-size: 260% 100%; background-position: 130% 0;
         animation: vy-sweep 3.2s cubic-bezier(.45,0,.2,1) .95s infinite; }
       .vy-pl-bar { width: clamp(120px, 14vw, 168px); height: 2px; border-radius: 2px; overflow: hidden; background: rgba(32,44,48,.1); opacity: 0; animation: vy-fade .8s ease .45s forwards; }
@@ -68,8 +68,8 @@
         <span class="vy-pl-halo" aria-hidden="true"></span>
         <div class="vy-pl-logo" aria-hidden="true">
           <picture>
-            <source srcset="/brand/logo-full-112.webp 1x, /brand/logo-full-168.webp 2x" type="image/webp" />
-            <img src="/brand/logo-full-168.png" alt="" width="291" height="84" draggable="false" />
+            <source srcset="/brand/vyomaris-full-light-420.webp 1x, /brand/vyomaris-full-light-840.webp 2x" type="image/webp" />
+            <img src="/brand/vyomaris-full-light-840.png" alt="" width="420" height="143" draggable="false" />
           </picture>
           <span class="vy-pl-sweep"></span>
         </div>

@@ -45,7 +45,7 @@ Also considered: McKinsey, Deloitte Digital and boutique consulting sites (edito
 
 **Voice:** Calm, precise and plain-spoken. Vyomaris explains before it sells, qualifies its claims, and never guarantees outcomes it cannot control.
 
-**Logo mark:** A geometric "V" on a deep-green square with a champagne crossbar. The light version is a champagne square with an ink "V". It's drawn as SVG and stands in until a professional identity is designed.
+**Logo:** A folded gold and blue "V" with a gold orbit, beside the VYOMARIS wordmark under a globe and rising star. The artwork has no background and comes in two versions: navy lettering for light surfaces and the original cream lettering for dark ones. The header uses the lockup without its tagline, which is unreadable at that size. Masters are in `src/assets/brand/`, web sizes in `public/brand/`, and the previous logo in `archive/old-logo/`.
 
 ## 3. Design system (redesign, December 2026)
 

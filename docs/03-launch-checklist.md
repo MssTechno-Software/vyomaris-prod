@@ -17,7 +17,7 @@ Everything listed here is a placeholder or an unbuilt integration. The site make
 | Fee model for SR&ED and funding work | SR&ED FAQ | `src/pages/Services/SredConsulting.jsx` |
 | Confirmed list of industries served | Industries page, Home | `src/data/industries.js` |
 | Confirmed service scope, especially whether Vyomaris offers grant application **writing** or **guidance** only | Services pages | `src/data/services.js` |
-| Final logo and brand identity (the current mark is interim) | Header, footer, favicon, OG image | `components/common/Logo.jsx`, `public/` |
+| Vector (SVG, AI or PDF) original of the logo; the site uses cut-outs from the supplied 1600×900 JPG | Header, footer, preloader, favicon, OG image | `components/common/Logo.jsx`, `index.html`, `public/brand/`, `public/og-image.png` |
 | Licensed professional photography (optional; illustrations are used until then) | Home hero, About, Contact, service pages | `src/assets/photos/` (slot names in its README) |
 | Case studies or testimonials, **only with written client permission** | No section yet. Add one once real material exists. | — |
 
