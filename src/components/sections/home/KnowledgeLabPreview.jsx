@@ -1,7 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router'
 import { ArrowRight } from 'lucide-react'
-import { PlaceholderNote } from '../../common/Placeholder'
 import KnowledgeCard from '../knowledge/KnowledgeCard'
 import { FadeUp, Stagger, StaggerItem } from '../../motion/InView'
 import { useKnowledgeLab } from '../../../i18n/content'
@@ -16,10 +15,10 @@ export default function KnowledgeLabPreview() {
   const featured = entries.find((e) => e.featured) ?? entries[0]
   const picks = [featured, ...entries.filter((e) => e !== featured && e.topic !== featured.topic)].slice(0, 3)
   return (
-    <section className="relative isolate overflow-hidden bg-[linear-gradient(180deg,var(--color-sage),var(--color-ivory))] section-y" aria-labelledby="home-kl">
+    <section className="relative isolate overflow-hidden bg-[linear-gradient(180deg,var(--color-sky),var(--color-cloud))] section-y" aria-labelledby="home-kl">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute -left-[8%] top-[10%] h-[34rem] w-[42rem] animate-[drift_22s_ease-in-out_infinite] bg-[radial-gradient(closest-side,rgb(216_188_138/0.30),transparent)]" />
-        <div className="absolute -right-[10%] bottom-[5%] h-[34rem] w-[42rem] animate-[drift_26s_ease-in-out_infinite_reverse] bg-[radial-gradient(closest-side,rgb(23_75_67/0.12),transparent)]" />
+        <div className="absolute -left-[8%] top-[10%] h-[34rem] w-[42rem] animate-[drift_22s_ease-in-out_infinite] bg-[radial-gradient(closest-side,rgb(240_194_104/0.30),transparent)]" />
+        <div className="absolute -right-[10%] bottom-[5%] h-[34rem] w-[42rem] animate-[drift_26s_ease-in-out_infinite_reverse] bg-[radial-gradient(closest-side,rgb(11_116_197/0.12),transparent)]" />
       </div>
       <div className="container-x">
         <FadeUp className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
@@ -30,10 +29,9 @@ export default function KnowledgeLabPreview() {
             </p>
             <h2 id="home-kl" className="text-h2 mt-4">{t('knowledgeLab.title')}</h2>
             <p className="mt-5 text-slate">{t('knowledgeLab.lead')}</p>
-            <PlaceholderNote className="mt-6">{t('knowledge:hero.note')}</PlaceholderNote>
           </div>
-          <Link to="/insights/knowledge-lab" className="group inline-flex shrink-0 items-center gap-1.5 font-medium text-forest">
-            <span className="underline decoration-champagne decoration-2 underline-offset-[6px] transition-[text-decoration-color] duration-300 group-hover:decoration-forest">{t('knowledgeLab.cta')}</span>
+          <Link to="/insights/knowledge-lab" className="group inline-flex shrink-0 items-center gap-1.5 font-medium text-blue-ink">
+            <span className="underline decoration-gold decoration-2 underline-offset-[6px] transition-[text-decoration-color] duration-300 group-hover:decoration-blue-ink">{t('knowledgeLab.cta')}</span>
             <ArrowRight aria-hidden className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
           </Link>
         </FadeUp>

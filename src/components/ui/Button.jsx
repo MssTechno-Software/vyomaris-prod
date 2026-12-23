@@ -1,22 +1,21 @@
 import { Link } from 'react-router'
+import JumpLink from '../common/JumpLink'
 import { ArrowRight } from 'lucide-react'
 
 const base =
-  'group relative isolate inline-flex items-center justify-center gap-2 overflow-hidden rounded-full font-medium tracking-[-0.01em] transition-[background-color,color,box-shadow,transform] duration-500 ease-out-expo active:scale-[0.98] disabled:opacity-60 disabled:pointer-events-none whitespace-nowrap'
+  'group relative isolate inline-flex items-center justify-center gap-2 overflow-hidden rounded-full font-medium tracking-[-0.01em] transition-[filter,color,box-shadow,translate,scale] duration-500 ease-out-expo active:scale-[0.98] disabled:opacity-60 disabled:pointer-events-none whitespace-nowrap'
 const sizes = { md: 'h-11 px-5 text-[0.95rem]', lg: 'h-14 px-7 text-[1.02rem]' }
 const variants = {
-  primary: 'bg-forest text-white shadow-soft hover:-translate-y-0.5 hover:bg-forest-deep hover:shadow-lift',
-  secondary: 'bg-white/80 text-ink ring-1 ring-ink/15 backdrop-blur hover:-translate-y-0.5 hover:bg-white hover:ring-ink/35 hover:shadow-soft',
-  champagne: 'bg-champagne text-ink hover:-translate-y-0.5 hover:bg-[#e3cb9f] shadow-[0_10px_30px_-12px_rgb(0_0_0/0.45)] hover:shadow-[0_18px_40px_-14px_rgb(0_0_0/0.5)]',
-  outlineLight: 'text-white ring-1 ring-white/40 backdrop-blur-sm hover:-translate-y-0.5 hover:bg-white/10 hover:ring-white/70',
-  quiet: 'h-auto! px-0! text-forest hover:text-forest-deep rounded-none',
+  primary: 'gloss-blue text-white hover:-translate-y-0.5 hover:brightness-[0.94]',
+  secondary: 'bg-white/85 text-ink shadow-[inset_0_1px_0_#fff,0_0_0_1px_rgb(22_56_107/0.1),0_10px_24px_-16px_rgb(22_56_107/0.35)] hover:-translate-y-0.5 hover:bg-white hover:text-blue-ink',
+  quiet: 'h-auto! px-0! text-blue-ink hover:text-blue-deep rounded-none',
 }
 
-/** Polymorphic button: `to` → router Link, `href` → anchor, else <button>. */
+/** Polymorphic button: #section → JumpLink, `to` → router Link, `href` → anchor, else <button>. */
 export default function Button({ to, href, variant = 'primary', size = 'md', arrow = false, className = '', children, ...rest }) {
   const cls = `${base} ${sizes[size]} ${variants[variant]} ${className}`
-  // A soft sheen crosses filled buttons on hover (transform only).
-  const sheen = variant === 'primary' || variant === 'champagne'
+  // A soft sheen crosses the filled button on hover (transform only).
+  const sheen = variant === 'primary'
   const content = (
     <>
       {sheen && (
@@ -26,6 +25,8 @@ export default function Button({ to, href, variant = 'primary', size = 'md', arr
       {arrow && <ArrowRight aria-hidden className="size-4 transition-transform duration-300 ease-out-expo group-hover:translate-x-0.5" />}
     </>
   )
+  const section = [to, href].find((l) => typeof l === 'string' && l.startsWith('#'))
+  if (section) return <JumpLink to={section} className={cls} {...rest}>{content}</JumpLink>
   if (to) return <Link to={to} className={cls} {...rest}>{content}</Link>
   if (href) return <a href={href} className={cls} {...rest}>{content}</a>
   return <button type="button" className={cls} {...rest}>{content}</button>

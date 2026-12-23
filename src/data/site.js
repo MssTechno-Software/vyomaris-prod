@@ -1,12 +1,27 @@
 /**
- * Language-neutral company facts. Every value wrapped in [brackets] is a PLACEHOLDER that must be
- * replaced with verified company information before launch (see docs/04-content-checklist.md).
- * Translatable facts (tagline, description, address, hours, legal name…) live in
- * src/i18n/locales/{en,fr}/common.json under `site`, and the disclaimer under `disclaimer`.
+ * Official Vyomaris contact details, and the only place they are written in the app: the footer,
+ * mobile menu, Contact page, privacy notice, form messages and structured data all read from here.
+ * (index.html repeats the email and the phone in its <noscript> text.)
+ * Add only information Vyomaris has confirmed. Translated text lives in
+ * src/i18n/locales/{en,fr}/common.json under `site`.
  */
 export const site = {
   name: 'Vyomaris',
-  email: '[hello@vyomoris.com]',
-  phone: '[+1 (000) 000-0000]',
-  social: { linkedin: '#' },
+  email: 'suji@vyomaris.com',
+  phone: '(416) 399-2622',
+  phoneHref: 'tel:+14163992622',
+  address: '7300 Warden Ave, Markham, L3R 9Y6',
 }
+
+/** Values for translated sentences that mention {{email}}, {{phone}} or {{address}}. */
+export const contactText = { email: site.email, phone: site.phone, address: site.address }
+
+/** schema.org Organization for JSON-LD. */
+export const organizationSchema = (url) => ({
+  '@type': 'Organization',
+  name: site.name,
+  url,
+  email: site.email,
+  telephone: site.phone,
+  address: { '@type': 'PostalAddress', streetAddress: '7300 Warden Ave', addressLocality: 'Markham', postalCode: 'L3R 9Y6' },
+})

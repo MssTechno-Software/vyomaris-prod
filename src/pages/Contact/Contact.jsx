@@ -2,16 +2,18 @@ import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { Trans, useTranslation } from 'react-i18next'
 import { useSearchParams, Link } from 'react-router'
 import { AnimatePresence, motion } from 'motion/react'
-import { CircleAlert, CircleCheck, LoaderCircle, Mail, Phone, MapPin, Clock } from 'lucide-react'
+import { CircleAlert, LoaderCircle, Mail, Phone, MapPin } from 'lucide-react'
 import Seo from '../../components/common/Seo'
 import Breadcrumbs from '../../components/common/Breadcrumbs'
-import Placeholder from '../../components/common/Placeholder'
+import MessageFlight from '../../components/visuals/MessageFlight'
+import usePlay from '../../hooks/usePlay'
+import JsonLd from '../../components/common/JsonLd'
 import { useServices } from '../../i18n/content'
-import { site } from '../../data/site'
+import { contactText, organizationSchema, site } from '../../data/site'
 import { rules, validate, isFreeMailDomain } from '../../lib/validation'
 import { submitEnquiry } from '../../services/enquiries'
 import { toUserMessage } from '../../lib/api/errors'
-import { isMockMode } from '../../lib/config'
+import { config, isMockMode } from '../../lib/config'
 
 const serviceValues = ['sred', 'grants', 'finance', 'unsure']
 
@@ -26,6 +28,40 @@ const schema = {
 }
 
 const empty = { service: '', name: '', email: '', company: '', phone: '', message: '', consent: false }
+
+/** "What happens next": light runs down from step to step, and each number answers as it arrives. */
+function NextSteps({ steps }) {
+  const ref = useRef(null)
+  const play = usePlay(ref)
+  const round = steps.length * 1.8
+  return (
+    <ol ref={ref} data-play={play} className="relative mt-5 space-y-5">
+      <span aria-hidden className="absolute bottom-6 left-[calc(1rem-1px)] top-4 w-0.5 rounded-full bg-blue/15">
+        {play && <span className="absolute left-1/2 size-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold shadow-[0_0_0_4px_rgb(240_194_104/0.35)]" style={{ animation: `travel-y ${round}s ease-in-out infinite` }} />}
+      </span>
+      {steps.map((step, i) => (
+        <li key={i} className="grid grid-cols-[2rem_1fr] gap-3">
+          <span className="relative grid size-8 place-items-center">
+            <span aria-hidden className="mg-halo absolute -inset-1.5 rounded-full bg-gold/45" style={{ '--t': `${round}s`, '--d': `${i * round * 0.46 - 0.1}s` }} />
+            <span className="relative grid size-8 place-items-center rounded-full gloss-blue text-sm font-semibold text-white tabular-nums">{i + 1}</span>
+          </span>
+          <span className="pt-1 text-slate">{step}</span>
+        </li>
+      ))}
+    </ol>
+  )
+}
+
+/** Sent: the tick draws itself while rings spread out from it. */
+function SentMark() {
+  return (
+    <svg aria-hidden data-play="true" viewBox="0 0 96 96" className="mx-auto size-24 overflow-visible" fill="none">
+      <circle cx="48" cy="48" r="30" stroke="#f0c268" strokeWidth="2" className="mg mg-ripple" style={{ '--d': '0.7s', '--t': '2.6s' }} />
+      <circle cx="48" cy="48" r="30" fill="#2f7546" className="mg mg-pop" style={{ '--t': '0.7s' }} />
+      <path d="M35 49l9 9 18-20" stroke="#fff" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" pathLength="1" strokeDasharray="1" className="mg-draw" style={{ '--d': '0.4s', '--t': '0.7s' }} />
+    </svg>
+  )
+}
 
 function Field({ id, label, optional, error, hint, children }) {
   const { t } = useTranslation('contact')
@@ -43,7 +79,7 @@ function Field({ id, label, optional, error, hint, children }) {
 }
 
 const inputCls = (err) =>
-  `w-full rounded-xl bg-white px-4 text-ink ring-1 transition-shadow placeholder:text-slate/70 focus:outline-none focus:ring-2 ${err ? 'ring-danger focus:ring-danger' : 'ring-line hover:ring-ink/25 focus:ring-forest'}`
+  `w-full rounded-xl bg-white px-4 text-ink ring-1 transition-shadow placeholder:text-slate/70 focus:outline-none focus:ring-2 ${err ? 'ring-danger focus:ring-danger' : 'ring-line hover:ring-ink/25 focus:ring-blue'}`
 
 export default function Contact() {
   const { t, i18n } = useTranslation('contact')
@@ -118,49 +154,40 @@ export default function Contact() {
   return (
     <>
       <Seo title={t('seo.title')} description={t('seo.description')} />
-      <section className="bg-sage pt-32 pb-24 md:pt-40 md:pb-32">
+      <JsonLd data={{ '@context': 'https://schema.org', ...organizationSchema(config.siteUrl) }} />
+      <section className="ground-sky pt-27 pb-20 md:pt-33 md:pb-28 lg:pt-[clamp(6rem,4.6rem+4svh,8.5rem)]">
         <div className="container-x">
           <Breadcrumbs items={[{ label: t('common:nav.home'), to: '/' }, { label: t('common:nav.contact') }]} />
-          <div className="mt-10 grid gap-14 lg:grid-cols-12 lg:gap-20">
+          <div className="mt-fit-lg grid gap-12 lg:grid-cols-12 lg:gap-16">
             {/* Left: context */}
             <div className="lg:col-span-5">
-              <h1 className="text-h1">{isConsult ? t('titleConsult') : t('title')}</h1>
-              <p className="text-lead mt-6 text-slate">
-                {t('lead.before')}<Placeholder>{t('common:site.responseTime')}</Placeholder>{t('lead.after')}
-              </p>
+              <h1 className="hero-title">{isConsult ? t('titleConsult') : t('title')}</h1>
+              <p className="hero-lead mt-fit text-slate">{t('lead')}</p>
+              <MessageFlight className="mt-fit aspect-[400/150] max-w-[24rem]" />
 
-              <h2 className="mt-14 font-sans text-[1.05rem] font-medium">{t('nextTitle')}</h2>
-              <ol className="mt-5 space-y-5">
-                {t('next', { returnObjects: true }).map((step, i) => (
-                  <li key={i} className="grid grid-cols-[2rem_1fr] gap-3">
-                    <span className="grid size-8 place-items-center rounded-full bg-forest text-sm text-white tabular-nums">{i + 1}</span>
-                    <span className="pt-1 text-slate">{step}</span>
-                  </li>
-                ))}
-              </ol>
+              <h2 className="mt-fit font-sans text-[1.05rem] font-medium">{t('nextTitle')}</h2>
+              <NextSteps steps={t('next', { returnObjects: true })} />
 
-              <ul className="mt-14 space-y-4 border-t border-forest/15 pt-8 text-[0.97rem]">
-                <li className="flex gap-3"><Mail aria-hidden className="mt-0.5 size-5 text-forest" /><Placeholder>{site.email}</Placeholder></li>
-                <li className="flex gap-3"><Phone aria-hidden className="mt-0.5 size-5 text-forest" /><Placeholder>{site.phone}</Placeholder></li>
-                <li className="flex gap-3"><MapPin aria-hidden className="mt-0.5 size-5 text-forest" /><Placeholder>{t('common:site.address')}</Placeholder></li>
-                <li className="flex gap-3"><Clock aria-hidden className="mt-0.5 size-5 text-forest" /><Placeholder>{t('common:site.hours')}</Placeholder></li>
+              <ul className="mt-fit-lg space-y-3 border-t border-blue/15 pt-6 text-[0.97rem]">
+                <li className="flex gap-3"><Mail aria-hidden className="mt-0.5 size-5 text-blue-ink" /><span><a href={`mailto:${site.email}`} className="block w-fit hover:text-blue-ink">{site.email}</a></span></li>
+                <li className="flex gap-3"><Phone aria-hidden className="mt-0.5 size-5 text-blue-ink" /><a href={site.phoneHref} className="hover:text-blue-ink">{site.phone}</a></li>
+                <li className="flex gap-3"><MapPin aria-hidden className="mt-0.5 size-5 text-blue-ink" /><span>{site.address}</span></li>
               </ul>
             </div>
 
             {/* Right: form */}
             <div className="lg:col-span-7">
-              <div className="rounded-[2rem] bg-paper p-6 shadow-[0_30px_60px_-40px_rgba(23,75,67,0.45)] sm:p-10">
+              <div className="glass-strong rounded-[2rem] p-6 sm:p-10">
                 <AnimatePresence mode="wait">
                   {status === 'success' ? (
                     <motion.div key="ok" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} role="status" aria-live="polite" className="py-10 text-center sm:py-16">
-                      <CircleCheck aria-hidden strokeWidth={1.4} className="mx-auto size-14 text-success" />
+                      <SentMark />
                       <h2 className="mt-6 text-h2">{t('success.title')}</h2>
                       <p className="mx-auto mt-4 max-w-md text-slate">{t('success.body', { name: values.name.split(' ')[0], email: values.email })}</p>
                       {receipt?.id && <p className="mt-3 text-sm text-slate">{t('success.reference')} <span className="font-medium text-ink">{receipt.id}</span></p>}
-                      {receipt?.mock && <p className="mx-auto mt-6 max-w-md rounded-xl bg-gold-soft/70 px-4 py-3 text-sm text-gold-ink">{t('success.demo')}</p>}
                       <div className="mt-10 flex flex-wrap justify-center gap-3">
                         <button type="button" onClick={() => { setValues({ ...empty }); setErrors({}); setTouched({}); setStatus('idle') }} className="h-11 rounded-full bg-white px-5 ring-1 ring-line">{t('success.another')}</button>
-                        <Link to="/insights" className="inline-flex h-11 items-center rounded-full bg-forest px-5 text-white">{t('success.read')}</Link>
+                        <Link to="/insights" className="inline-flex h-11 items-center rounded-full gloss-blue px-5 text-white">{t('success.read')}</Link>
                       </div>
                     </motion.div>
                   ) : (
@@ -181,8 +208,8 @@ export default function Contact() {
                         <legend className="text-[0.95rem] font-medium">{t('form.service')}</legend>
                         <div className="mt-3 grid gap-3 sm:grid-cols-2">
                           {serviceOptions.map((o) => (
-                            <label key={o.value} className={`flex cursor-pointer items-start gap-3 rounded-xl bg-ivory p-4 ring-1 transition-shadow has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-forest ${values.service === o.value ? 'ring-2 ring-forest' : errors.service ? 'ring-danger' : 'ring-line hover:ring-ink/25'}`}>
-                              <input type="radio" name="service" value={o.value} checked={values.service === o.value} onChange={(e) => { set('service')(e); setErrors((er) => ({ ...er, service: '' })) }} className="mt-1 size-4 accent-forest" />
+                            <label key={o.value} className={`flex cursor-pointer items-start gap-3 rounded-xl bg-cloud p-4 ring-1 transition-shadow has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-blue ${values.service === o.value ? 'ring-2 ring-blue' : errors.service ? 'ring-danger' : 'ring-line hover:ring-ink/25'}`}>
+                              <input type="radio" name="service" value={o.value} checked={values.service === o.value} onChange={(e) => { set('service')(e); setErrors((er) => ({ ...er, service: '' })) }} className="mt-1 size-4 accent-blue" />
                               <span><span className="block font-medium leading-snug">{o.label}</span><span className="block text-sm text-slate">{o.hint}</span></span>
                             </label>
                           ))}
@@ -211,17 +238,17 @@ export default function Contact() {
 
                       <div>
                         <label className="flex cursor-pointer items-start gap-3 text-[0.95rem]">
-                          <input type="checkbox" name="consent" checked={values.consent} onChange={set('consent')} aria-invalid={!!errors.consent} aria-describedby={errors.consent ? `${id('consent')}-error` : undefined} className="mt-1 size-4 accent-forest" />
-                          <span className="text-slate"><Trans t={t} i18nKey="form.consent" components={{ privacy: <Link to="/privacy" className="text-forest underline underline-offset-4" /> }} /></span>
+                          <input type="checkbox" name="consent" checked={values.consent} onChange={set('consent')} aria-invalid={!!errors.consent} aria-describedby={errors.consent ? `${id('consent')}-error` : undefined} className="mt-1 size-4 accent-blue" />
+                          <span className="text-slate"><Trans t={t} i18nKey="form.consent" components={{ privacy: <Link to="/privacy" className="text-blue-ink underline underline-offset-4" /> }} /></span>
                         </label>
                         {errors.consent && <p id={`${id('consent')}-error`} className="mt-2 flex items-center gap-1.5 text-sm text-danger"><CircleAlert aria-hidden className="size-4" />{errors.consent}</p>}
                       </div>
 
                       <div className="flex flex-col gap-4 border-t border-line pt-7 sm:flex-row sm:items-center sm:justify-between">
-                        <button type="submit" disabled={status === 'submitting'} className="inline-flex h-13 items-center justify-center gap-2 rounded-full bg-forest px-7 font-medium text-white shadow-soft transition-colors hover:bg-forest-deep disabled:opacity-70">
+                        <button type="submit" disabled={status === 'submitting'} className="inline-flex h-13 items-center justify-center gap-2 rounded-full gloss-blue px-7 font-medium text-white transition-[filter] hover:brightness-[0.94] disabled:opacity-70">
                           {status === 'submitting' ? <><LoaderCircle aria-hidden className="size-4 animate-spin" />{t('form.sending')}</> : status === 'error' ? t('form.retry') : t('form.send')}
                         </button>
-                        {isMockMode && <p className="text-sm text-slate sm:max-w-xs sm:text-right">{t('form.demo')}</p>}
+                        {isMockMode && <p className="text-sm text-slate sm:max-w-xs sm:text-right">{t('common:errors.notConnected', contactText)}</p>}
                       </div>
                     </motion.form>
                   )}

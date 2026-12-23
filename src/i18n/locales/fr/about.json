@@ -14,15 +14,6 @@
       "Finance d’entreprise"
     ]
   },
-  "story": {
-    "vyoma": "vyoma",
-    "vyomaNote": "« Ciel » ou « espace ouvert » en sanskrit",
-    "title": "Notre histoire",
-    "note": "Historique de l’entreprise à fournir par Vyomaris",
-    "p1": "Vyomaris est née d’un constat simple : les entreprises qui mènent les travaux techniques les plus exigeants ont souvent le moins de temps pour les documenter, les financer ou planifier les finances qui les soutiennent.",
-    "placeholder": "[Année de fondation, parcours des fondateurs, emplacement et motivations à l’origine de Vyomaris. Rester factuel et précis.]",
-    "p3": "Le nom vient de <em>vyoma</em>, un mot sanskrit qui signifie « ciel » ou « espace ouvert ». Il reflète notre façon de travailler : prendre du recul pour voir la R-D, le financement et les finances d’une entreprise comme un tout."
-  },
   "vision": {
     "title": "Notre vision",
     "text": "Que chaque innovateur canadien compétent obtienne la reconnaissance et le soutien que mérite sa R-D."
@@ -72,8 +63,7 @@
         "Finance d’entreprise",
         "Planification du capital, levée de fonds, transactions, évaluation et modélisation financière."
       ]
-    ],
-    "placeholder": "[Ajouter les membres de l’équipe, leurs titres et affiliations professionnelles une fois vérifiés.]"
+    ]
   },
   "approach": {
     "title": "Notre démarche",

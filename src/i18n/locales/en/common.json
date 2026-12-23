@@ -49,8 +49,7 @@
   "footer": {
     "rights": "All rights reserved.",
     "privacy": "Privacy",
-    "terms": "Terms",
-    "linkedin": "Vyomaris on LinkedIn (link placeholder)"
+    "terms": "Terms"
   },
   "cta": {
     "title": "Tell us about your project. We’ll tell you where we can help.",
@@ -63,20 +62,14 @@
     "logoHome": "Vyomaris — home",
     "importantInfo": "Important information"
   },
-  "placeholderTitle": "Placeholder — replace with verified company information",
   "disclaimer": "Vyomaris is an independent advisory firm and is not affiliated with the Canada Revenue Agency or any government funding body. Information on this site is general in nature, is not tax, legal or financial advice, and may change as program rules are updated. Eligibility and outcomes are determined by the relevant authorities; no result is guaranteed.",
   "seo": {
     "defaultTitle": "Vyomaris — SR&ED Consulting, Startup Funding & Corporate Finance",
     "titleSuffix": "Vyomaris"
   },
   "site": {
-    "legalName": "[Vyomaris legal entity name]",
     "tagline": "R&D tax incentives, startup funding and corporate finance advice for Canadian businesses.",
-    "description": "Vyomaris helps Canadian businesses prepare well-documented SR&ED claims, find suitable grants, startup financing and investment, and make sound corporate finance decisions.",
-    "address": "[Street address], [City], [Province] [Postal code], Canada",
-    "hours": "[Mon–Fri, 9:00–17:00 ET]",
-    "responseTime": "[one business day]",
-    "foundedNote": "[Founding year and story to be provided by Vyomaris]"
+    "description": "Vyomaris helps Canadian businesses prepare well-documented SR&ED claims, find suitable grants, startup financing and investment, and make sound corporate finance decisions."
   },
   "notFound": {
     "seoTitle": "Page not found",
@@ -128,6 +121,7 @@
     }
   },
   "readingTime": "{{count}} min read",
+  "published": "Published",
   "categories": {
     "All": "All",
     "SR&ED": "SR&ED",
@@ -164,6 +158,7 @@
     "network": "We could not reach our servers. Please check your connection and try again.",
     "rateLimit": "Too many requests. Please wait a moment and try again.",
     "server": "Something went wrong on our side. Please try again shortly.",
-    "unexpected": "An unexpected error occurred. Please try again."
+    "unexpected": "An unexpected error occurred. Please try again.",
+    "notConnected": "This form can’t send enquiries yet. Please email {{email}} or call {{phone}}."
   }
 }

@@ -4,8 +4,8 @@ import { EASE } from '../motion/InView'
 
 /**
  * Corporate Finance hero visual: an abstract "growth sculpture". Liquid-glass columns rise in steps
- * on a reflective ivory plinth, each partly filled with VYOMARIS green (capital put to work), while a
- * champagne curve sweeps up through them to a glass sphere (the value created). No labels, numbers or
+ * on a reflective cloud plinth, each partly filled with VYOMARIS green (capital put to work), while a
+ * gold curve sweeps up through them to a glass sphere (the value created). No labels, numbers or
  * data: it is decoration, so it is hidden from assistive technology. Motion is slow and settles; with
  * reduced motion the sculpture is drawn in its final state.
  */
@@ -47,14 +47,14 @@ function Column({ col, h, i, ids, reflection = false }) {
   return (
     <g>
       {/* Contact shadow */}
-      {!reflection && <ellipse cx={col.x + (W + DX) / 2} cy={BASE + 2} rx={(W + DX) / 1.6} ry={7} fill="#174b43" opacity="0.10" filter={`url(#${ids.soft})`} />}
+      {!reflection && <ellipse cx={col.x + (W + DX) / 2} cy={BASE + 2} rx={(W + DX) / 1.6} ry={7} fill="#0b74c5" opacity="0.10" filter={`url(#${ids.soft})`} />}
       {/* Glass shell, back faces first */}
       <polygon points={shell.side} fill={`url(#${ids.side})`} />
       {/* Liquid capital, rising with the column */}
       <rect x={liquid.front[0]} y={liquid.front[1]} width={liquid.front[2]} height={liquid.front[3]} fill={`url(#${ids.liquid})`} />
-      <polygon points={liquid.side} fill="#10372f" opacity="0.55" />
+      <polygon points={liquid.side} fill="#075b9e" opacity="0.55" />
       <polygon points={liquid.top} fill={`url(#${ids.meniscus})`} opacity="0.9" />
-      <line x1={col.x} y1={BASE - lh} x2={col.x + W} y2={BASE - lh} stroke="#d8bc8a" strokeWidth="1.2" opacity="0.9" />
+      <line x1={col.x} y1={BASE - lh} x2={col.x + W} y2={BASE - lh} stroke="#f0c268" strokeWidth="1.2" opacity="0.9" />
       <rect x={shell.front[0]} y={shell.front[1]} width={shell.front[2]} height={shell.front[3]} fill={`url(#${ids.front})`} stroke="#ffffff" strokeOpacity="0.85" strokeWidth="0.9" />
       <polygon points={shell.top} fill={last ? `url(#${ids.topGold})` : `url(#${ids.top})`} stroke="#ffffff" strokeOpacity="0.9" strokeWidth="0.9" />
       {/* Edge highlights: what makes it read as glass */}
@@ -90,29 +90,29 @@ export default function GrowthSculpture({ className = '' }) {
         <defs>
           <linearGradient id={ids.front} x1="0" y1="0" x2="1" y2="1">
             <stop offset="0" stopColor="#ffffff" stopOpacity="0.62" />
-            <stop offset="0.5" stopColor="#f4f7f3" stopOpacity="0.22" />
-            <stop offset="1" stopColor="#e6eee8" stopOpacity="0.14" />
+            <stop offset="0.5" stopColor="#f3f8fe" stopOpacity="0.22" />
+            <stop offset="1" stopColor="#eaf5fc" stopOpacity="0.14" />
           </linearGradient>
           <linearGradient id={ids.side} x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stopColor="#c9d9d0" stopOpacity="0.62" />
-            <stop offset="1" stopColor="#9fbdb1" stopOpacity="0.45" />
+            <stop offset="0" stopColor="#c3d9f3" stopOpacity="0.62" />
+            <stop offset="1" stopColor="#9dbfe4" stopOpacity="0.45" />
           </linearGradient>
           <linearGradient id={ids.top} x1="0" y1="0" x2="1" y2="0">
             <stop offset="0" stopColor="#ffffff" stopOpacity="0.95" />
-            <stop offset="1" stopColor="#eef3ef" stopOpacity="0.85" />
+            <stop offset="1" stopColor="#eef4fc" stopOpacity="0.85" />
           </linearGradient>
           <linearGradient id={ids.topGold} x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stopColor="#fbf4e6" />
-            <stop offset="1" stopColor="#e7d3ac" />
+            <stop offset="0" stopColor="#fdf6e6" />
+            <stop offset="1" stopColor="#f3d694" />
           </linearGradient>
           <linearGradient id={ids.liquid} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#4f9a80" stopOpacity="0.78" />
-            <stop offset="0.6" stopColor="#2f6b58" stopOpacity="0.86" />
-            <stop offset="1" stopColor="#174b43" stopOpacity="0.95" />
+            <stop offset="0" stopColor="#3d97dc" stopOpacity="0.78" />
+            <stop offset="0.6" stopColor="#0967b0" stopOpacity="0.86" />
+            <stop offset="1" stopColor="#0b74c5" stopOpacity="0.95" />
           </linearGradient>
           <linearGradient id={ids.meniscus} x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stopColor="#5a9a84" />
-            <stop offset="1" stopColor="#2f6b58" />
+            <stop offset="0" stopColor="#4a9fe0" />
+            <stop offset="1" stopColor="#0967b0" />
           </linearGradient>
           <linearGradient id={ids.edge} x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stopColor="#ffffff" stopOpacity="0.95" />
@@ -120,23 +120,23 @@ export default function GrowthSculpture({ className = '' }) {
           </linearGradient>
           <radialGradient id={ids.plinth} cx="0.5" cy="0.35" r="0.6">
             <stop offset="0" stopColor="#ffffff" />
-            <stop offset="0.7" stopColor="#f8f5ed" />
-            <stop offset="1" stopColor="#efe7d9" />
+            <stop offset="0.7" stopColor="#f5f7fa" />
+            <stop offset="1" stopColor="#fbf6ea" />
           </radialGradient>
           <radialGradient id={ids.halo}>
-            <stop offset="0" stopColor="#d8bc8a" stopOpacity="0.42" />
-            <stop offset="0.6" stopColor="#f1e6d1" stopOpacity="0.18" />
-            <stop offset="1" stopColor="#f8f5ed" stopOpacity="0" />
+            <stop offset="0" stopColor="#f0c268" stopOpacity="0.42" />
+            <stop offset="0.6" stopColor="#fcf1d8" stopOpacity="0.18" />
+            <stop offset="1" stopColor="#f5f7fa" stopOpacity="0" />
           </radialGradient>
           <linearGradient id={ids.curve} x1="0" y1="1" x2="1" y2="0">
-            <stop offset="0" stopColor="#d8bc8a" stopOpacity="0" />
-            <stop offset="0.35" stopColor="#d8bc8a" />
-            <stop offset="1" stopColor="#7a5a28" />
+            <stop offset="0" stopColor="#f0c268" stopOpacity="0" />
+            <stop offset="0.35" stopColor="#f0c268" />
+            <stop offset="1" stopColor="#80560f" />
           </linearGradient>
           <radialGradient id={ids.sphere} cx="0.38" cy="0.32" r="0.75">
             <stop offset="0" stopColor="#ffffff" />
-            <stop offset="0.45" stopColor="#f6ecd8" />
-            <stop offset="1" stopColor="#c9a76c" />
+            <stop offset="0.45" stopColor="#fcf1d8" />
+            <stop offset="1" stopColor="#d9a03a" />
           </radialGradient>
           <radialGradient id={ids.sphereHi} cx="0.5" cy="0.5" r="0.5">
             <stop offset="0" stopColor="#ffffff" stopOpacity="0.95" />
@@ -171,12 +171,12 @@ export default function GrowthSculpture({ className = '' }) {
           animate={{ pathLength: 1, opacity: 1 }}
           transition={{ duration: 2.2, delay: 0.3, ease: EASE }}
         />
-        <path d="M250 390 A 280 236 0 0 1 810 390" fill="none" stroke="#d8bc8a" strokeOpacity="0.35" strokeWidth="1" strokeDasharray="2 7" />
+        <path d="M250 390 A 280 236 0 0 1 810 390" fill="none" stroke="#f0c268" strokeOpacity="0.35" strokeWidth="1" strokeDasharray="2 7" />
 
-        {/* Plinth: reflective ivory disc with a soft cast shadow */}
-        <ellipse cx="515" cy="410" rx="410" ry="50" fill="#174b43" opacity="0.07" filter={`url(#${ids.soft})`} />
+        {/* Plinth: reflective cloud disc with a soft cast shadow */}
+        <ellipse cx="515" cy="410" rx="410" ry="50" fill="#0b74c5" opacity="0.07" filter={`url(#${ids.soft})`} />
         <ellipse cx="515" cy="396" rx="400" ry="46" fill={`url(#${ids.plinth})`} stroke="#ffffff" strokeWidth="1.2" />
-        <ellipse cx="515" cy="396" rx="372" ry="38" fill="none" stroke="#d8bc8a" strokeOpacity="0.28" strokeWidth="0.8" />
+        <ellipse cx="515" cy="396" rx="372" ry="38" fill="none" stroke="#f0c268" strokeOpacity="0.28" strokeWidth="0.8" />
 
         {/* Reflection of the columns in the plinth */}
         <g mask={`url(#${ids.reflMask})`}>
@@ -204,7 +204,7 @@ export default function GrowthSculpture({ className = '' }) {
 
         {/* Ascending curve: glow, then the line itself */}
         <motion.path
-          d={CURVE} fill="none" stroke="#d8bc8a" strokeWidth="9" strokeLinecap="round" opacity="0.28" filter={`url(#${ids.glow})`}
+          d={CURVE} fill="none" stroke="#f0c268" strokeWidth="9" strokeLinecap="round" opacity="0.28" filter={`url(#${ids.glow})`}
           initial={reduce ? false : { pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 1.9, delay: 2.2, ease: EASE }}
         />
         <motion.path
@@ -220,10 +220,10 @@ export default function GrowthSculpture({ className = '' }) {
           style={{ transformBox: 'fill-box', transformOrigin: '50% 50%' }}
         >
           <motion.g animate={reduce ? undefined : { y: [0, -7, 0] }} transition={reduce ? undefined : { duration: 6, repeat: Infinity, ease: 'easeInOut', delay: 4 }}>
-            <circle cx="840" cy="66" r="34" fill="#d8bc8a" opacity="0.22" filter={`url(#${ids.glow})`} />
+            <circle cx="840" cy="66" r="34" fill="#f0c268" opacity="0.22" filter={`url(#${ids.glow})`} />
             <circle cx="840" cy="66" r="21" fill={`url(#${ids.sphere})`} stroke="#ffffff" strokeWidth="1.2" />
             <ellipse cx="833" cy="58" rx="8" ry="5" fill={`url(#${ids.sphereHi})`} />
-            <ellipse cx="840" cy="66" rx="34" ry="9" fill="none" stroke="#7a5a28" strokeOpacity="0.35" strokeWidth="0.9" transform="rotate(-14 840 66)" />
+            <ellipse cx="840" cy="66" rx="34" ry="9" fill="none" stroke="#80560f" strokeOpacity="0.35" strokeWidth="0.9" transform="rotate(-14 840 66)" />
           </motion.g>
         </motion.g>
       </motion.svg>

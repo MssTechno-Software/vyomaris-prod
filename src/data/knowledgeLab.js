@@ -5,8 +5,9 @@ import { Telescope, Compass, ChartNoAxesCombined, Radar, BookOpen, Users, PenLin
  * Structure lives here (slug, topic, format, length); the words come from the `knowledge`
  * namespace (items.<slug>) via useKnowledgeLab() in src/i18n/content.js.
  *
- * EDITORIAL SAMPLES ONLY. Every entry is `isSample: true` and has no publication date on purpose:
- * dates, sources and findings are added only when a piece is genuinely reviewed and published.
+ * Entries are published. `date` is null until the real publication date is known; the site then shows
+ * "Published" instead of a date. To hold a piece back, set `isSample: true`: it is labelled as a sample,
+ * marked noindex and left out of the sitemap.
  * Pieces contain no statistics or attributed findings; the case study is a labelled hypothetical.
  */
 export const knowledgeTopics = [
@@ -22,11 +23,11 @@ export const knowledgeTopics = [
 export const getKnowledgeTopic = (id) => knowledgeTopics.find((t) => t.id === id)
 
 export const knowledgeEntries = [
-  { slug: 'capital-plan-with-non-dilutive-funding', topic: 'finance', format: 'guide', readingMinutes: 7, featured: true, isSample: true, date: null },
-  { slug: 'quality-of-earnings-what-buyers-test', topic: 'publications', format: 'article', readingMinutes: 7, isSample: true, date: null },
-  { slug: 'three-scenarios-not-one-forecast', topic: 'strategy', format: 'guide', readingMinutes: 5, isSample: true, date: null },
-  { slug: 'reading-industry-research-critically', topic: 'industry', format: 'brief', readingMinutes: 5, isSample: true, date: null },
-  { slug: 'lightweight-market-intelligence-routine', topic: 'market', format: 'guide', readingMinutes: 5, isSample: true, date: null },
-  { slug: 'preparing-for-a-first-institutional-raise', topic: 'cases', format: 'case', readingMinutes: 6, isSample: true, date: null },
-  { slug: 'the-finance-conversation-founders-postpone', topic: 'leadership', format: 'perspective', readingMinutes: 5, isSample: true, date: null },
+  { slug: 'capital-plan-with-non-dilutive-funding', topic: 'finance', format: 'guide', readingMinutes: 7, featured: true, isSample: false, date: null },
+  { slug: 'quality-of-earnings-what-buyers-test', topic: 'publications', format: 'article', readingMinutes: 7, isSample: false, date: null },
+  { slug: 'three-scenarios-not-one-forecast', topic: 'strategy', format: 'guide', readingMinutes: 5, isSample: false, date: null },
+  { slug: 'reading-industry-research-critically', topic: 'industry', format: 'brief', readingMinutes: 5, isSample: false, date: null },
+  { slug: 'lightweight-market-intelligence-routine', topic: 'market', format: 'guide', readingMinutes: 5, isSample: false, date: null },
+  { slug: 'preparing-for-a-first-institutional-raise', topic: 'cases', format: 'case', readingMinutes: 6, isSample: false, date: null },
+  { slug: 'the-finance-conversation-founders-postpone', topic: 'leadership', format: 'perspective', readingMinutes: 5, isSample: false, date: null },
 ]

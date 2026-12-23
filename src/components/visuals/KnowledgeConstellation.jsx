@@ -14,7 +14,7 @@ function DocCard({ entry, t, className = '', front = false, linkRef }) {
       <div className="relative aspect-[16/10] overflow-hidden rounded-[1rem]"><KnowledgeArt topic={entry.topic} /></div>
       <div className="px-2 pb-2 pt-3.5 text-left">
         <p className="text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-gold-ink">{t(`formats.${entry.format}`)}</p>
-        <p className="mt-1.5 line-clamp-2 font-[family-name:var(--font-display)] text-[1.05rem] font-[460] leading-snug text-ink">{entry.title}</p>
+        <p className="mt-1.5 line-clamp-2 font-[family-name:var(--font-display)] text-[1.05rem] font-semibold leading-snug text-ink">{entry.title}</p>
         <div className="mt-3 grid gap-1.5">
           <span className="block h-1.5 w-full rounded-full bg-ink/[0.07]" />
           <span className="block h-1.5 w-4/5 rounded-full bg-ink/[0.07]" />
@@ -25,9 +25,9 @@ function DocCard({ entry, t, className = '', front = false, linkRef }) {
   const cls = `glass relative block w-full rounded-[1.3rem] p-2 ${className}`
   if (!front) return <div aria-hidden className={cls}>{body}</div>
   return (
-    <Link ref={linkRef} to={`/insights/knowledge-lab/${entry.slug}`} aria-label={`${t('readMoreAria', { title: entry.title })}`} className={`${cls} group transition-shadow duration-500 hover:shadow-[0_30px_60px_-28px_rgb(16_55_47/0.5)]`}>
+    <Link ref={linkRef} to={`/insights/knowledge-lab/${entry.slug}`} aria-label={`${t('readMoreAria', { title: entry.title })}`} className={`${cls} group transition-shadow duration-500 hover:shadow-[0_30px_60px_-28px_rgb(22_56_107/0.5)]`}>
       {body}
-      <span aria-hidden className="absolute right-4 top-4 grid size-8 place-items-center rounded-full bg-white/90 text-forest opacity-0 shadow-soft transition-opacity duration-300 group-hover:opacity-100"><ArrowUpRight className="size-4" /></span>
+      <span aria-hidden className="absolute right-4 top-4 grid size-8 place-items-center rounded-full bg-white/90 text-blue-ink opacity-0 shadow-soft transition-opacity duration-300 group-hover:opacity-100"><ArrowUpRight className="size-4" /></span>
     </Link>
   )
 }
@@ -51,7 +51,7 @@ function SignalCard({ t, reduce }) {
         {bars.map((h, i) => (
           <motion.span
             key={i}
-            className={`flex-1 origin-bottom rounded-t-md ${i === bars.length - 1 ? 'bg-forest' : 'bg-[linear-gradient(180deg,var(--color-emerald),var(--color-sage))]'}`}
+            className={`flex-1 origin-bottom rounded-t-md ${i === bars.length - 1 ? 'bg-blue' : 'bg-[linear-gradient(180deg,var(--color-aqua),var(--color-sky))]'}`}
             style={{ height: `${h * 100}%` }}
             initial={reduce ? false : { scaleY: 0 }}
             animate={{ scaleY: 1 }}
@@ -82,17 +82,17 @@ function MapCard({ t, reduce }) {
         <svg viewBox="0 0 100 100" className="absolute inset-0 h-full w-full">
           {nodes.map((n, i) => (
             <g key={n.id}>
-              <line x1="50" y1="50" x2={n.x} y2={n.y} stroke="var(--color-forest)" strokeOpacity="0.2" strokeWidth="0.6" />
+              <line x1="50" y1="50" x2={n.x} y2={n.y} stroke="var(--color-blue)" strokeOpacity="0.2" strokeWidth="0.6" />
               <line x1={n.x} y1={n.y} x2={nodes[(i + 2) % nodes.length].x} y2={nodes[(i + 2) % nodes.length].y} stroke="var(--color-gold-ink)" strokeOpacity="0.18" strokeWidth="0.5" />
             </g>
           ))}
-          <circle cx="50" cy="50" r="9" fill="var(--color-forest)" />
-          <circle cx="50" cy="50" r="9" fill="none" stroke="var(--color-forest)" className="origin-center [transform-box:fill-box] animate-[pulse-ring_3s_ease-out_infinite]" />
+          <circle cx="50" cy="50" r="9" fill="var(--color-blue)" />
+          <circle cx="50" cy="50" r="9" fill="none" stroke="var(--color-blue)" className="origin-center [transform-box:fill-box] animate-[pulse-ring_3s_ease-out_infinite]" />
         </svg>
         {nodes.map((n, i) => (
           <motion.span
             key={n.id}
-            className="absolute grid size-8 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white text-forest shadow-soft ring-1 ring-ink/10"
+            className="absolute grid size-8 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white text-blue-ink shadow-soft ring-1 ring-ink/10"
             style={{ left: `${n.x}%`, top: `${n.y}%` }}
             initial={reduce ? false : { scale: 0 }}
             animate={{ scale: 1 }}
@@ -201,8 +201,8 @@ export default function KnowledgeConstellation({ entries }) {
   )
 
   return (
-    <div ref={wrap} className="relative isolate mx-auto w-full max-w-[44rem]">
-      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(closest-side,rgb(216_188_138/0.38),transparent)]" />
+    <div ref={wrap} className="hero-visual relative isolate max-lg:max-w-[44rem]" style={{ '--ratio': STAGE_W / STAGE_H }}>
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(closest-side,rgb(240_194_104/0.38),transparent)]" />
 
       {compact ? (
         <div className="relative mx-auto h-[22rem] w-[15.5rem]">
@@ -215,7 +215,7 @@ export default function KnowledgeConstellation({ entries }) {
             <svg aria-hidden viewBox={`0 0 ${STAGE_W} ${STAGE_H}`} className="absolute inset-0 -z-10 h-full w-full">
               {['M100 232 C 100 290, 150 300, 214 300', 'M486 180 C 560 180, 600 212, 600 254'].map((d) => (
                 <g key={d}>
-                  <path d={d} fill="none" stroke="var(--color-forest)" strokeOpacity="0.12" strokeWidth="1.5" />
+                  <path d={d} fill="none" stroke="var(--color-blue)" strokeOpacity="0.12" strokeWidth="1.5" />
                   <path d={d} fill="none" stroke="var(--color-gold-ink)" strokeOpacity="0.5" strokeWidth="1.5" strokeDasharray="4 9" className="animate-[dashflow_4s_linear_infinite]" />
                 </g>
               ))}

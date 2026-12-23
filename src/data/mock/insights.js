@@ -1,12 +1,11 @@
 /**
- * MOCK DATA — SAMPLE ARTICLES ONLY.
- * Every article is flagged `isSample: true` and shows a visible "Sample article" notice.
- * Replace via a CMS (see src/services/insights.js). Content is general education,
- * not advice, and must be reviewed by a qualified professional before publishing.
+ * Insights articles, served from this file until a CMS is connected (see src/services/insights.js).
+ * Listed newest first. `date` is null until the real publication date is known; the site then shows
+ * "Published" instead of a date. To hold an article back, set `isSample: true`: it is labelled as a
+ * sample, marked noindex and left out of the sitemap.
+ * Content is general education, not advice, and should be reviewed by a qualified professional.
  */
 export const insightCategories = ['SR&ED', 'Startup Funding', 'Technology', 'Business Innovation']
-
-const author = { name: '[Author name]', role: '[Role, Vyomaris]' }
 
 export const insights = [
   {
@@ -14,10 +13,9 @@ export const insights = [
     title: 'SR&ED is not a grant: why the distinction matters',
     excerpt: 'Tax incentives and grants work very differently, from when you apply to how they affect each other. Here is a plain-language comparison.',
     category: 'SR&ED',
-    date: '2026-11-20',
+    date: null,
     readingMinutes: 6,
-    author,
-    isSample: true,
+    isSample: false,
     body: [
       { type: 'p', text: 'One of the most common misunderstandings we hear is that SR&ED is a government grant. It is not. The Scientific Research and Experimental Development (SR&ED) program is a federal tax incentive administered by the Canada Revenue Agency. That difference shapes almost everything about how you approach it.' },
       { type: 'h2', text: 'How SR&ED works' },
@@ -35,10 +33,9 @@ export const insights = [
     title: 'Documenting R&D inside agile software teams',
     excerpt: 'Sprints, tickets and pull requests already hold much of the evidence an SR&ED claim needs. The trick is capturing uncertainty as it happens.',
     category: 'SR&ED',
-    date: '2026-10-28',
+    date: null,
     readingMinutes: 7,
-    author,
-    isSample: true,
+    isSample: false,
     body: [
       { type: 'p', text: 'Software teams generate a remarkable trail of evidence: tickets, branches, design notes, benchmarks and post-mortems. What is often missing is the thread that ties that evidence to a technological uncertainty and a systematic investigation.' },
       { type: 'h2', text: 'Capture the uncertainty, not just the task' },
@@ -52,10 +49,9 @@ export const insights = [
     title: 'Preparing a funding-ready product roadmap',
     excerpt: 'Funding reviewers look for clarity: the problem, the innovation, the plan and the team. A well-structured roadmap answers all four.',
     category: 'Startup Funding',
-    date: '2026-10-02',
+    date: null,
     readingMinutes: 5,
-    author,
-    isSample: true,
+    isSample: false,
     body: [
       { type: 'p', text: 'Many funding applications ask similar questions in different words. A roadmap prepared with those questions in mind makes each application faster and more consistent.' },
       { type: 'h2', text: 'Four things to make clear' },
@@ -68,10 +64,9 @@ export const insights = [
     title: 'Automation before AI: fixing the workflow first',
     excerpt: 'Many organisations reach for AI when their real bottleneck is a manual, fragmented process. Start with the workflow.',
     category: 'Technology',
-    date: '2026-09-15',
+    date: null,
     readingMinutes: 6,
-    author,
-    isSample: true,
+    isSample: false,
     body: [
       { type: 'p', text: 'Intelligent tools perform best on top of clean data and well-understood processes. Where workflows are manual and data is scattered, conventional automation and integration usually deliver the first and largest gains.' },
       { type: 'h2', text: 'A practical sequence' },
@@ -83,10 +78,9 @@ export const insights = [
     title: 'Grant, loan or equity: a decision framework for growing companies',
     excerpt: 'Each type of funding asks for something different in return. A simple framework for deciding which one suits the decision in front of you.',
     category: 'Business Innovation',
-    date: '2026-08-21',
+    date: null,
     readingMinutes: 8,
-    author,
-    isSample: true,
+    isSample: false,
     body: [
       { type: 'p', text: 'Funding is rarely free of conditions. Grants come with eligibility rules and reporting, loans with repayment, and equity with shared ownership. The right choice depends on what the money is for and when you need it.' },
       { type: 'h2', text: 'Questions to ask' },
@@ -98,10 +92,9 @@ export const insights = [
     title: 'What “technological uncertainty” means in practice',
     excerpt: 'Uncertainty sits at the heart of SR&ED eligibility. Here is how to think about it — and what it is not.',
     category: 'SR&ED',
-    date: '2026-07-30',
+    date: null,
     readingMinutes: 6,
-    author,
-    isSample: true,
+    isSample: false,
     body: [
       { type: 'p', text: 'In SR&ED terms, a technological uncertainty generally exists when it is not known whether a goal can be achieved, or how, based on the generally available technology or knowledge base.' },
       { type: 'h2', text: 'What it is not' },

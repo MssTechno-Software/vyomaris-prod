@@ -8,7 +8,7 @@ import LanguageDetector from 'i18next-browser-languagedetector'
  * The visitor's choice is stored in localStorage under STORAGE_KEY and restored on every visit;
  * the browser's own language is deliberately NOT consulted, so first visits open in English.
  */
-export const STORAGE_KEY = 'vyomoris_language'
+export const STORAGE_KEY = 'vyomaris_language'
 export const LANGUAGES = [
   { code: 'en', short: 'EN', label: 'English', locale: 'en-CA', og: 'en_CA' },
   { code: 'fr', short: 'FR', label: 'Français', locale: 'fr-CA', og: 'fr_CA' },

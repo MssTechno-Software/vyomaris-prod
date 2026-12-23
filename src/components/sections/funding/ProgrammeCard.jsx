@@ -4,12 +4,12 @@ import { currentLanguage } from '../../../i18n'
 import { formatDate } from '../../../lib/format'
 
 const badgeTone = {
-  grant: 'bg-forest text-white',
-  loan: 'bg-champagne text-ink',
-  repayable: 'bg-champagne-soft text-ink ring-1 ring-gold-ink/25',
-  equity: 'bg-teal text-white',
+  grant: 'bg-[#dff2fc] text-[#075b9e]',
+  loan: 'bg-[#fbe3ae] text-[#5e3e08]',
+  repayable: 'bg-gold-soft text-ink ring-1 ring-gold-ink/25',
+  equity: 'bg-[#e1e9f3] text-navy',
 }
-const statusDot = { open: 'bg-emerald', local: 'bg-champagne', confirm: 'bg-champagne', closed: 'bg-danger', indirect: 'bg-slate' }
+const statusDot = { open: 'bg-aqua', local: 'bg-gold', confirm: 'bg-gold', closed: 'bg-danger', indirect: 'bg-slate' }
 
 function useAmount({ fundingAmount: a, currency }) {
   const { t } = useTranslation('funding')
@@ -51,14 +51,14 @@ export default function ProgrammeCard({ programme: p }) {
       </dl>
 
       <details className="group/d mt-5 border-t border-line">
-        <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium text-forest [&::-webkit-details-marker]:hidden">
+        <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium text-blue-ink [&::-webkit-details-marker]:hidden">
           <span>{t('card.details')}<span className="sr-only">: {copy.name}</span></span>
           <ChevronDown aria-hidden className="size-4 transition-transform duration-300 group-open/d:rotate-180" />
         </summary>
         <div className="pb-5 text-[0.95rem]">
           <p className="text-[0.82rem] font-medium text-slate">{t('card.eligibility')}</p>
           <ul className="mt-2 grid gap-2">
-            {copy.eligibility.map((e) => <li key={e} className="flex gap-2.5 leading-snug"><Check aria-hidden className="mt-0.5 size-4 shrink-0 text-emerald-ink" />{e}</li>)}
+            {copy.eligibility.map((e) => <li key={e} className="flex gap-2.5 leading-snug"><Check aria-hidden className="mt-0.5 size-4 shrink-0 text-blue-ink" />{e}</li>)}
           </ul>
           <dl className="mt-5 grid gap-4 sm:grid-cols-2">
             <Fact label={t('card.stages')}>{p.startupStages.map((s) => t(`finder.options.stage.${s}`)).join(', ')}</Fact>
@@ -71,7 +71,7 @@ export default function ProgrammeCard({ programme: p }) {
       </details>
 
       <div className="mt-auto flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-t border-line pt-5 text-[0.92rem]">
-        <a href={p.officialUrl} target="_blank" rel="noopener noreferrer" aria-label={t('card.officialAria', { name: copy.name })} className="group inline-flex items-center gap-1 font-medium text-forest">
+        <a href={p.officialUrl} target="_blank" rel="noopener noreferrer" aria-label={t('card.officialAria', { name: copy.name })} className="group inline-flex items-center gap-1 font-medium text-blue-ink">
           <span className="link-sweep">{t('card.official')}</span>
           <ArrowUpRight aria-hidden className="size-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
         </a>

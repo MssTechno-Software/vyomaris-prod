@@ -5,9 +5,9 @@ import { ArrowRight, ArrowUpRight, ShieldCheck, Tags, BadgeCheck, LibraryBig } f
 import Seo from '../../components/common/Seo'
 import CenteredHero from '../../components/common/CenteredHero'
 import SectionHeading from '../../components/common/SectionHeading'
-import { PlaceholderNote } from '../../components/common/Placeholder'
 import Button from '../../components/ui/Button'
 import KnowledgeArt from '../../components/illustrations/KnowledgeArt'
+import NetworkField from '../../components/visuals/NetworkField'
 import KnowledgeConstellation from '../../components/visuals/KnowledgeConstellation'
 import KnowledgeCard, { KnowledgeMeta, KnowledgeStatus } from '../../components/sections/knowledge/KnowledgeCard'
 import { FadeUp, Stagger, StaggerItem, EASE } from '../../components/motion/InView'
@@ -18,21 +18,23 @@ const standardIcons = [ShieldCheck, Tags, BadgeCheck]
 const REPORT_FORMATS = ['brief', 'article', 'case']
 const href = (e) => `/insights/knowledge-lab/${e.slug}`
 
+const tiles = ['', 'tile-gold', 'tile-navy']
+
 /** Large editorial lead card for the featured spread. */
 function LeadStory({ entry, t }) {
   return (
-    <Link to={href(entry)} className="glass group flex h-full flex-col overflow-hidden rounded-[2rem] p-3 transition-[translate,box-shadow] duration-500 ease-out-expo hover:-translate-y-1 hover:shadow-[inset_0_1px_0_rgb(255_255_255/0.9),0_36px_70px_-34px_rgb(16_55_47/0.5)]">
+    <Link to={href(entry)} className="glass group flex h-full flex-col overflow-hidden rounded-[2rem] p-3 transition-[translate,box-shadow] duration-500 ease-out-expo hover:-translate-y-1 hover:shadow-[inset_0_1px_0_rgb(255_255_255/0.9),0_36px_70px_-34px_rgb(22_56_107/0.5)]">
       <div className="relative aspect-[16/9] overflow-hidden rounded-[1.5rem]">
         <KnowledgeArt topic={entry.topic} className="transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.04]" />
-        <span className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-[0.78rem] font-semibold text-forest shadow-soft">{t('featured')}</span>
+        <span className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-[0.78rem] font-semibold text-blue-ink shadow-soft">{t('featured')}</span>
       </div>
       <div className="flex flex-1 flex-col px-4 pb-4 pt-6 sm:px-6 sm:pb-6">
         <KnowledgeMeta entry={entry} />
-        <h3 className="mt-4 font-[family-name:var(--font-display)] text-[clamp(1.6rem,1.25rem+1.2vw,2.35rem)] font-[440] leading-[1.12] tracking-[-0.02em] transition-colors duration-300 group-hover:text-forest">{entry.title}</h3>
+        <h3 className="mt-4 font-[family-name:var(--font-display)] text-[clamp(1.6rem,1.25rem+1.2vw,2.35rem)] font-semibold leading-[1.12] tracking-[-0.02em] transition-colors duration-300 group-hover:text-blue-ink">{entry.title}</h3>
         <p className="mt-4 text-slate">{entry.summary}</p>
         <div className="mt-auto flex flex-wrap items-center justify-between gap-x-4 gap-y-2 pt-7">
           <KnowledgeStatus entry={entry} />
-          <span className="inline-flex items-center gap-1 font-medium text-forest">{t('readMore')}<ArrowRight aria-hidden className="size-4 transition-transform duration-300 group-hover:translate-x-1" /></span>
+          <span className="inline-flex items-center gap-1 font-medium text-blue-ink">{t('readMore')}<ArrowRight aria-hidden className="size-4 transition-transform duration-300 group-hover:translate-x-1" /></span>
         </div>
       </div>
     </Link>
@@ -42,14 +44,14 @@ function LeadStory({ entry, t }) {
 /** Compact horizontal story for the side of the featured spread. */
 function SideStory({ entry, t }) {
   return (
-    <Link to={href(entry)} className="glass group grid h-full gap-5 rounded-[1.6rem] p-3 transition-[translate,box-shadow] duration-500 ease-out-expo hover:-translate-y-1 hover:shadow-[inset_0_1px_0_rgb(255_255_255/0.9),0_28px_56px_-30px_rgb(16_55_47/0.45)] sm:grid-cols-[11rem_1fr]">
+    <Link to={href(entry)} className="glass group grid h-full gap-5 rounded-[1.6rem] p-3 transition-[translate,box-shadow] duration-500 ease-out-expo hover:-translate-y-1 hover:shadow-[inset_0_1px_0_rgb(255_255_255/0.9),0_28px_56px_-30px_rgb(22_56_107/0.45)] sm:grid-cols-[11rem_1fr]">
       <div className="relative aspect-[16/10] overflow-hidden rounded-[1.1rem] sm:aspect-auto sm:h-full sm:min-h-[9rem]"><KnowledgeArt topic={entry.topic} className="transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.05]" /></div>
       <div className="flex flex-col px-2 pb-2 sm:px-0 sm:py-2 sm:pr-3">
         <KnowledgeMeta entry={entry} />
-        <h3 className="mt-3 font-[family-name:var(--font-display)] text-[1.3rem] font-[440] leading-snug tracking-[-0.015em] transition-colors duration-300 group-hover:text-forest">{entry.title}</h3>
+        <h3 className="mt-3 font-[family-name:var(--font-display)] text-[1.3rem] font-semibold leading-snug tracking-[-0.015em] transition-colors duration-300 group-hover:text-blue-ink">{entry.title}</h3>
         <div className="mt-auto flex flex-wrap items-center justify-between gap-x-3 gap-y-1 pt-4">
           <KnowledgeStatus entry={entry} />
-          <span className="inline-flex items-center gap-1 text-[0.92rem] font-medium text-forest">{t('readMore')}<ArrowRight aria-hidden className="size-4 transition-transform duration-300 group-hover:translate-x-1" /></span>
+          <span className="inline-flex items-center gap-1 text-[0.92rem] font-medium text-blue-ink">{t('readMore')}<ArrowRight aria-hidden className="size-4 transition-transform duration-300 group-hover:translate-x-1" /></span>
         </div>
       </div>
     </Link>
@@ -62,14 +64,14 @@ function DocumentPreview({ entry, t }) {
     <Link to={href(entry)} className="group relative block h-full">
       <span aria-hidden className="absolute inset-x-5 -bottom-3 top-6 rounded-[1.5rem] bg-white/50 ring-1 ring-ink/[0.05] transition-transform duration-500 ease-out-expo group-hover:translate-y-1" />
       <span aria-hidden className="absolute inset-x-2.5 -bottom-1.5 top-3 rounded-[1.5rem] bg-white/70 ring-1 ring-ink/[0.05] transition-transform duration-500 ease-out-expo group-hover:translate-y-0.5" />
-      <article className="relative flex h-full flex-col overflow-hidden rounded-[1.5rem] bg-paper shadow-[0_1px_2px_rgb(32_44_48/0.06),0_24px_48px_-28px_rgb(32_44_48/0.4)] ring-1 ring-ink/[0.06] transition-[translate,box-shadow] duration-500 ease-out-expo group-hover:-translate-y-1.5 group-hover:shadow-[0_1px_2px_rgb(32_44_48/0.06),0_36px_64px_-30px_rgb(32_44_48/0.5)]">
+      <article className="relative flex h-full flex-col overflow-hidden rounded-[1.5rem] bg-paper shadow-[0_1px_2px_rgb(17_38_74/0.06),0_24px_48px_-28px_rgb(17_38_74/0.4)] ring-1 ring-ink/[0.06] transition-[translate,box-shadow] duration-500 ease-out-expo group-hover:-translate-y-1.5 group-hover:shadow-[0_1px_2px_rgb(17_38_74/0.06),0_36px_64px_-30px_rgb(17_38_74/0.5)]">
         <div className="relative h-28 overflow-hidden"><KnowledgeArt topic={entry.topic} /></div>
         <div className="flex flex-1 flex-col p-6">
           <div className="flex items-center justify-between gap-3 border-b border-line pb-3 text-[0.75rem] font-semibold uppercase tracking-[0.12em]">
             <span className="text-gold-ink">{t(`formats.${entry.format}`)}</span>
             <span className="text-slate">{t('common:readingTime', { count: entry.readingMinutes })}</span>
           </div>
-          <h3 className="mt-5 font-[family-name:var(--font-display)] text-[1.4rem] font-[440] leading-snug tracking-[-0.015em] transition-colors duration-300 group-hover:text-forest">{entry.title}</h3>
+          <h3 className="mt-5 font-[family-name:var(--font-display)] text-[1.4rem] font-semibold leading-snug tracking-[-0.015em] transition-colors duration-300 group-hover:text-blue-ink">{entry.title}</h3>
           <p className="mt-3 text-[0.95rem] text-slate">{entry.summary}</p>
           {/* Faux body text: reads as a document page */}
           <div aria-hidden className="mt-5 grid gap-1.5">
@@ -77,7 +79,7 @@ function DocumentPreview({ entry, t }) {
           </div>
           <div className="mt-auto flex items-center justify-between gap-3 pt-6">
             <span className="text-[0.85rem] text-slate">{t(`topics.${entry.topic}`)}</span>
-            <span className="grid size-9 place-items-center rounded-full bg-forest text-white transition-transform duration-500 ease-out-expo group-hover:rotate-45"><ArrowUpRight aria-hidden className="size-4" /><span className="sr-only">{t('readMore')}</span></span>
+            <span className="grid size-9 place-items-center rounded-full gloss-blue text-white transition-transform duration-500 ease-out-expo group-hover:rotate-45"><ArrowUpRight aria-hidden className="size-4" /><span className="sr-only">{t('readMore')}</span></span>
           </div>
         </div>
       </article>
@@ -118,8 +120,8 @@ export default function KnowledgeLab() {
         title={t('hero.title')}
         intro={t('hero.intro')}
         actions={<><Button href="#latest" size="lg">{t('hero.browse')}</Button><Button href="#standards" variant="secondary" size="lg">{t('hero.standards')}</Button></>}
-        note={<PlaceholderNote>{t('hero.note')}</PlaceholderNote>}
-        glows={['rgb(216 188 138 / 0.45)', 'rgb(57 125 104 / 0.16)']}
+        glows={['rgb(240 194 104 / 0.45)', 'rgb(56 180 234 / 0.16)']}
+        backdrop={<NetworkField className="absolute inset-0 h-full w-full opacity-80 [mask-image:linear-gradient(100deg,transparent_28%,#000_62%)] max-lg:[mask-image:linear-gradient(180deg,transparent_45%,#000_70%)]" />}
         split
       >
         <KnowledgeConstellation entries={entries} />
@@ -137,9 +139,9 @@ export default function KnowledgeLab() {
             {t('standards.items', { returnObjects: true }).map(([title, d], i) => {
               const Icon = standardIcons[i]
               return (
-                <StaggerItem as="li" key={title} y={24} className="relative overflow-hidden rounded-[1.6rem] bg-ivory p-7 ring-1 ring-ink/[0.05]">
+                <StaggerItem as="li" key={title} y={24} className="card relative overflow-hidden rounded-[1.6rem] p-7">
                   <span aria-hidden className="absolute -right-3 -top-6 font-[family-name:var(--font-display)] text-[7rem] leading-none text-ink/[0.04]">{i + 1}</span>
-                  <span className="relative grid size-11 place-items-center rounded-xl bg-forest text-champagne"><Icon aria-hidden strokeWidth={1.7} className="size-5" /></span>
+                  <span className={`tile relative size-11 ${tiles[i % 3]}`}><Icon aria-hidden strokeWidth={1.7} className="size-5" /></span>
                   <h4 className="relative mt-5 text-[1.12rem] font-semibold leading-snug">{title}</h4>
                   <p className="relative mt-2 text-[0.96rem] text-slate">{d}</p>
                 </StaggerItem>
@@ -150,10 +152,10 @@ export default function KnowledgeLab() {
       </section>
 
       {/* 3 — Featured research and insights: an editorial spread */}
-      <section aria-labelledby="featured-h" className="relative isolate overflow-hidden bg-[linear-gradient(180deg,var(--color-ivory),var(--color-sage))] section-y">
+      <section aria-labelledby="featured-h" className="relative isolate overflow-hidden bg-[linear-gradient(180deg,var(--color-cloud),var(--color-sky))] section-y">
         <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-          <div className="absolute -left-[10%] top-[12%] h-[38rem] w-[44rem] bg-[radial-gradient(closest-side,rgb(216_188_138/0.30),transparent)]" />
-          <div className="absolute -right-[10%] bottom-[0%] h-[38rem] w-[44rem] bg-[radial-gradient(closest-side,rgb(23_75_67/0.12),transparent)]" />
+          <div className="absolute -left-[10%] top-[12%] h-[38rem] w-[44rem] bg-[radial-gradient(closest-side,rgb(240_194_104/0.30),transparent)]" />
+          <div className="absolute -right-[10%] bottom-[0%] h-[38rem] w-[44rem] bg-[radial-gradient(closest-side,rgb(11_116_197/0.12),transparent)]" />
         </div>
         <div className="container-x">
           <SectionHeading align="center" eyebrow={t('featuredSection.label')} title={<span id="featured-h">{t('featuredSection.title')}</span>} />
@@ -171,21 +173,21 @@ export default function KnowledgeLab() {
         <div className="container-x">
           <SectionHeading align="center" eyebrow={t('categories.label')} title={<span id="categories-h">{t('categories.title')}</span>} intro={t('categories.intro')} />
           <Stagger as="ul" stagger={0.06} className="mx-auto mt-14 flex max-w-6xl flex-wrap justify-center gap-4">
-            {knowledgeTopics.map((tp) => (
+            {knowledgeTopics.map((tp, i) => (
               <StaggerItem as="li" y={20} key={tp.id} className="w-full sm:w-[calc(50%-0.5rem)] lg:w-[calc(25%-0.75rem)]">
                 <button
                   type="button"
                   onClick={() => setTopic(tp.id, true)}
                   aria-label={t('categories.browse', { topic: t(`topics.${tp.id}`) })}
-                  className="group flex h-full w-full flex-col rounded-[1.5rem] bg-ivory p-6 text-left ring-1 ring-ink/[0.05] transition-[background-color,box-shadow,translate] duration-500 ease-out-expo hover:-translate-y-1 hover:bg-white hover:shadow-soft"
+                  className="group flex h-full w-full flex-col card card-hover rounded-[1.5rem] p-6 text-left"
                 >
                   <span className="flex items-start justify-between">
-                    <span className="grid size-11 place-items-center rounded-xl bg-white text-forest ring-1 ring-ink/10 transition-colors duration-500 group-hover:bg-forest group-hover:text-champagne"><tp.icon aria-hidden strokeWidth={1.7} className="size-5" /></span>
+                    <span className={`tile size-11 ${tiles[i % 3]}`}><tp.icon aria-hidden strokeWidth={1.7} className="size-5" /></span>
                     <span className="rounded-full bg-white px-2.5 py-1 text-[0.78rem] font-medium tabular-nums text-slate ring-1 ring-ink/10">{t('list.count', { count: countFor(tp.id) })}</span>
                   </span>
                   <span className="mt-5 block text-[1.08rem] font-semibold leading-snug text-ink">{t(`topics.${tp.id}`)}</span>
                   <span className="mt-2 block text-[0.93rem] leading-snug text-slate">{t(`categories.descriptions.${tp.id}`)}</span>
-                  <span aria-hidden className="mt-auto inline-flex items-center gap-1 pt-5 text-[0.9rem] font-medium text-forest">{t('readMore')}<ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" /></span>
+                  <span aria-hidden className="mt-auto inline-flex items-center gap-1 pt-5 text-[0.9rem] font-medium text-blue-ink">{t('readMore')}<ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" /></span>
                 </button>
               </StaggerItem>
             ))}
@@ -194,7 +196,7 @@ export default function KnowledgeLab() {
       </section>
 
       {/* 5 — Reports and case studies, as document previews */}
-      <section aria-labelledby="reports-h" className="relative isolate overflow-hidden bg-[linear-gradient(180deg,var(--color-sand),var(--color-ivory))] section-y">
+      <section aria-labelledby="reports-h" className="relative isolate overflow-hidden bg-[linear-gradient(180deg,var(--color-sand),var(--color-cloud))] section-y">
         <div className="container-x">
           <SectionHeading align="center" eyebrow={t('reports.label')} title={<span id="reports-h">{t('reports.title')}</span>} intro={t('reports.intro')} />
           <Stagger as="ul" stagger={0.12} className="mx-auto mt-14 grid max-w-6xl gap-8 md:grid-cols-3 md:gap-6">
@@ -204,7 +206,7 @@ export default function KnowledgeLab() {
       </section>
 
       {/* 6 — Latest insights: the full library, filterable by topic */}
-      <section id="latest" aria-labelledby="latest-h" className="relative isolate scroll-mt-20 overflow-hidden bg-[linear-gradient(180deg,var(--color-paper),var(--color-sage)_60%,var(--color-ivory))] section-y">
+      <section id="latest" aria-labelledby="latest-h" className="relative isolate scroll-mt-20 overflow-hidden bg-[linear-gradient(180deg,var(--color-paper),var(--color-sky)_60%,var(--color-cloud))] section-y">
         <div className="container-x">
           <SectionHeading align="center" eyebrow={t('latest.label')} title={<span id="latest-h">{t('latest.title')}</span>} />
           <div role="group" aria-label={t('list.filter')} className="-mx-1 mt-10 flex gap-2 overflow-x-auto px-1 pb-2 lg:flex-wrap lg:justify-center lg:overflow-visible">
@@ -216,10 +218,10 @@ export default function KnowledgeLab() {
                   type="button"
                   aria-pressed={on}
                   onClick={() => setTopic(id)}
-                  className={`flex h-10 shrink-0 items-center gap-2 rounded-full px-4 text-[0.92rem] transition-[background-color,color,box-shadow] duration-300 ${on ? 'bg-forest text-white shadow-[0_8px_20px_-12px_rgb(23_75_67/0.7)]' : 'glass-soft text-ink hover:bg-white/80'}`}
+                  className={`flex h-10 shrink-0 items-center gap-2 rounded-full px-4 text-[0.92rem] transition-[background-color,color,box-shadow] duration-300 ${on ? 'gloss-blue text-white' : 'glass-soft text-ink hover:bg-white/80'}`}
                 >
                   {t(`topics.${id}`)}
-                  <span className={`text-[0.78rem] tabular-nums ${on ? 'text-white/75' : 'text-slate'}`}>{countFor(id)}</span>
+                  <span className={`text-[0.78rem] tabular-nums ${on ? 'text-white' : 'text-slate'}`}>{countFor(id)}</span>
                 </button>
               )
             })}
@@ -253,15 +255,15 @@ export default function KnowledgeLab() {
       </section>
 
       {/* 7 — Final CTA: an editorial invitation */}
-      <section aria-labelledby="kl-cta-h" className="relative isolate overflow-hidden bg-[linear-gradient(160deg,var(--color-champagne-soft),var(--color-ivory)_50%,var(--color-sage))] py-24 md:py-32">
+      <section aria-labelledby="kl-cta-h" className="relative isolate overflow-hidden bg-[linear-gradient(160deg,var(--color-gold-soft),var(--color-cloud)_50%,var(--color-sky))] py-24 md:py-32">
         <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-          <div className="absolute left-1/2 top-1/2 h-[34rem] w-[60rem] -translate-x-1/2 -translate-y-1/2 bg-[radial-gradient(closest-side,rgb(216_188_138/0.35),transparent)]" />
+          <div className="absolute left-1/2 top-1/2 h-[34rem] w-[60rem] -translate-x-1/2 -translate-y-1/2 bg-[radial-gradient(closest-side,rgb(240_194_104/0.35),transparent)]" />
         </div>
         <div className="container-x">
           <FadeUp y={32} className="glass mx-auto max-w-4xl rounded-[2.25rem] px-6 py-14 text-center sm:px-14 md:py-16">
             <ul aria-hidden className="flex justify-center -space-x-2">
               {knowledgeTopics.map((tp) => (
-                <li key={tp.id} className="grid size-10 place-items-center rounded-full bg-white text-forest shadow-soft ring-2 ring-ivory"><tp.icon className="size-4" strokeWidth={1.8} /></li>
+                <li key={tp.id} className="grid size-10 place-items-center rounded-full bg-white text-blue-ink shadow-soft ring-2 ring-cloud"><tp.icon className="size-4" strokeWidth={1.8} /></li>
               ))}
             </ul>
             <h2 id="kl-cta-h" className="text-h2 mx-auto mt-8 max-w-2xl">{t('cta.title')}</h2>

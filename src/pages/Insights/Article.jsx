@@ -32,7 +32,7 @@ export default function Article() {
     return (
       <div className="container-x min-h-[60vh] pt-40">
         <p className="font-medium">{t('article.loadError')}</p><p className="text-slate">{error}</p>
-        <button type="button" onClick={retry} className="mt-5 h-10 rounded-full bg-forest px-5 text-white">{t('common:actions.tryAgain')}</button>
+        <button type="button" onClick={retry} className="mt-5 h-10 rounded-full gloss-blue px-5 text-white">{t('common:actions.tryAgain')}</button>
       </div>
     )
   }
@@ -42,7 +42,7 @@ export default function Article() {
         <Seo title={t('article.notFound')} noindex />
         <h1 className="text-h1">{t('article.notFound')}</h1>
         <p className="mt-4 text-slate">{t('article.notFoundBody')}</p>
-        <Link to="/insights" className="mt-8 inline-flex font-medium text-forest underline decoration-champagne decoration-2 underline-offset-[6px]">{t('article.back')}</Link>
+        <Link to="/insights" className="mt-8 inline-flex font-medium text-blue-ink underline decoration-gold decoration-2 underline-offset-[6px]">{t('article.back')}</Link>
       </div>
     )
   }
@@ -58,7 +58,7 @@ export default function Article() {
             {a.isSample && <PlaceholderNote className="mt-8">{t('article.sample')}</PlaceholderNote>}
             <h1 className="text-h1 mt-6">{a.title}</h1>
             <p className="text-lead mt-6 text-slate">{a.excerpt}</p>
-            <p className="mt-8 text-sm text-slate">{a.author.name}, {a.author.role} <span aria-hidden>/</span> <time dateTime={a.date}>{formatDate(a.date)}</time> <span aria-hidden>/</span> {t('common:readingTime', { count: a.readingMinutes })}</p>
+            <p className="mt-8 text-sm text-slate">{a.author && <>{a.author.name}, {a.author.role} <span aria-hidden>/</span> </>}{!a.isSample && <>{a.date ? <time dateTime={a.date}>{formatDate(a.date)}</time> : t('common:published')} <span aria-hidden>/</span> </>}{t('common:readingTime', { count: a.readingMinutes })}</p>
           </div>
           <div className="relative mx-auto mt-12 aspect-[21/9] max-w-5xl overflow-hidden rounded-[1.75rem]"><ArticleArt category={a.category} /></div>
         </div></header>
@@ -75,7 +75,7 @@ export default function Article() {
             <h2 id="more-h" className="text-[1.5rem]">{t('article.more', { category: t(`common:categories.${a.category}`) })}</h2>
             <ul className="mt-8 grid gap-8 md:grid-cols-2">
               {more.map((r) => (
-                <li key={r.slug}><Link to={`/insights/${r.slug}`} className="group block"><h3 className="text-[1.2rem] font-medium leading-snug group-hover:text-forest">{r.title}</h3><p className="mt-2 text-slate">{r.excerpt}</p></Link></li>
+                <li key={r.slug}><Link to={`/insights/${r.slug}`} className="group block"><h3 className="text-[1.2rem] font-medium leading-snug group-hover:text-blue-ink">{r.title}</h3><p className="mt-2 text-slate">{r.excerpt}</p></Link></li>
               ))}
             </ul>
           </div>

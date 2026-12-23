@@ -19,7 +19,7 @@ export default function InsightsPreview() {
           <h2 id="ins-heading" className="text-h2">{t('insights.title')}</h2>
           <p className="mt-4 text-slate">{t('insights.lead')}</p>
         </div>
-        <Link to="/insights" className="font-medium text-forest underline decoration-champagne decoration-2 underline-offset-[6px] transition-[text-decoration-color] duration-300 hover:decoration-forest">{t('insights.all')}</Link>
+        <Link to="/insights" className="font-medium text-blue-ink underline decoration-gold decoration-2 underline-offset-[6px] transition-[text-decoration-color] duration-300 hover:decoration-blue-ink">{t('insights.all')}</Link>
       </FadeUp>
       {status === 'loading' && <div aria-busy="true" className="mt-14 h-80 animate-pulse rounded-[1.75rem] bg-mist" />}
       {status === 'error' && <p className="mt-14 text-slate">{t('insights.error')}</p>}
@@ -46,7 +46,7 @@ export default function InsightsPreview() {
             </motion.div>
             <FadeUp delay={0.1}>
               <p className="mt-6 text-sm text-gold-ink">{t(`common:categories.${lead.category}`)}</p>
-              <h3 className="mt-2 font-[family-name:var(--font-display)] text-[clamp(1.6rem,1.2rem+1.2vw,2.3rem)] font-[380] leading-tight tracking-[-0.02em] transition-colors duration-300 group-hover:text-forest">{lead.title}</h3>
+              <h3 className="mt-2 font-[family-name:var(--font-display)] text-[clamp(1.6rem,1.2rem+1.2vw,2.3rem)] font-semibold leading-tight tracking-[-0.02em] transition-colors duration-300 group-hover:text-blue-ink">{lead.title}</h3>
               <p className="mt-3 max-w-xl text-slate">{lead.excerpt}</p>
             </FadeUp>
           </Link>
@@ -55,8 +55,8 @@ export default function InsightsPreview() {
               <StaggerItem as="li" y={16} key={a.slug}>
                 <Link to={`/insights/${a.slug}`} className="group block py-7">
                   <p className="text-sm text-gold-ink">{t(`common:categories.${a.category}`)}</p>
-                  <h3 className="mt-2 text-[1.2rem] font-medium leading-snug tracking-[-0.015em] transition-colors duration-300 group-hover:text-forest"><span className="link-sweep">{a.title}</span></h3>
-                  <p className="mt-2 text-sm text-slate">{formatDate(a.date)}, {t('common:readingTime', { count: a.readingMinutes })}</p>
+                  <h3 className="mt-2 text-[1.2rem] font-medium leading-snug tracking-[-0.015em] transition-colors duration-300 group-hover:text-blue-ink"><span className="link-sweep">{a.title}</span></h3>
+                  <p className="mt-2 text-sm text-slate">{!a.isSample && `${a.date ? formatDate(a.date) : t('common:published')} · `}{t('common:readingTime', { count: a.readingMinutes })}</p>
                 </Link>
               </StaggerItem>
             ))}

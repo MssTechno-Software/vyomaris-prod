@@ -4,8 +4,8 @@ import { Link, useSearchParams } from 'react-router'
 import { Search } from 'lucide-react'
 import Seo from '../../components/common/Seo'
 import PageHero from '../../components/common/PageHero'
-import { PlaceholderNote } from '../../components/common/Placeholder'
 import ArticleArt from '../../components/illustrations/ArticleArt'
+import CoverDeck from '../../components/visuals/CoverDeck'
 import useAsync from '../../hooks/useAsync'
 import { listInsights, getCategories, useLocalizedInsights } from '../../services/insights'
 import { formatDate } from '../../lib/format'
@@ -34,10 +34,9 @@ export default function Insights() {
         crumbs={[{ label: t('common:nav.home'), to: '/' }, { label: t('common:nav.insights') }]}
         title={t('hero.title')}
         intro={t('hero.intro')}
-        tone="sage"
-      >
-        <PlaceholderNote className="mt-8">{t('hero.note')}</PlaceholderNote>
-      </PageHero>
+        tone="sky"
+        visual={<CoverDeck categories={categories.filter((c) => c !== 'All')} className="mx-auto w-full max-w-[30rem] lg:mr-0 lg:max-w-[min(30rem,calc((100svh-10rem)*1.05))]" />}
+      />
 
       <section className="container-x pt-10 pb-24 md:pb-32" aria-label={t('list.aria')}>
         <div className="flex flex-col gap-5 border-y border-line py-5 lg:flex-row lg:items-center lg:justify-between">
@@ -48,7 +47,7 @@ export default function Insights() {
                 type="button"
                 aria-pressed={category === c}
                 onClick={() => setCategory(c)}
-                className={`h-10 shrink-0 rounded-full px-4 text-[0.95rem] transition-colors ${category === c ? 'bg-forest text-white' : 'bg-paper text-ink ring-1 ring-line hover:bg-sage'}`}
+                className={`h-10 shrink-0 rounded-full px-4 text-[0.95rem] transition-colors ${category === c ? 'gloss-blue text-white' : 'bg-paper text-ink ring-1 ring-line hover:bg-sky'}`}
               >
                 {t(`common:categories.${c}`)}
               </button>
@@ -62,7 +61,7 @@ export default function Insights() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={t('list.search')}
-              className="h-11 w-full rounded-full bg-white pl-11 pr-4 ring-1 ring-line placeholder:text-slate focus:outline-none focus:ring-2 focus:ring-forest"
+              className="h-11 w-full rounded-full bg-white pl-11 pr-4 ring-1 ring-line placeholder:text-slate focus:outline-none focus:ring-2 focus:ring-blue"
             />
           </label>
         </div>
@@ -80,7 +79,7 @@ export default function Insights() {
             <div className="mt-12 rounded-[1.25rem] bg-mist p-10">
               <p className="font-medium">{t('list.loadError')}</p>
               <p className="mt-1 text-slate">{error}</p>
-              <button type="button" onClick={retry} className="mt-5 h-10 rounded-full bg-forest px-5 text-white">{t('common:actions.tryAgain')}</button>
+              <button type="button" onClick={retry} className="mt-5 h-10 rounded-full gloss-blue px-5 text-white">{t('common:actions.tryAgain')}</button>
             </div>
           )}
 
@@ -99,9 +98,9 @@ export default function Insights() {
                   <Link to={`/insights/${a.slug}`} className="group block">
                     <div className="relative aspect-[16/10] overflow-hidden rounded-[1.25rem]"><ArticleArt category={a.category} /></div>
                     <p className="mt-5 text-sm text-gold-ink">{t(`common:categories.${a.category}`)}</p>
-                    <h2 className="mt-2 font-[family-name:var(--font-display)] text-[1.55rem] font-[400] leading-snug tracking-[-0.015em] group-hover:text-forest">{a.title}</h2>
+                    <h2 className="mt-2 font-[family-name:var(--font-display)] text-[1.55rem] font-semibold leading-snug tracking-[-0.015em] group-hover:text-blue-ink">{a.title}</h2>
                     <p className="mt-3 text-[0.97rem] text-slate">{a.excerpt}</p>
-                    <p className="mt-4 text-sm text-slate">{formatDate(a.date)}, {t('common:readingTime', { count: a.readingMinutes })}</p>
+                    <p className="mt-4 text-sm text-slate">{!a.isSample && `${a.date ? formatDate(a.date) : t('common:published')} · `}{t('common:readingTime', { count: a.readingMinutes })}</p>
                   </Link>
                 </li>
               ))}

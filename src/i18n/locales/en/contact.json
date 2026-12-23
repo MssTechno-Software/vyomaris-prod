@@ -5,10 +5,7 @@
   },
   "titleConsult": "Book a consultation.",
   "title": "Tell us about your project.",
-  "lead": {
-    "before": "Share a little about your work and what you’re looking for. We’ll reply within ",
-    "after": " to arrange a conversation."
-  },
+  "lead": "Share a little about your work and what you’re looking for, and we’ll be in touch to arrange a conversation.",
   "nextTitle": "What happens next",
   "next": [
     "We read your enquiry and route it to the right advisor.",
@@ -23,7 +20,6 @@
     "title": "Enquiry sent",
     "body": "Thanks, {{name}}. We’ll be in touch at {{email}}.",
     "reference": "Reference:",
-    "demo": "Demo mode: no backend is connected, so this enquiry was not sent or stored.",
     "another": "Send another enquiry",
     "read": "Read our insights"
   },
@@ -44,7 +40,6 @@
     "sending": "Sending enquiry…",
     "retry": "Try sending again",
     "send": "Send enquiry",
-    "demo": "Demo mode: this form isn’t connected to a backend yet, so submissions are simulated.",
     "attention_one": "{{count}} field needs attention.",
     "attention_other": "{{count}} fields need attention."
   }

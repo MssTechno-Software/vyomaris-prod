@@ -1,4 +1,5 @@
 import i18n from '../../i18n'
+import { contactText } from '../../data/site'
 
 /** Normalised error shape for every API call, so UI code handles one type. */
 export class ApiError extends Error {
@@ -20,6 +21,7 @@ export class ApiError extends Error {
 export function toUserMessage(err) {
   const t = (k) => i18n.t(`common:errors.${k}`)
   if (err instanceof ApiError) {
+    if (err.code === 'NOT_CONNECTED') return i18n.t('common:errors.notConnected', contactText)
     if (err.code === 'TIMEOUT') return t('timeout')
     if (err.code === 'NETWORK') return t('network')
     if (err.status === 429) return t('rateLimit')

@@ -7,7 +7,7 @@ import { insights as mockInsights, insightCategories } from '../data/mock/insigh
 import { insightsFr } from '../data/mock/insights.fr'
 
 /**
- * Insights / blog boundary. Today it serves clearly-labelled mock articles.
+ * Insights / blog boundary. Today it serves the articles in data/mock/insights.js.
  * To connect a CMS (e.g. Sanity, Contentful, Strapi, WordPress REST), replace the
  * live branches below and map the CMS response to the same article shape:
  * { slug, title, excerpt, category, date, readingMinutes, author, body: Block[], isSample }
@@ -50,7 +50,8 @@ export async function listInsights({ category, query } = {}) {
       const l = localizeInsight(a)
       return `${l.title} ${l.excerpt} ${a.category} ${i18n.t(`categories.${a.category}`)}`.toLowerCase().includes(q)
     })
-    .sort((a, b) => b.date.localeCompare(a.date))
+    // Newest first; articles without a date keep their listed order.
+    .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''))
 }
 
 export async function getInsight(slug) {

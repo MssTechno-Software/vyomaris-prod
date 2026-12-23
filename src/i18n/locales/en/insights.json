@@ -5,8 +5,7 @@
   },
   "hero": {
     "title": "Insights on R&D, funding and growth.",
-    "intro": "Practical, plain-language guides for founders, finance leads and engineering teams.",
-    "note": "Current articles are sample content for layout review"
+    "intro": "Practical, plain-language guides for founders, finance leads and engineering teams."
   },
   "list": {
     "aria": "Articles",
@@ -23,7 +22,7 @@
     "notFoundBody": "It may have moved or been removed.",
     "back": "Browse all insights",
     "loadError": "This article couldn’t load.",
-    "sample": "Sample article — placeholder content, not yet reviewed for publication",
+    "sample": "Sample article — illustrative content, not yet reviewed for publication",
     "disclaimer": "This article is general information, not tax, legal or financial advice. Program rules change; confirm current guidance with the relevant authority or a qualified professional.",
     "more": "More on {{category}}"
   }

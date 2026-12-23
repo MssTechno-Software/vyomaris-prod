@@ -33,7 +33,7 @@ export function useCountUp(value, { duration = 1.2, delay = 0 } = {}) {
 
 export const inputCls = (err) =>
   `w-full rounded-2xl bg-white/90 text-ink ring-1 transition-[box-shadow,background-color] duration-300 placeholder:text-slate/60 focus:bg-white focus:outline-none focus:ring-2 ${
-    err ? 'ring-danger focus:ring-danger' : 'ring-line hover:ring-ink/25 focus:ring-forest focus:shadow-[0_0_0_6px_rgb(23_75_67/0.08)]'
+    err ? 'ring-danger focus:ring-danger' : 'ring-line hover:ring-ink/25 focus:ring-blue focus:shadow-[0_0_0_6px_rgb(11_116_197/0.08)]'
   }`
 
 /** Label, hint and error around one control, wired up with aria-describedby by the caller. */
@@ -120,14 +120,14 @@ export function ChoiceCards({ name, legend, hint, value, onChange, options, cols
           return (
             <label
               key={o.value}
-              className={`group relative flex cursor-pointer flex-col rounded-2xl p-4 ring-1 transition-[background-color,box-shadow,translate] duration-300 ease-out-expo has-focus-visible:ring-2 has-focus-visible:ring-forest ${
-                on ? 'bg-white shadow-[0_14px_30px_-20px_rgb(23_75_67/0.55)] ring-forest/70' : 'bg-white/55 ring-line hover:-translate-y-0.5 hover:bg-white/85 hover:ring-ink/20'
+              className={`group relative flex cursor-pointer flex-col rounded-2xl p-4 ring-1 transition-[background-color,box-shadow,translate] duration-300 ease-out-expo has-focus-visible:ring-2 has-focus-visible:ring-blue ${
+                on ? 'bg-white shadow-[0_14px_30px_-20px_rgb(11_116_197/0.55)] ring-blue/70' : 'bg-white/55 ring-line hover:-translate-y-0.5 hover:bg-white/85 hover:ring-ink/20'
               }`}
             >
               <input type="radio" name={name} value={o.value} checked={on} onChange={() => onChange(o.value)} className="sr-only" />
               <span className="flex items-start justify-between gap-3">
                 <span className="text-[0.95rem] font-medium leading-snug text-ink">{o.label}</span>
-                <span aria-hidden className={`mt-0.5 grid size-5 shrink-0 place-items-center rounded-full ring-1 transition-colors duration-300 ${on ? 'bg-forest ring-forest' : 'bg-white ring-line'}`}>
+                <span aria-hidden className={`mt-0.5 grid size-5 shrink-0 place-items-center rounded-full ring-1 transition-colors duration-300 ${on ? 'bg-blue ring-blue' : 'bg-white ring-line'}`}>
                   <span className={`size-2 rounded-full bg-white transition-transform duration-300 ease-out-expo ${on ? 'scale-100' : 'scale-0'}`} />
                 </span>
               </span>
@@ -150,7 +150,7 @@ export function Segmented({ name, legend, hint, value, onChange, options }) {
         {options.map((o) => {
           const on = value === o.value
           return (
-            <label key={o.value} className={`relative cursor-pointer rounded-full px-5 py-2 text-[0.92rem] font-medium transition-colors duration-300 has-focus-visible:ring-2 has-focus-visible:ring-forest ${on ? 'bg-forest text-white shadow-soft' : 'text-slate hover:text-ink'}`}>
+            <label key={o.value} className={`relative cursor-pointer rounded-full px-5 py-2 text-[0.92rem] font-medium transition-colors duration-300 has-focus-visible:ring-2 has-focus-visible:ring-blue ${on ? 'gloss-blue text-white' : 'text-slate hover:text-ink'}`}>
               <input type="radio" name={name} value={o.value} checked={on} onChange={() => onChange(o.value)} className="sr-only" />
               {o.label}
             </label>

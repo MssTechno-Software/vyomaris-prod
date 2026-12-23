@@ -34,7 +34,7 @@ export default function FundingPath() {
               onClick={() => setI(k)}
               className={`flex w-full items-center gap-5 rounded-2xl py-3.5 pr-4 text-left transition-colors ${i === k ? 'text-ink' : 'text-slate hover:text-ink'}`}
             >
-              <span className={`grid size-11 shrink-0 place-items-center rounded-full text-sm tabular-nums transition-all duration-500 ${k <= i ? 'bg-forest text-white' : 'bg-white text-slate ring-1 ring-line'} ${i === k ? 'scale-110 shadow-lift' : ''}`}>
+              <span className={`grid size-11 shrink-0 place-items-center rounded-full text-sm tabular-nums transition-all duration-500 ${k <= i ? 'gloss-blue text-white' : 'bg-white text-slate ring-1 ring-line'} ${i === k ? 'scale-110 shadow-lift' : ''}`}>
                 {String(k + 1).padStart(2, '0')}
               </span>
               <span className="text-[1.08rem] font-medium tracking-[-0.01em]">{st.title}</span>
@@ -53,15 +53,15 @@ export default function FundingPath() {
             animate={{ opacity: 1, y: 0, rotateX: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-            className="relative rounded-[1.75rem] bg-white p-8 shadow-lift ring-1 ring-line md:p-12"
+            className="relative glass-strong rounded-[1.75rem] p-8 md:p-12"
             style={{ transformPerspective: 1200 }}
           >
             <p className="text-sm text-gold-ink tabular-nums">{t('path.stageOf', { n: i + 1, total: fundingStages.length })}</p>
-            <h3 className="mt-3 font-[family-name:var(--font-display)] text-[clamp(1.8rem,1.4rem+1.4vw,2.6rem)] font-[380] leading-tight tracking-[-0.02em]">{s.title}</h3>
+            <h3 className="mt-3 font-[family-name:var(--font-display)] text-[clamp(1.8rem,1.4rem+1.4vw,2.6rem)] font-semibold leading-tight tracking-[-0.02em]">{s.title}</h3>
             <p className="text-lead mt-5 text-slate">{s.body}</p>
             <dl className="mt-10 grid gap-4 sm:grid-cols-2">
               <div className="rounded-2xl bg-mist p-5"><dt className="text-sm text-slate">{t('path.yourRole')}</dt><dd className="mt-2 font-medium">{s.you}</dd></div>
-              <div className="rounded-2xl bg-forest p-5 text-white"><dt className="text-sm text-white/70">Vyomaris</dt><dd className="mt-2 font-medium">{s.us}</dd></div>
+              <div className="rounded-2xl bg-gold-soft p-5"><dt className="text-sm text-gold-ink">Vyomaris</dt><dd className="mt-2 font-medium">{s.us}</dd></div>
             </dl>
           </motion.div>
         </AnimatePresence>

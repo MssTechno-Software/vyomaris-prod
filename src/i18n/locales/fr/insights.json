@@ -5,8 +5,7 @@
   },
   "hero": {
     "title": "Réflexions sur la R-D, le financement et la croissance.",
-    "intro": "Des guides pratiques, en langage clair, pour les fondateurs, les responsables des finances et les équipes d’ingénierie.",
-    "note": "Les articles actuels sont des exemples destinés à la révision de la mise en page"
+    "intro": "Des guides pratiques, en langage clair, pour les fondateurs, les responsables des finances et les équipes d’ingénierie."
   },
   "list": {
     "aria": "Articles",
@@ -23,7 +22,7 @@
     "notFoundBody": "Il a peut-être été déplacé ou supprimé.",
     "back": "Parcourir toutes les ressources",
     "loadError": "Impossible de charger cet article.",
-    "sample": "Article d’exemple — contenu provisoire, pas encore révisé pour publication",
+    "sample": "Article d’exemple — contenu illustratif, pas encore révisé pour publication",
     "disclaimer": "Cet article fournit des renseignements généraux et ne constitue pas un avis fiscal, juridique ou financier. Les règles des programmes changent; confirmez les directives en vigueur auprès de l’autorité compétente ou d’un professionnel qualifié.",
     "more": "Plus sur : {{category}}"
   }

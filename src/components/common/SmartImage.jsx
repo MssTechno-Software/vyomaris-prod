@@ -3,10 +3,10 @@ import { useTranslation } from 'react-i18next'
 import { mediaKey } from '../../data/media'
 
 const toneBg = {
-  forest: 'bg-[linear-gradient(135deg,var(--color-forest),var(--color-emerald))]',
-  navy: 'bg-[linear-gradient(135deg,var(--color-navy-deep),var(--color-teal))]',
-  sand: 'bg-[linear-gradient(135deg,var(--color-sand),var(--color-champagne-soft))]',
-  emerald: 'bg-[linear-gradient(135deg,var(--color-emerald),var(--color-forest))]',
+  blue: 'bg-[linear-gradient(135deg,#d6eefb,#f3fafe)]',
+  navy: 'bg-[linear-gradient(135deg,#dbe5f1,#f1f5fa)]',
+  sand: 'bg-[linear-gradient(135deg,var(--color-sand),var(--color-gold-soft))]',
+  aqua: 'bg-[linear-gradient(135deg,#c9ebfa,#eaf5fc)]',
 }
 
 const WIDTHS = [480, 768, 1080, 1440, 1920]
@@ -32,7 +32,7 @@ export default function SmartImage({ image, alt, sizes = '100vw', priority = fal
     if (el?.complete && el.naturalWidth) setState('loaded')
   }, [src])
 
-  const tone = toneBg[image?.tone] ?? toneBg.forest
+  const tone = toneBg[image?.tone] ?? toneBg.blue
   return (
     <div className={`relative overflow-hidden ${tone} ${className}`}>
       {src && state !== 'error' && (

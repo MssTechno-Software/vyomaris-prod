@@ -14,15 +14,6 @@
       "Corporate finance"
     ]
   },
-  "story": {
-    "vyoma": "vyoma",
-    "vyomaNote": "Sanskrit for sky, or open space",
-    "title": "Our story",
-    "note": "Company history to be supplied by Vyomaris",
-    "p1": "Vyomaris started from a simple observation. The companies doing the most demanding technical work often have the least time to document it, fund it, or plan the finances behind it.",
-    "placeholder": "[Founding year, founders’ backgrounds, location and what led to starting Vyomaris. Keep it factual and specific.]",
-    "p3": "The name comes from <em>vyoma</em>, a Sanskrit word for sky or open space. It reflects how we work: stepping back to see a company’s R&D, funding and finances as one picture."
-  },
   "vision": {
     "title": "Our vision",
     "text": "Every capable Canadian innovator gets the recognition and support their R&D deserves."
@@ -72,8 +63,7 @@
         "Corporate finance",
         "Capital planning, fundraising, transactions, valuation and financial modelling."
       ]
-    ],
-    "placeholder": "[Add team members, qualifications and professional affiliations once verified.]"
+    ]
   },
   "approach": {
     "title": "Our approach",

@@ -13,85 +13,205 @@
     <meta property="og:type" content="website" />
     <meta property="og:image" content="/og-image.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <!-- Brand preloader: critical styles inline so it paints before any script or stylesheet. Dismissed by src/lib/preloader.js. -->
-    <link rel="preload" as="image" imagesrcset="/brand/vyomaris-full-light-420.webp 1x, /brand/vyomaris-full-light-840.webp 2x" type="image/webp" />
+    <!-- Animated brand loader: inline so it starts before the app. Timing and hand-off: src/lib/preloader.js. Art: scripts/build-loader-art.py. -->
+    <link rel="preload" as="image" imagesrcset="/brand/loader-art-1x.webp 1x, /brand/loader-art-2x.webp 2x" type="image/webp" fetchpriority="high" />
     <style>
+      /*
+       * One gold spark draws the logo: the ribbons fold into the V, the spark rings it, passes under the letters
+       * as they rise, climbs over the horizon and bursts into the star. The page then opens through the V.
+       * Movement is transform and opacity only, so it stays smooth while the app starts up.
+       * --k scales every duration: 1 on the first visit of a session, shorter on later loads.
+       */
       html.vy-loading { overflow: hidden; }
-      #vy-preloader { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; overflow: hidden;
-        background: radial-gradient(120% 90% at 50% 45%, #fbf9f3 0%, #f8f5ed 55%, #f1ebdd 100%);
-        transition: opacity .65s cubic-bezier(.16,1,.3,1) .35s, visibility 0s 1s; }
-      #vy-preloader::before, #vy-preloader::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; will-change: transform; }
-      #vy-preloader::before { width: 62vmax; height: 62vmax; left: -18vmax; top: -24vmax; background: radial-gradient(closest-side, rgba(57,125,104,.14), transparent); animation: vy-drift 9s ease-in-out infinite alternate; }
-      #vy-preloader::after { width: 58vmax; height: 58vmax; right: -20vmax; bottom: -26vmax; background: radial-gradient(closest-side, rgba(216,188,138,.30), transparent); animation: vy-drift 11s ease-in-out infinite alternate-reverse; }
-      .vy-pl-stage { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: clamp(28px, 4.5vh, 40px);
-        transition: opacity .55s cubic-bezier(.16,1,.3,1) .2s, transform .8s cubic-bezier(.16,1,.3,1) .2s; }
-      .vy-pl-halo { position: absolute; left: 50%; top: 38%; width: min(560px, 120vw); aspect-ratio: 2 / 1; translate: -50% -50%; pointer-events: none;
-        background: radial-gradient(closest-side, rgba(216,188,138,.38), rgba(216,188,138,.10) 55%, transparent);
-        opacity: 0; animation: vy-fade 1.4s ease .15s forwards, vy-breathe 3.6s ease-in-out 1.5s infinite alternate; }
-      .vy-pl-logo { position: relative; width: clamp(264px, 32vw, 420px); aspect-ratio: 840 / 287; opacity: 0; transform: scale(.94); filter: blur(6px);
-        animation: vy-logo-in 1.1s cubic-bezier(.16,1,.3,1) .12s forwards; }
-      .vy-pl-logo img { display: block; width: 100%; height: 100%; object-fit: contain; user-select: none; }
-      /* Light sweep, masked to the logo's own shape so it only crosses the artwork */
-      .vy-pl-sweep { position: absolute; inset: 0; pointer-events: none;
-        -webkit-mask: url(/brand/vyomaris-full-light-840.webp) center / contain no-repeat; mask: url(/brand/vyomaris-full-light-840.webp) center / contain no-repeat;
-        background: linear-gradient(105deg, transparent 38%, rgba(255,255,255,.9) 50%, transparent 62%) no-repeat; background-size: 260% 100%; background-position: 130% 0;
-        animation: vy-sweep 3.2s cubic-bezier(.45,0,.2,1) .95s infinite; }
-      .vy-pl-bar { width: clamp(120px, 14vw, 168px); height: 2px; border-radius: 2px; overflow: hidden; background: rgba(32,44,48,.1); opacity: 0; animation: vy-fade .8s ease .45s forwards; }
-      .vy-pl-fill { display: block; height: 100%; transform-origin: left center; transform: scaleX(0); background: linear-gradient(90deg, #d8bc8a, #397d68 60%, #174b43);
-        animation: vy-progress 3.2s cubic-bezier(.22,.7,.2,1) .5s forwards; transition: transform .35s cubic-bezier(.16,1,.3,1); }
+      #vy-preloader { --k: 1; --out: cubic-bezier(.16,1,.3,1); --spring: cubic-bezier(.34,1.56,.64,1); position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; overflow: hidden; }
+      .vy-quick #vy-preloader { --k: .55; }
+      #vy-preloader * { box-sizing: border-box; }
+
+      /* The ground is two doors hinged at the bottom centre; turning them outwards opens a V. */
+      .vy-door { position: absolute; top: calc(100% - 114vmax + 2vmax); width: 114vmax; height: 228vmax; background: #f8fbfe; }
+      .vy-door-l { right: calc(50% - .5px); transform-origin: 100% 50%; }
+      .vy-door-r { left: calc(50% - .5px); transform-origin: 0 50%; }
+      .vy-door::after { content: ""; position: absolute; top: 0; height: 50%; width: clamp(34px, 6.5vmax, 110px); transform: scaleX(0); }
+      .vy-door-l::after { right: 0; transform-origin: 100% 50%; background: linear-gradient(90deg, #b98a2e, #dca03c 22%, #f7dc9a 48%, #fff4d6 56%, #ecb550 78%, #c48a2c); }
+      .vy-door-r::after { left: 0; transform-origin: 0 50%; background: linear-gradient(90deg, #16386b, #0b74c5 24%, #46bdee 48%, #c4ecfb 54%, #1489d6 76%, #16386b); }
+
+      .vy-glow { position: absolute; border-radius: 50%; pointer-events: none; }
+      .vy-glow-a { width: 62vmax; height: 62vmax; left: -18vmax; top: -24vmax; background: radial-gradient(closest-side, rgba(56,180,234,.22), transparent); }
+      .vy-glow-b { width: 58vmax; height: 58vmax; right: -20vmax; bottom: -26vmax; background: radial-gradient(closest-side, rgba(240,194,104,.34), transparent); }
+
+      .vy-stage { position: relative; width: min(86vw, clamp(300px, 42vw, 560px)); aspect-ratio: 35 / 12; }
+      .vy-art { position: absolute; background-image: url(/brand/loader-art-1x.webp); background-image: image-set(url(/brand/loader-art-1x.webp) 1x, url(/brand/loader-art-2x.webp) 2x); background-repeat: no-repeat; background-position: var(--p); background-size: var(--z); }
+      .vy-fill { position: absolute; inset: 0; }
+
+      /* A wipe: a moving window whose content is moved back by the same amount, so only the edge travels. */
+      .vy-wipe { position: absolute; left: 15.2143%; top: 62.5%; width: 40%; aspect-ratio: 1; margin: -20% 0 0 -20%; overflow: hidden; }
+      .vy-wipe > div { position: absolute; inset: 0; }
+      .vy-wipe .vy-canvas { position: absolute; left: 50%; top: 50%; width: 250%; aspect-ratio: 35 / 12; transform: translate(-15.2143%, -62.5%); }
+      /* The same idea turning around a pivot, for the ring and the trail. */
+      .vy-turn { position: absolute; left: var(--x); top: var(--y); width: 200%; aspect-ratio: 2; margin-left: -100%; overflow: hidden; transform-origin: 50% 0; }
+      .vy-turn > div { position: absolute; inset: 0; transform-origin: 50% 0; }
+      .vy-turn .vy-canvas { position: absolute; width: 50%; aspect-ratio: 35 / 12; left: 50%; top: 0; transform: translate(calc(var(--x) * -1), calc(var(--y) * -1)); }
+
+      .vy-dawn { position: absolute; left: 57.5%; top: 34%; width: 74%; aspect-ratio: 1.7; margin: -21.7% 0 0 -37%; background: radial-gradient(closest-side, rgba(240,190,90,.5), rgba(240,200,120,.16) 55%, transparent); }
+      .vy-horizon { position: absolute; left: 0; top: -20%; width: 100%; height: 70.9%; overflow: hidden; -webkit-mask: linear-gradient(#000 78%, transparent); mask: linear-gradient(#000 78%, transparent); }
+      .vy-horizon > div { position: absolute; left: 0; top: 28.2087%; width: 100%; height: 141.0437%; }
+      .vy-slot { position: absolute; left: 0; top: 0; width: 100%; height: 80.2%; overflow: hidden; }
+      .vy-slot > div { position: absolute; left: 0; top: 0; width: 100%; height: 124.6883%; }
+      .vy-line { position: absolute; left: 27.6%; top: 97.6%; width: 60.4%; height: 2px; }
+      .vy-line i { position: absolute; inset: 0; background: linear-gradient(90deg, transparent, #c8912f 14%, #e9c069 50%, #c8912f 86%, transparent); }
+      .vy-line i + i { transform: scaleX(0); }
+      .vy-line i:first-child { opacity: .22; }
+      .vy-spark { position: absolute; inset: 0; transform-origin: 0 0; opacity: 0; }
+      .vy-spark::before { content: ""; position: absolute; right: 100%; top: 0; width: 9%; height: 7px; margin-top: -3.5px; border-radius: 7px; background: linear-gradient(90deg, transparent, rgba(232,170,60,.55) 70%, #fff3cf); }
+      .vy-spark::after { content: ""; position: absolute; left: 0; top: 0; width: 34px; height: 34px; margin: -17px; background: radial-gradient(closest-side, #fff 14%, #ffe39a 28%, rgba(240,178,64,.5) 46%, transparent); }
+      .vy-burst { position: absolute; left: 75.607%; top: 14.375%; width: 26%; aspect-ratio: 1; margin: -13% 0 0 -13%; opacity: 0; }
       .vy-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-      #vy-preloader.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
-      #vy-preloader.is-done .vy-pl-stage { opacity: 0; transform: translateY(-8px) scale(1.035); }
-      /* Repeat loads in the same session: no brand pause, just a quick hand-off */
-      .vy-quick #vy-preloader { transition-delay: 0s; transition-duration: .35s; }
-      .vy-quick .vy-pl-stage { transition-delay: 0s; }
-      @keyframes vy-logo-in { to { opacity: 1; transform: scale(1); filter: blur(0); } }
-      @keyframes vy-fade { to { opacity: 1; } }
-      @keyframes vy-breathe { from { opacity: 1; scale: 1; } to { opacity: .7; scale: 1.06; } }
-      @keyframes vy-sweep { 0% { background-position: 130% 0; } 55%, 100% { background-position: -30% 0; } }
-      @keyframes vy-progress { 0% { transform: scaleX(0); } 100% { transform: scaleX(.88); } }
-      @keyframes vy-drift { to { transform: translate3d(4vmax, 3vmax, 0); } }
+
+      /* loader-art:start (generated by scripts/build-loader-art.py) */
+      .vy-orbit { left: 0.357%; top: 61.979%; width: 25.714%; height: 22.396%; --p: 45.215% 88.938%; --z: 390.278% 625.581%; }
+      .vy-gold { left: 0.179%; top: 31.771%; width: 17.679%; height: 64.583%; --p: 0% 0%; --z: 567.677% 216.935%; }
+      .vy-blue { left: 14.286%; top: 27.604%; width: 15.893%; height: 48.958%; --p: 21.353% 0%; --z: 631.461% 286.17%; }
+      .vy-leafL { left: 92.321%; top: 35.938%; width: 2.5%; height: 15.625%; --p: 61.131% 84.1%; --z: 4014.286% 896.667%; }
+      .vy-leafR { left: 93.929%; top: 41.146%; width: 4.286%; height: 9.375%; --p: 73.42% 80.08%; --z: 2341.667% 1494.444%; }
+      .vy-v { left: 24.464%; top: 50.521%; width: 9.107%; height: 28.646%; --p: 0% 93.925%; --z: 1101.961% 489.091%; }
+      .vy-y { left: 33.393%; top: 50.521%; width: 9.107%; height: 29.167%; --p: 61.84% 59.155%; --z: 1101.961% 480.357%; }
+      .vy-o { left: 41.607%; top: 50.521%; width: 10.536%; height: 29.167%; --p: 73.36% 59.155%; --z: 952.542% 480.357%; }
+      .vy-m { left: 52.143%; top: 51.042%; width: 13.214%; height: 28.646%; --p: 10.861% 93.925%; --z: 759.459% 489.091%; }
+      .vy-a { left: 65.357%; top: 50.521%; width: 10.893%; height: 29.167%; --p: 85.828% 59.155%; --z: 921.311% 480.357%; }
+      .vy-r { left: 76.607%; top: 50.521%; width: 8.929%; height: 29.167%; --p: 96.289% 59.155%; --z: 1124% 480.357%; }
+      .vy-i { left: 85.536%; top: 51.042%; width: 2.5%; height: 28.646%; --p: 23.54% 93.925%; --z: 4014.286% 489.091%; }
+      .vy-s { left: 88.75%; top: 50%; width: 7.857%; height: 30.208%; --p: 52.124% 59.716%; --z: 1277.273% 463.793%; }
+      .vy-chevron { left: 67.143%; top: 67.708%; width: 7.5%; height: 11.979%; --p: 67.5% 81.707%; --z: 1338.095% 1169.565%; }
+      .vy-star { left: 71.964%; top: 0%; width: 7.5%; height: 26.042%; --p: 27.885% 91.781%; --z: 1338.095% 538%; }
+      .vy-trail { left: 50.536%; top: 14.583%; width: 25.357%; height: 39.062%; --p: 45.714% 0%; --z: 395.775% 358.667%; }
+      .vy-globe { left: 33.75%; top: 13.021%; width: 47.857%; height: 38.021%; --p: 0% 64.286%; --z: 209.701% 368.493%; }
+      .vy-tag { left: 19.464%; top: 85.417%; width: 80%; height: 5.729%; --p: 0% 100%; --z: 125.446% 2445.455%; }
+      @keyframes vy-spark { 0% { transform: translate(6.143%, 63.125%) rotate(144.9deg) scale(0.45); opacity: 0; } 3.57% { transform: translate(4.476%, 66.531%) rotate(144.3deg) scale(0.52); opacity: 1; } 7.14% { transform: translate(2.683%, 70.581%) rotate(136.2deg) scale(0.60); opacity: 1; } 10.71% { transform: translate(2.207%, 77.113%) rotate(62.0deg) scale(0.68); opacity: 1; } 14.29% { transform: translate(4.444%, 81.01%) rotate(12.4deg) scale(0.77); opacity: 1; } 17.86% { transform: translate(7.289%, 81.823%) rotate(1.9deg) scale(0.87); opacity: 1; } 21.43% { transform: translate(10.304%, 81.369%) rotate(-6.8deg) scale(0.98); opacity: 1; } 25% { transform: translate(13.432%, 79.936%) rotate(-10.4deg) scale(1.08); opacity: 1; } 28.57% { transform: translate(16.644%, 77.857%) rotate(-14.6deg) scale(1.08); opacity: 1; } 32.14% { transform: translate(19.902%, 75.032%) rotate(-18.8deg) scale(1.05); opacity: 1; } 35.71% { transform: translate(23.055%, 71.008%) rotate(-52.9deg) scale(1.03); opacity: 1; } 39.29% { transform: translate(26.144%, 67.85%) rotate(-12.7deg) scale(1.00); opacity: 1; } 42.86% { transform: translate(29.676%, 65.613%) rotate(-12.0deg) scale(0.97); opacity: 1; } 46.43% { transform: translate(33.249%, 63.425%) rotate(-11.8deg) scale(0.95); opacity: 1; } 50% { transform: translate(36.841%, 61.252%) rotate(-11.7deg) scale(0.94); opacity: 1; } 53.57% { transform: translate(40.433%, 59.093%) rotate(-11.6deg) scale(0.92); opacity: 1; } 57.14% { transform: translate(44.009%, 56.951%) rotate(-11.6deg) scale(0.91); opacity: 1; } 60.71% { transform: translate(47.55%, 54.829%) rotate(-11.6deg) scale(0.90); opacity: 1; } 64.29% { transform: translate(51.037%, 52.72%) rotate(-11.8deg) scale(0.89); opacity: 1; } 67.86% { transform: translate(54.452%, 50.646%) rotate(-14.0deg) scale(0.88); opacity: 1; } 71.43% { transform: translate(57.699%, 47.72%) rotate(-18.7deg) scale(0.87); opacity: 1; } 75% { transform: translate(60.84%, 44.857%) rotate(-17.6deg) scale(0.86); opacity: 1; } 78.57% { transform: translate(63.791%, 41.527%) rotate(-24.2deg) scale(0.85); opacity: 1; } 82.14% { transform: translate(66.504%, 37.647%) rotate(-28.5deg) scale(0.84); opacity: 1; } 85.71% { transform: translate(68.979%, 33.459%) rotate(-30.6deg) scale(0.83); opacity: 1; } 89.29% { transform: translate(71.255%, 29.328%) rotate(-35.6deg) scale(0.82); opacity: 1; } 92.86% { transform: translate(73.103%, 24.504%) rotate(-46.0deg) scale(0.81); opacity: 1; } 96.43% { transform: translate(74.585%, 19.503%) rotate(-54.2deg) scale(0.81); opacity: 1; } 100% { transform: translate(75.607%, 14.375%) rotate(-61.2deg) scale(0.80); opacity: 0; } }
+      @keyframes vy-ring { 0% { transform: rotate(174.84deg); } 3.57% { transform: rotate(170.05deg); } 7.14% { transform: rotate(165.77deg); } 10.71% { transform: rotate(158.07deg); } 14.29% { transform: rotate(149.50deg); } 17.86% { transform: rotate(141.24deg); } 21.43% { transform: rotate(130.45deg); } 25% { transform: rotate(114.12deg); } 28.57% { transform: rotate(87.94deg); } 32.14% { transform: rotate(55.27deg); } 35.71% { transform: rotate(28.72deg); } 39.29% { transform: rotate(7.56deg); } 100% { transform: rotate(7.56deg); } }
+      @keyframes vy-ring-in { 0% { transform: rotate(-174.84deg); } 3.57% { transform: rotate(-170.05deg); } 7.14% { transform: rotate(-165.77deg); } 10.71% { transform: rotate(-158.07deg); } 14.29% { transform: rotate(-149.50deg); } 17.86% { transform: rotate(-141.24deg); } 21.43% { transform: rotate(-130.45deg); } 25% { transform: rotate(-114.12deg); } 28.57% { transform: rotate(-87.94deg); } 32.14% { transform: rotate(-55.27deg); } 35.71% { transform: rotate(-28.72deg); } 39.29% { transform: rotate(-7.56deg); } 100% { transform: rotate(-7.56deg); } }
+      @keyframes vy-arc { 0% { transform: rotate(99.22deg); } 60.71% { transform: rotate(99.22deg); } 64.29% { transform: rotate(92.65deg); } 67.86% { transform: rotate(86.39deg); } 71.43% { transform: rotate(80.15deg); } 75% { transform: rotate(73.93deg); } 78.57% { transform: rotate(67.90deg); } 82.14% { transform: rotate(62.13deg); } 85.71% { transform: rotate(56.65deg); } 89.29% { transform: rotate(51.56deg); } 92.86% { transform: rotate(46.84deg); } 96.43% { transform: rotate(42.53deg); } 100% { transform: rotate(32.68deg); } }
+      @keyframes vy-arc-in { 0% { transform: rotate(-99.22deg); } 60.71% { transform: rotate(-99.22deg); } 64.29% { transform: rotate(-92.65deg); } 67.86% { transform: rotate(-86.39deg); } 71.43% { transform: rotate(-80.15deg); } 75% { transform: rotate(-73.93deg); } 78.57% { transform: rotate(-67.90deg); } 82.14% { transform: rotate(-62.13deg); } 85.71% { transform: rotate(-56.65deg); } 89.29% { transform: rotate(-51.56deg); } 92.86% { transform: rotate(-46.84deg); } 96.43% { transform: rotate(-42.53deg); } 100% { transform: rotate(-32.68deg); } }
+      /* loader-art:end */
+
+      /* Before the art is ready: nothing but the ground and its glow. */
+      .vy-stage { visibility: hidden; }
+      .vy-play .vy-stage { visibility: visible; }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .vy-play .vy-wipe { animation: vy-wipe calc(var(--k) * .62s) cubic-bezier(.6,.05,.25,1) var(--d) both; }
+        .vy-play .vy-wipe > div { animation: vy-wipe-in calc(var(--k) * .62s) cubic-bezier(.6,.05,.25,1) var(--d) both; }
+        .vy-play .vy-w-gold { --a: 57deg; --d: calc(var(--k) * .05s); }
+        .vy-play .vy-w-blue { --a: -52deg; --d: calc(var(--k) * .4s); }
+        .vy-play .vy-turn, .vy-play .vy-turn > div { animation: var(--n) calc(var(--k) * 1.15s) linear calc(var(--k) * .72s) both; }
+        .vy-t-ring { --n: vy-ring; } .vy-t-ring > div { --n: vy-ring-in; }
+        .vy-t-arc { --n: vy-arc; } .vy-t-arc > div { --n: vy-arc-in; }
+        .vy-play .vy-spark { animation: vy-spark calc(var(--k) * 1.15s) linear calc(var(--k) * .72s), vy-spark 2.3s linear calc(var(--k) * 2.9s) infinite; }
+        .vy-play .vy-horizon > div { animation: vy-rise calc(var(--k) * 1.15s) var(--out) calc(var(--k) * .85s) both; }
+        .vy-play .vy-dawn { animation: vy-dawn calc(var(--k) * 1.3s) var(--out) calc(var(--k) * .9s) both; }
+        .vy-play .vy-slot .vy-art { animation: vy-letter calc(var(--k) * .75s) var(--out) calc(var(--k) * (1.02s + var(--i) * .065s)) both; }
+        .vy-play .vy-a { animation: vy-launch calc(var(--k) * .7s) var(--spring) calc(var(--k) * 1.42s) both; }
+        .vy-play .vy-chevron { animation: vy-launch calc(var(--k) * .7s) var(--spring) calc(var(--k) * 1.54s) both; }
+        .vy-play .vy-star { transform-origin: 50% 57%; animation: vy-star calc(var(--k) * .7s) var(--spring) calc(var(--k) * 1.8s) both, vy-twinkle 2.3s ease-in-out calc(var(--k) * 2.9s) infinite; }
+        .vy-play .vy-burst { animation: vy-burst calc(var(--k) * .75s) var(--out) calc(var(--k) * 1.82s) both; }
+        .vy-play .vy-leafL { transform-origin: 88% 100%; animation: vy-leaf-l calc(var(--k) * .7s) var(--spring) calc(var(--k) * 1.72s) both; }
+        .vy-play .vy-leafR { transform-origin: 0 100%; animation: vy-leaf-r calc(var(--k) * .7s) var(--spring) calc(var(--k) * 1.84s) both; }
+        .vy-play .vy-tag { animation: vy-tag calc(var(--k) * .7s) var(--out) calc(var(--k) * 1.62s) both; }
+        .vy-play .vy-line { animation: vy-fade calc(var(--k) * .5s) ease calc(var(--k) * .3s) both; }
+        .vy-play .vy-fillbar { animation: vy-progress calc(var(--k) * 2.4s) cubic-bezier(.3,.6,.3,1) calc(var(--k) * .3s) both; }
+      }
+
+      /* Hand-off: the logo lifts away and the doors turn. */
+      .vy-stage, .vy-glow { transition: opacity .32s ease, transform .5s cubic-bezier(.5,0,.75,0); }
+      .vy-door { transition: transform .95s cubic-bezier(.7,0,.2,1) .16s; }
+      .vy-door::after { transition: transform .42s cubic-bezier(.3,.7,.2,1) .12s; }
+      .vy-fillbar { transition: transform .22s cubic-bezier(.16,1,.3,1); }
+      #vy-preloader.is-done { pointer-events: none; }
+      .is-done .vy-stage { opacity: 0; transform: scale(1.06); }
+      .is-done .vy-glow { opacity: 0; }
+      .is-done .vy-door::after { transform: scaleX(1); }
+      .is-done .vy-door-l { transform: rotate(-100deg); }
+      .is-done .vy-door-r { transform: rotate(100deg); }
+      .vy-quick .vy-door { transition-duration: .7s; transition-delay: .06s; }
+      .vy-quick .vy-door::after { transition-duration: .3s; transition-delay: .02s; }
+
+      @keyframes vy-wipe { from { transform: rotate(var(--a)) translateX(-100%); } to { transform: rotate(var(--a)) translateX(0); } }
+      @keyframes vy-wipe-in { from { transform: translateX(100%) rotate(calc(var(--a) * -1)); } to { transform: translateX(0) rotate(calc(var(--a) * -1)); } }
+      @keyframes vy-rise { from { transform: translateY(52%); } }
+      @keyframes vy-dawn { from { opacity: 0; transform: translateY(30%) scale(.5); } }
+      @keyframes vy-letter { from { transform: translateY(115%); } }
+      @keyframes vy-launch { from { opacity: 0; transform: translateY(85%) scale(.6); } 45% { opacity: 1; } }
+      @keyframes vy-star { from { opacity: 0; transform: scale(.1) rotate(-70deg); } 40% { opacity: 1; } }
+      @keyframes vy-twinkle { 0%, 82%, 100% { transform: scale(1); } 92% { transform: scale(1.16) rotate(6deg); } }
+      @keyframes vy-burst { 0% { opacity: 0; transform: scale(.15); } 18% { opacity: 1; } 100% { opacity: 0; transform: scale(1.15); } }
+      @keyframes vy-leaf-l { from { transform: scale(0) rotate(48deg); } }
+      @keyframes vy-leaf-r { from { transform: scale(0) rotate(-58deg); } }
+      @keyframes vy-tag { from { opacity: 0; transform: translateY(60%) scaleX(.94); } }
+      @keyframes vy-fade { from { opacity: 0; } }
+      @keyframes vy-progress { from { transform: scaleX(0); } to { transform: scaleX(.86); } }
+
+      /* The tagline is unreadable at phone size, as in the header. */
+      @media (max-width: 479px) { .vy-tag { display: none; } .vy-line { top: 90%; } }
       @media (prefers-reduced-motion: reduce) {
-        #vy-preloader::before, #vy-preloader::after, .vy-pl-sweep, .vy-pl-halo { animation: none; }
-        .vy-pl-halo { opacity: 1; }
-        .vy-pl-logo { animation: vy-fade .4s ease forwards; transform: none; filter: none; }
-        .vy-pl-bar { animation: vy-fade .4s ease forwards; }
-        .vy-pl-fill { animation: none; transform: scaleX(.5); }
-        #vy-preloader, .vy-pl-stage { transition-delay: 0s; transition-duration: .3s; }
-        #vy-preloader.is-done .vy-pl-stage { transform: none; }
+        #vy-preloader { transition: opacity .3s ease; }
+        #vy-preloader.is-done { opacity: 0; }
+        .is-done .vy-door-l, .is-done .vy-door-r, .is-done .vy-stage { transform: none; }
+        .vy-door::after { display: none; }
+        .vy-fillbar { transform: scaleX(.6); }
       }
     </style>
+    <noscript><style>#vy-preloader { display: none; }</style></noscript>
   </head>
   <body>
     <div id="vy-preloader" role="status" aria-live="polite" aria-busy="true">
-      <div class="vy-pl-stage">
-        <span class="vy-pl-halo" aria-hidden="true"></span>
-        <div class="vy-pl-logo" aria-hidden="true">
-          <picture>
-            <source srcset="/brand/vyomaris-full-light-420.webp 1x, /brand/vyomaris-full-light-840.webp 2x" type="image/webp" />
-            <img src="/brand/vyomaris-full-light-840.png" alt="" width="420" height="143" draggable="false" />
-          </picture>
-          <span class="vy-pl-sweep"></span>
-        </div>
-        <span class="vy-pl-bar" aria-hidden="true"><span class="vy-pl-fill"></span></span>
+      <div class="vy-door vy-door-l"></div>
+      <div class="vy-door vy-door-r"></div>
+      <div class="vy-glow vy-glow-a"></div>
+      <div class="vy-glow vy-glow-b"></div>
+      <div class="vy-stage" aria-hidden="true">
+        <div class="vy-dawn"></div>
+        <div class="vy-horizon"><div><div class="vy-art vy-globe"></div></div></div>
+        <div class="vy-turn vy-t-arc" style="--x:52.5%;--y:-39.5833%"><div><div class="vy-canvas"><div class="vy-art vy-trail"></div></div></div></div>
+        <svg class="vy-burst" viewBox="-50 -50 100 100" fill="none" stroke="#d99a2b" stroke-linecap="round" stroke-width="1.6"><circle r="34" stroke-width=".8" /><path d="M0-40V-47M28-28 33-33M40 0H47M28 28 33 33M0 40V47M-28 28-33 33M-40 0H-47M-28-28-33-33" /></svg>
+        <div class="vy-art vy-star"></div>
+        <div class="vy-wipe vy-w-blue"><div><div class="vy-canvas"><div class="vy-art vy-blue"></div></div></div></div>
+        <div class="vy-wipe vy-w-gold"><div><div class="vy-canvas"><div class="vy-art vy-gold"></div></div></div></div>
+        <div class="vy-turn vy-t-ring" style="--x:16.4286%;--y:60.4167%"><div><div class="vy-canvas"><div class="vy-art vy-orbit"></div></div></div></div>
+        <div class="vy-slot"><div><div class="vy-art vy-v" style="--i:0"></div><div class="vy-art vy-y" style="--i:1"></div><div class="vy-art vy-o" style="--i:2"></div><div class="vy-art vy-m" style="--i:3"></div><div class="vy-art vy-r" style="--i:5"></div><div class="vy-art vy-i" style="--i:6"></div><div class="vy-art vy-s" style="--i:7"></div></div></div>
+        <div class="vy-art vy-a"></div>
+        <div class="vy-art vy-chevron"></div>
+        <div class="vy-art vy-leafL"></div>
+        <div class="vy-art vy-leafR"></div>
+        <div class="vy-art vy-tag"></div>
+        <div class="vy-line"><i></i><i class="vy-fillbar"></i></div>
+        <div class="vy-spark"></div>
       </div>
       <span class="vy-sr" id="vy-pl-label">Loading Vyomaris</span>
     </div>
     <script>
-      // Runs before the app: lock scroll, mark repeat loads in this session, localise the status, add a failsafe.
+      // Runs before the app: lock scroll, shorten repeat loads, localise the status, start the animation, add a failsafe.
       (function () {
         var d = document.documentElement, el = document.getElementById('vy-preloader');
         d.classList.add('vy-loading');
         try {
           if (sessionStorage.getItem('vy_seen')) d.classList.add('vy-quick');
-          if (localStorage.getItem('vyomoris_language') === 'fr') { d.lang = 'fr-CA'; document.getElementById('vy-pl-label').textContent = 'Chargement de Vyomaris'; }
+          if (localStorage.getItem('vyomaris_language') === 'fr') { d.lang = 'fr-CA'; document.getElementById('vy-pl-label').textContent = 'Chargement de Vyomaris'; }
         } catch (e) {}
+        // Start once the art can be drawn, so the opening is never missed; preloader.js times the hand-off from here.
+        function play() {
+          if (el.classList.contains('vy-play')) return;
+          el.classList.add('vy-play');
+          el.setAttribute('data-start', performance.now());
+        }
+        var art = new Image();
+        art.onload = art.onerror = play;
+        art.srcset = '/brand/loader-art-1x.webp 1x, /brand/loader-art-2x.webp 2x';
+        setTimeout(play, 1800);
         // If the app cannot start, never leave visitors behind the loader.
-        setTimeout(function () { if (document.getElementById('vy-preloader')) { el.classList.add('is-done'); d.classList.remove('vy-loading'); setTimeout(function () { el.remove(); }, 1100); } }, 12000);
+        setTimeout(function () { if (document.getElementById('vy-preloader')) { el.classList.add('is-done'); d.classList.remove('vy-loading'); setTimeout(function () { el.remove(); }, 1300); } }, 12000);
       })();
     </script>
     <div id="root"></div>
-    <noscript>Vyomaris requires JavaScript for the best experience. Contact: [contact email placeholder]</noscript>
+    <noscript>Vyomaris requires JavaScript for the best experience. Contact: suji@vyomaris.com, (416) 399-2622</noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

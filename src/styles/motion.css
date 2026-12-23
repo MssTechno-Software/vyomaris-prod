@@ -1,0 +1,146 @@
+/*
+ * Motion graphics. Artwork is complete by default, so it reads without motion; inside a playing scene
+ * ([data-play='true']) each part arrives in turn. --d delays a part, --t sets how long it takes.
+ * Scenes that repeat (components/motion/Scene.jsx) fade out and start again every --every seconds.
+ */
+.mg { transform-box: fill-box; }
+.mg-x { transform-origin: left center; }
+.mg-y { transform-origin: center bottom; }
+.mg-pop { transform-origin: center; }
+.mg-spin { transform-origin: center; }
+.mg-loop, .mg-ripple, .mg-hide, .mg-halo { opacity: 0; }
+/* Things that travel along an offset-path. --rest is where they wait when nothing plays. */
+.mg-go, .mg-land { offset-rotate: var(--turn, 0deg); offset-distance: var(--rest, 50%); }
+.mg-land { --rest: 100%; }
+.mg-beat { transform-origin: center; }
+.mg-ripple, .mg-bob { transform-origin: center; }
+.mg-tilt, .mg-swing { transform-box: view-box; transform-origin: 0 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-play='true'] :is(.mg-x, .mg-y, .mg-pop, .mg-rise, .mg-drop, .mg-draw, .mg-ring, .mg-show, .mg-hide, .mg-move, .mg-tilt) {
+    animation: var(--mg) var(--t, 0.8s) cubic-bezier(0.16, 1, 0.3, 1) var(--d, 0s) backwards;
+  }
+  .mg-x { --mg: mg-x; }
+  .mg-y { --mg: mg-y; }
+  .mg-pop { --mg: mg-pop; }
+  .mg-rise { --mg: mg-rise; }
+  .mg-draw { --mg: mg-draw; }
+  .mg-ring { --mg: mg-ring; }
+  .mg-drop { --mg: mg-drop; }
+  .mg-show { --mg: mg-show; }
+  .mg-hide { --mg: mg-hide; }
+  .mg-move { --mg: mg-move; }
+  .mg-tilt { --mg: mg-tilt; }
+  [data-play='true'] .mg-swing { animation: mg-swing var(--t, 4s) ease-in-out var(--d, 0s) infinite; }
+  [data-play='true'] .mg-scene { animation: mg-scene var(--every) linear both; }
+  [data-play='true'] .mg-spin { animation: mg-spin var(--t, 12s) linear infinite; }
+  [data-play='true'] .mg-bob { animation: mg-bob var(--t, 4s) ease-in-out var(--d, 0s) infinite; }
+  [data-play='true'] .mg-ripple { animation: mg-ripple var(--t, 3s) ease-out var(--d, 0s) infinite; }
+  [data-play='true'] .mg-loop {
+    offset-rotate: 0deg;
+    animation: mg-travel var(--t, 3s) cubic-bezier(0.5, 0, 0.3, 1) var(--d, 0s) infinite;
+  }
+  [data-play='true'] .mg-go { animation: mg-go var(--t, 1.5s) cubic-bezier(0.45, 0, 0.35, 1) var(--d, 0s) both; }
+  [data-play='true'] .mg-land { animation: mg-land var(--t, 1.5s) cubic-bezier(0.45, 0, 0.35, 1) var(--d, 0s) both; }
+  [data-play='true'] .mg-halo { animation: mg-halo var(--t, 10s) ease-in-out var(--d, 0s) infinite; }
+  [data-play='true'] .mg-beat { animation: mg-beat var(--t, 1.2s) ease-in-out var(--d, 0s) infinite; }
+  [data-play='true'] .mg-float { animation: mg-float var(--t, 3s) linear var(--d, 0s) infinite; }
+  [data-play='true'] .mg-dash { animation: mg-dash var(--t, 10s) linear infinite; }
+  [data-play='true'] .mg-march { animation: mg-march var(--t, 12s) linear infinite; }
+  [data-play='true'] .mg-breathe { animation: mg-breathe 2.6s ease-in-out var(--d, 0s) infinite; }
+}
+@keyframes mg-x { from { transform: scaleX(0); } }
+@keyframes mg-y { from { transform: scaleY(0); } }
+@keyframes mg-pop { from { transform: scale(0); } 55% { transform: scale(1.14); } }
+@keyframes mg-rise { from { opacity: 0; transform: translateY(8px); } }
+/* Lines carry pathLength="1" and a dash of 1, so an offset of 1 hides them */
+@keyframes mg-draw { from { stroke-dashoffset: 1; } }
+@keyframes mg-ring { from { stroke-dasharray: 0 400; } }
+@keyframes mg-travel { 0% { offset-distance: 0%; opacity: 0; } 8%, 70% { opacity: 1; } 80%, 100% { offset-distance: 100%; opacity: 0; } }
+@keyframes mg-go { 0% { offset-distance: 0%; opacity: 0; } 12%, 86% { opacity: 1; } 100% { offset-distance: 100%; opacity: 0; } }
+@keyframes mg-land { 0% { offset-distance: 0%; opacity: 0; } 12%, 100% { opacity: 1; } 100% { offset-distance: 100%; } }
+/* One of several parts lighting up in turn: --t is the whole round */
+@keyframes mg-halo { 0%, 26%, 100% { opacity: 0; } 5%, 15% { opacity: 1; } }
+@keyframes mg-beat { 0%, 40%, 100% { transform: scale(1); } 14% { transform: scale(1.16); } 26% { transform: scale(0.97); } }
+@keyframes mg-float { 0% { transform: translateY(0); opacity: 0; } 20%, 60% { opacity: 1; } 100% { transform: translateY(var(--y, -40px)); opacity: 0; } }
+@keyframes mg-dash { to { stroke-dashoffset: -1; } }
+@keyframes mg-march { to { stroke-dashoffset: -200px; } }
+@keyframes mg-drop { from { opacity: 0; transform: translateY(-34px); } }
+@keyframes mg-show { from { opacity: 0; } }
+@keyframes mg-hide { from { opacity: 1; } }
+/* Slides in from (--x, --y) */
+@keyframes mg-move { from { transform: translate(var(--x, 0), var(--y, 0)); } }
+/* Turning on a joint at (0, 0): settling from --a, or swinging between --a and --b */
+@keyframes mg-tilt { from { transform: rotate(var(--a)); } 45% { transform: rotate(calc(var(--a) * -0.45)); } 72% { transform: rotate(calc(var(--a) * 0.16)); } }
+@keyframes mg-swing { 0%, 100% { transform: rotate(var(--a)); } 50% { transform: rotate(var(--b)); } }
+@keyframes mg-scene { 0% { opacity: 0; } 4%, 94% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes mg-spin { to { transform: rotate(360deg); } }
+@keyframes mg-bob { 50% { transform: translateY(var(--y, -5px)); } }
+@keyframes mg-ripple { from { transform: scale(0.6); opacity: 0.7; } to { transform: scale(1.7); opacity: 0; } }
+@keyframes mg-breathe { 50% { opacity: 0.35; } }
+
+/* ───────── Horizon (HorizonScene.jsx) ─────────
+ * Entrance once the page is revealed ([data-live='true']): the globe rises into place. */
+.hz-globe {
+  -webkit-mask-image: linear-gradient(to top, transparent 20px, #000 230px);
+  mask-image: linear-gradient(to top, transparent 20px, #000 230px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hz-globe { opacity: 0; transform: translateY(120px); transition: transform 2.1s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.8s; }
+  .hz[data-live='true'] .hz-globe { opacity: 1; transform: none; }
+}
+
+/* ───────── Process scenes (StepScene.jsx) ───────── */
+.mg-loop-lens { transform: translate(196px, 74px); }
+.mg-needle { transform-box: view-box; transform-origin: 140px 128px; }
+@media (prefers-reduced-motion: no-preference) {
+  [data-play='true'] .mg-loop-lens { animation: lens var(--t) ease-in-out both; }
+  [data-play='true'] .mg-needle { animation: needle 3s cubic-bezier(0.4, 0, 0.2, 1) 0.6s both; }
+}
+@keyframes lens { 0% { transform: translate(40px, 128px); } 30% { transform: translate(78px, 72px); } 58% { transform: translate(142px, 88px); } 100% { transform: translate(196px, 74px); } }
+@keyframes needle { 0% { transform: rotate(-118deg); } 38% { transform: rotate(14deg); } 58% { transform: rotate(-30deg); } 78% { transform: rotate(8deg); } 100% { transform: rotate(0); } }
+
+/* ───────── Parts used by one page ───────── */
+/* Calculator: a slice of the ring filling in */
+.mg-arc { --mg: mg-arc; }
+/* 404: the star keeps circling */
+.mg-orbit { offset-rotate: 0deg; offset-distance: 66%; }
+/* A lens going over results and back */
+.mg-sweep { transform: translate(8px, -12px); }
+/* A place lit for as long as it is busy */
+.mg-lit { opacity: 0; }
+/* A flag: gathers and lets out from its pole */
+.mg-wave { transform-origin: 0 50%; }
+/* Closing band: a low sun, bottom right, and the rings of light it sends out */
+.dawn { --sun-x: 78%; }
+.dawn-ring, .dawn-sun { position: absolute; left: var(--sun-x); bottom: 0; border-radius: 999px; transform: translate(-50%, 50%); }
+.dawn-ring {
+  width: 76rem; aspect-ratio: 1; border: 1.5px solid rgb(214 154 51 / 0.42);
+  background: radial-gradient(closest-side, transparent 72%, rgb(255 255 255 / 0.4));
+  scale: calc(0.3 + var(--i) * 0.22); opacity: calc(0.9 - var(--i) * 0.22);
+}
+.dawn-sun {
+  width: 26rem; aspect-ratio: 1;
+  background: radial-gradient(closest-side, rgb(255 246 220 / 0.95), rgb(248 214 140 / 0.6) 34%, rgb(248 214 140 / 0.18) 62%, transparent);
+}
+@media (max-width: 40rem) { .dawn { --sun-x: 70%; } .dawn-ring { width: 46rem; } .dawn-sun { width: 18rem; } }
+@media (prefers-reduced-motion: no-preference) {
+  [data-play='true'] .mg-arc { animation: mg-arc var(--t) cubic-bezier(0.5, 0, 0.2, 1) var(--d) backwards; }
+  [data-play='true'] .mg-balance { animation: mg-balance var(--t) cubic-bezier(0.16, 1, 0.3, 1) var(--d) backwards; }
+  [data-play='true'] .mg-lit { animation: mg-lit var(--t) ease-in-out var(--d) both; }
+  [data-play='true'] .mg-sweep { animation: mg-sweep 5s ease-in-out infinite; }
+  [data-play='true'] .mg-wave { animation: mg-wave 1.9s ease-in-out infinite; }
+  [data-play='true'] .mg-orbit { animation: mg-orbit 14s linear infinite; }
+  .dawn[data-play='true'] .dawn-ring { animation: dawn-ring 14s linear calc(var(--i) * -3.5s) infinite; }
+  .dawn[data-play='true'] .dawn-sun { animation: dawn-sun 7s ease-in-out infinite; }
+}
+/* Industries: a pan of the scales, settling with the beam (.mg-tilt) */
+@keyframes mg-balance { from { transform: translateY(var(--y)); } 45% { transform: translateY(calc(var(--y) * -0.45)); } 72% { transform: translateY(calc(var(--y) * 0.16)); } }
+@keyframes mg-lit { 0%, 100% { opacity: 0; } 14%, 80% { opacity: 1; } }
+@keyframes mg-sweep { 0%, 100% { transform: translate(-15px, 6px); } 50% { transform: translate(12px, -14px); } }
+@keyframes mg-wave { 50% { transform: scaleX(0.82) skewY(7deg); } }
+@keyframes mg-arc { from { stroke-dasharray: 0 1; } }
+@keyframes mg-orbit { from { offset-distance: 66%; } to { offset-distance: 166%; } }
+@keyframes dawn-ring { 0% { scale: 0.16; opacity: 0; } 14% { opacity: 0.95; } 100% { scale: 1.1; opacity: 0; } }
+@keyframes dawn-sun { 50% { scale: 1.12; } }
+@keyframes lit { 0%, 34%, 100% { box-shadow: inset 0 0 0 1px rgb(240 194 104 / 0); } 8%, 20% { box-shadow: inset 0 0 0 2px rgb(240 194 104), 0 12px 28px -14px rgb(190 128 30 / 0.55); } }

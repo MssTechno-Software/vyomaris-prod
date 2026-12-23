@@ -2,7 +2,7 @@
 
 The corporate website for Vyomaris, covering SR&ED consulting, startup investment, grants and funding, and corporate finance advisory.
 
-The frontend is complete. There is no backend yet: the enquiry form and the Insights section run on clearly labelled mock data until real APIs exist.
+The frontend is complete. There is no backend yet: the enquiry form cannot send and asks visitors to email or call, and the Insights articles are served from `src/data/mock/` until a CMS is connected.
 
 ## Requirements
 - Node.js 20 or later (developed on Node 24)
@@ -27,12 +27,12 @@ Copy `.env.example` to `.env.local`. Every variable is public, because `VITE_*` 
 
 | Variable | Purpose | Default |
 |---|---|---|
-| `VITE_SITE_URL` | Canonical, Open Graph and sitemap URLs | `https://www.vyomoris.com` (placeholder) |
+| `VITE_SITE_URL` | Canonical, Open Graph, sitemap and robots.txt URLs | Pages use the address they are served from; the sitemap and robots.txt use `https://vyomaris.com` |
 | `VITE_API_BASE_URL` | Backend REST API. When empty, the site runs in **mock mode**. | empty |
 | `VITE_API_TIMEOUT_MS` | API request timeout | `15000` |
 | `VITE_ANALYTICS_ID` | Turns on the analytics boundary | empty (off) |
 
-In mock mode the contact form validates input and simulates a submission, but it **does not send or store anything**. The form and its success screen both say so.
+Without a backend the contact form validates input but **cannot send anything**. It says so and gives the official email and phone number.
 
 ## Deploying
 The site is a single-page app with clean URLs, so the host must rewrite unknown paths to `index.html`. Two rewrite configs are included:
@@ -46,16 +46,16 @@ For other hosts (Apache, Nginx, S3/CloudFront), add the equivalent rewrite.
 - Tailwind CSS 4: design tokens live in `src/styles/index.css`
 - React Router 8, with each route code-split
 - Motion, for UI transitions and the scroll-linked process timeline
-- No 3D libraries. Visuals are flat SVG/HTML illustrations, and there are optional photo slots (`src/assets/photos/`).
+- No 3D libraries. Visuals are SVG, HTML and 2D canvas illustrations, and there are optional photo slots (`src/assets/photos/`).
 - Lucide icons
-- Fonts are self-hosted through Fontsource: Newsreader for headlines, Geist for text
+- Fonts are self-hosted through Fontsource: Geist for headings and text
 
 ## Project structure
 
 ```
 src/
   components/
-    common/       Seo, PageHero, Breadcrumbs, OnThisPage, DocSection, Placeholder, Disclaimer…
+    common/       Seo, PageHero, Breadcrumbs, OnThisPage, DocSection, Disclaimer…
     ui/           Button, Eyebrow, Accordion
     navigation/   Header (with Services mega-menu), MobileMenu
     footer/       Footer
@@ -66,9 +66,9 @@ src/
   pages/          Home, About, Services (+ 3 detail pages), Industries, Process,
                   Insights (+ Article), Contact, Legal, NotFound
   layouts/        RootLayout
-  data/           site.js (company facts, placeholders), services, industries, process, navigation
+  data/           site.js (official contact details), services, industries, process, navigation
   data/fundingProgrammes.js  funding programmes and their filters (see the note at the top before updating)
-  data/mock/      insights.js (sample articles, flagged isSample)
+  data/mock/      insights.js (Insights articles, until a CMS is connected)
   services/       enquiries.js, insights.js: the integration boundaries
   lib/            config.js, api/client.js, api/errors.js, analytics.js, validation.js, format.js
   hooks/          useAsync, useScrolled
@@ -76,10 +76,9 @@ scripts/          generate-sitemap.mjs
 docs/             research, architecture, launch checklist, QA report
 ```
 
-## Finding placeholder content
-- In the UI, placeholder values have a dashed gold underline. In code, they use the `<Placeholder>` component.
-- In `src/data/site.js`, placeholder values are wrapped in `[brackets]`.
-- To list them all, search the code for `[` inside strings, or for `Placeholder`.
+## Company information
+- The official address, emails and phone are in `src/data/site.js`. Every page, form message and structured data block reads them from there (`index.html` repeats an email and the phone in its `<noscript>` text).
+- Publish only information Vyomaris has confirmed. Leave a detail out rather than adding a placeholder.
 
 See `docs/03-launch-checklist.md` for the full list of information Vyomaris needs to supply.
 

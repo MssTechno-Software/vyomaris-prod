@@ -1,7 +1,5 @@
 @import 'tailwindcss';
 @import '@fontsource-variable/geist';
-@import '@fontsource-variable/newsreader/opsz.css';
-@import '@fontsource-variable/newsreader/opsz-italic.css';
 
 /* ───────────────────────── Design tokens ───────────────────────── */
 @theme {
@@ -9,46 +7,49 @@
      one line in both English and French (measured); below it the menu button is used. */
   --breakpoint-nav: 74rem;
 
-  /* Neutrals */
+  /* The palette follows the logo, in the logo's own proportions. Its ink is about half deep navy (the
+     letters), a third gold (the V, the trail and the star) and a tenth sky blue (the ribbon), all on
+     white. So here: white and pearl grounds, navy type, gold for warmth, and the ribbon blue kept for
+     what can be pressed. Tints alternate cool and warm like the two arms of the V. */
+
+  /* Grounds */
   --color-paper: #ffffff;
-  --color-ivory: #f8f5ed;
-  --color-sand: #efe7d9;          /* warm beige */
-  --color-sage: #e6eee8;
-  --color-mist: #f1f2ef;          /* light neutral grey */
-  --color-line: #dcd7cb;          /* warm hairline on light surfaces */
+  --color-cloud: #f5f7fa;         /* pearl */
+  --color-sky: #eaf5fc;           /* the ribbon, as a tint */
+  --color-sand: #fbf6ea;          /* the gold, as a tint */
+  --color-mist: #f1f4f8;
+  --color-line: #dfe5ec;          /* hairline */
 
   /* Text */
-  --color-ink: #202c30;
-  --color-slate: #52605c;         /* secondary text: AA on white, ivory, beige, sage */
+  --color-ink: #11264a;           /* the logo's letters */
+  --color-slate: #55637a;         /* secondary text: AA on every ground */
 
-  /* Brand colours */
-  --color-forest: #174b43;        /* deep green */
-  --color-forest-deep: #10372f;
-  --color-emerald: #397d68;
-  --color-emerald-ink: #2f6b58;   /* emerald for text on light surfaces */
-  --color-teal: #173d46;          /* dark teal */
-  --color-teal-deep: #0f2c33;
-  --color-navy: #243747;
-  --color-navy-deep: #1a2936;
-  --color-champagne: #d8bc8a;
-  --color-champagne-soft: #f1e6d1;
+  /* Ribbon blue: actions and links */
+  --color-blue: #0b74c5;          /* fills that carry white text */
+  --color-blue-deep: #075b9e;     /* hover */
+  --color-blue-ink: #0967b0;      /* links and text on light grounds */
+  --color-aqua: #38b4ea;          /* the ribbon's highlight: lines and light, never text */
 
-  /* Legacy aliases (kept so older class names map onto the new palette) */
-  --color-teal-soft: #e6eee8;
-  --color-gold: #d8bc8a;
-  --color-gold-ink: #7a5a28;      /* bronze: champagne family, AA as text on light */
-  --color-gold-soft: #f1e6d1;
+  /* Letter navy: small, solid details only */
+  --color-navy: #16386b;
+  --color-navy-deep: #0f2850;
+
+  /* Gold */
+  --color-gold: #f0c268;
+  --color-gold-soft: #fcf1d8;
+  --color-gold-ink: #80560f;      /* gold as text: AA on every ground */
 
   --color-danger: #a8322d;
-  --color-success: #2f6b58;
+  --color-success: #2f7546;       /* the logo's leaf */
 
-  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-display: 'Newsreader Variable', ui-serif, Georgia, serif;
+  /* One family throughout, as on Apple's own pages: weight and tracking do the work. */
+  --font-sans: 'Geist Variable', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Geist Variable', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 
-  --shadow-soft: 0 1px 2px rgb(32 44 48 / 0.05), 0 10px 28px -14px rgb(32 44 48 / 0.18);
-  --shadow-lift: 0 2px 4px rgb(32 44 48 / 0.05), 0 28px 56px -24px rgb(23 75 67 / 0.35);
+  --shadow-soft: 0 1px 2px rgb(22 56 107 / 0.04), 0 14px 34px -16px rgb(22 56 107 / 0.16);
+  --shadow-lift: 0 2px 4px rgb(22 56 107 / 0.04), 0 30px 60px -26px rgb(22 56 107 / 0.26);
 }
 
 /* ───────────────────────── Base ───────────────────────── */
@@ -63,7 +64,7 @@
   /* Entrance animations translate content sideways: never let that create a horizontal scrollbar. */
   html, body { overflow-x: clip; }
   body {
-    @apply bg-ivory text-ink font-sans;
+    @apply bg-cloud text-ink font-sans;
     font-size: 1.0625rem;
     line-height: 1.65;
     font-feature-settings: 'ss01', 'cv11';
@@ -72,13 +73,12 @@
     @apply text-ink;
     text-wrap: balance;
   }
-  /* Display headlines are set entirely in Newsreader (optical sizing on). */
-  h1, h2 { font-family: var(--font-display); font-optical-sizing: auto; }
+  h1, h2 { font-family: var(--font-display); }
   p { text-wrap: pretty; }
-  ::selection { background: var(--color-gold-soft); color: var(--color-ink); }
+  ::selection { background: #cdeafa; color: var(--color-ink); }
 
   :focus-visible {
-    outline: 2px solid var(--color-emerald);
+    outline: 2px solid var(--color-blue);
     outline-offset: 3px;
     border-radius: 6px;
   }
@@ -87,24 +87,24 @@
 /* ───────────────────────── Typography utilities ───────────────────────── */
 @utility text-display {
   font-family: var(--font-display);
-  font-size: clamp(2.6rem, 1.55rem + 3.4vw, 4.75rem);
-  line-height: 1.02;
-  letter-spacing: -0.026em;
-  font-weight: 460;
+  font-size: clamp(2.5rem, 1.5rem + 3.2vw, 4.5rem);
+  line-height: 1.03;
+  letter-spacing: -0.042em;
+  font-weight: 620;
 }
 @utility text-h1 {
   font-family: var(--font-display);
-  font-size: clamp(2.4rem, 1.5rem + 3.3vw, 4.4rem);
-  line-height: 1.05;
-  letter-spacing: -0.022em;
-  font-weight: 460;
+  font-size: clamp(2.25rem, 1.45rem + 2.9vw, 4rem);
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+  font-weight: 620;
 }
 @utility text-h2 {
   font-family: var(--font-display);
-  font-size: clamp(1.95rem, 1.35rem + 2.1vw, 3.4rem);
+  font-size: clamp(1.85rem, 1.35rem + 1.8vw, 3rem);
   line-height: 1.1;
-  letter-spacing: -0.018em;
-  font-weight: 460;
+  letter-spacing: -0.034em;
+  font-weight: 620;
 }
 @utility text-h3 {
   font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
@@ -120,9 +120,8 @@
 /* Pull-quote voice (whole sentences only, never single accent words) */
 @utility quote {
   font-family: var(--font-display);
-  font-style: italic;
-  font-weight: 350;
-  letter-spacing: -0.01em;
+  font-weight: 480;
+  letter-spacing: -0.02em;
 }
 @utility measure { max-width: 68ch; }
 
@@ -136,21 +135,61 @@
   @media (width >= 80rem) { padding-inline: 2.5rem; }
 }
 @utility section-y {
-  padding-block: clamp(5rem, 3.5rem + 6vw, 10rem);
+  padding-block: clamp(4.5rem, 3rem + 5.5vw, 8.5rem);
 }
 
-/* Dark sections: text and link colours tuned for forest, navy, teal and emerald */
-@utility on-dark {
-  color: #ffffff;
-  & :where(h1, h2, h3, h4) { color: #ffffff; }
-  & :focus-visible { outline-color: var(--color-champagne); }
+/* ───────────────────────── Heroes: one screen, whole ─────────────────────────
+   Every page opens with a hero that fills the screen and fits inside it: the headline, the buttons and the
+   visual are all in view without scrolling. From the two-column width up, type, gaps and visuals are sized by
+   the height of the screen as well as its width (svh), so a short laptop gets smaller type, not cut-off buttons. */
+@utility hero {
+  padding-top: 6.25rem;
+  padding-bottom: 3.5rem;
+  @media (width >= 48rem) { padding-top: 8.25rem; padding-bottom: 4.5rem; }
+  @media (width >= 64rem) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: min(100svh, 64rem);
+    padding-top: clamp(6rem, 4.6rem + 4svh, 8.5rem);
+    padding-bottom: clamp(1.5rem, 4svh, 4.5rem);
+  }
 }
-
-/* Placeholder content marker: dashed underline so editors can spot replaceable copy */
-@utility placeholder-mark {
-  text-decoration: underline dashed var(--color-gold);
-  text-underline-offset: 4px;
-  text-decoration-thickness: 1px;
+@utility hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 1.5rem + 3vw, 3.5rem);
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+  font-weight: 620;
+  text-wrap: balance;
+  @media (width >= 64rem) { font-size: clamp(2.3rem, min(1.1rem + 2.7vw, 7.6svh), 4.1rem); }
+}
+/* For the narrower text column of the split heroes. --fit scales a long headline down so it keeps to four lines. */
+@utility hero-title-split {
+  font-family: var(--font-display);
+  font-size: calc(clamp(2.2rem, 1.5rem + 3vw, 3.5rem) * var(--fit, 1));
+  line-height: 1.06;
+  letter-spacing: -0.034em;
+  font-weight: 620;
+  text-wrap: balance;
+  @media (width >= 64rem) { font-size: calc(clamp(2rem, min(1.1rem + 2.1vw, 6.9svh), 3.5rem) * var(--fit, 1)); }
+}
+@utility hero-lead {
+  font-size: clamp(1.06rem, 1rem + 0.4vw, 1.25rem);
+  line-height: 1.55;
+  letter-spacing: -0.005em;
+  @media (width >= 64rem) { font-size: clamp(1rem, min(0.95rem + 0.32vw, 2.55svh), 1.3rem); }
+}
+/* Gaps inside a hero */
+@utility mt-fit { margin-top: clamp(0.8rem, 2.6svh, 1.75rem); }
+@utility mt-fit-lg { margin-top: clamp(1.1rem, 3.9svh, 2.5rem); }
+/* A visual of a fixed shape (--ratio is width / height): as wide as its column, unless that is too tall for the screen.
+   --above is what the header, breadcrumbs and padding take from the screen's height */
+@utility hero-visual {
+  width: 100%;
+  margin-inline: auto;
+  @media (48rem <= width < 64rem) { max-width: clamp(26rem, (100svh - 44rem) * var(--ratio, 1), 42rem); }
+  @media (width >= 64rem) { max-width: calc((min(100svh, 64rem) - var(--above, 9rem)) * var(--ratio, 1)); }
 }
 
 /* ───────────────────────── Long-form prose (articles) ───────────────────────── */
@@ -164,7 +203,7 @@
 }
 .prose-vy blockquote {
   @apply border-l-2 border-gold pl-6 text-[1.35rem] leading-snug;
-  font-family: var(--font-display); font-style: italic; font-weight: 350;
+  font-family: var(--font-display); font-weight: 480; letter-spacing: -0.02em;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -178,44 +217,117 @@
 
 @keyframes loadbar { 0% { transform: translateX(-100%); } 100% { transform: translateX(300%); } }
 
-/* ───────────────────────── Liquid glass (use sparingly) ───────────────────────── */
-/* Light glass: over photography and light surfaces. Text inside stays ink for contrast. */
+/* ───────────────────────── Glass ─────────────────────────
+ * glass, glass-soft and glass-strong blur what is behind them: use them over imagery, colour or moving
+ * content. `card` has the same look without the blur, for the many surfaces that sit on a plain ground,
+ * where blurring would cost frames and show nothing. */
 @utility glass {
-  background: linear-gradient(180deg, rgb(255 255 255 / 0.78), rgb(255 255 255 / 0.62));
-  -webkit-backdrop-filter: blur(18px) saturate(1.7);
-  backdrop-filter: blur(18px) saturate(1.7);
-  border: 1px solid rgb(255 255 255 / 0.7);
+  background: linear-gradient(165deg, rgb(255 255 255 / 0.84), rgb(255 255 255 / 0.58) 60%, rgb(255 255 255 / 0.72));
+  -webkit-backdrop-filter: blur(24px) saturate(1.7);
+  backdrop-filter: blur(24px) saturate(1.7);
+  border: 1px solid rgb(255 255 255 / 0.85);
   box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.9),
-    inset 0 -1px 0 rgb(255 255 255 / 0.25),
-    0 1px 2px rgb(16 55 47 / 0.06),
-    0 18px 40px -18px rgb(16 55 47 / 0.35);
+    inset 0 1px 0 rgb(255 255 255 / 0.95),
+    0 0 0 1px rgb(22 56 107 / 0.045),
+    0 1px 2px rgb(22 56 107 / 0.04),
+    0 22px 48px -22px rgb(22 56 107 / 0.22);
 }
 /* Soft glass: barely-there frosting for light surfaces (chips, sticky bars, indexes). */
 @utility glass-soft {
-  background: rgb(255 255 255 / 0.55);
-  -webkit-backdrop-filter: blur(14px) saturate(1.5);
-  backdrop-filter: blur(14px) saturate(1.5);
-  border: 1px solid rgb(255 255 255 / 0.75);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.9), 0 8px 24px -16px rgb(32 44 48 / 0.25);
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.8), rgb(255 255 255 / 0.56));
+  -webkit-backdrop-filter: blur(18px) saturate(1.6);
+  backdrop-filter: blur(18px) saturate(1.6);
+  border: 1px solid rgb(255 255 255 / 0.9);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.95), 0 0 0 1px rgb(22 56 107 / 0.05), 0 10px 26px -16px rgb(22 56 107 / 0.22);
 }
 /* Strong glass: for forms and long reading over colour. Near-opaque so text and inputs stay crisp. */
 @utility glass-strong {
-  background: linear-gradient(180deg, rgb(255 255 255 / 0.93), rgb(248 245 237 / 0.9));
-  -webkit-backdrop-filter: blur(24px) saturate(1.6);
-  backdrop-filter: blur(24px) saturate(1.6);
-  border: 1px solid rgb(255 255 255 / 0.8);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 1), 0 40px 80px -40px rgb(16 55 47 / 0.55);
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.95), rgb(250 252 255 / 0.88));
+  -webkit-backdrop-filter: blur(28px) saturate(1.6);
+  backdrop-filter: blur(28px) saturate(1.6);
+  border: 1px solid rgb(255 255 255 / 0.95);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 1), 0 0 0 1px rgb(22 56 107 / 0.045), 0 40px 80px -44px rgb(22 56 107 / 0.32);
 }
-/* Dark glass: over deep green / navy sections and dark imagery. */
-@utility glass-dark {
-  background: linear-gradient(180deg, rgb(255 255 255 / 0.11), rgb(255 255 255 / 0.05));
-  -webkit-backdrop-filter: blur(20px) saturate(1.5);
-  backdrop-filter: blur(20px) saturate(1.5);
-  border: 1px solid rgb(255 255 255 / 0.14);
+/* Glass look for cards on a plain ground (no blur). */
+@utility card {
+  background: linear-gradient(165deg, rgb(255 255 255 / 1), rgb(255 255 255 / 0.78));
+  border: 1px solid rgb(255 255 255 / 0.95);
   box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.14),
-    0 24px 60px -28px rgb(0 0 0 / 0.55);
+    0 0 0 1px rgb(22 56 107 / 0.055),
+    0 1px 2px rgb(22 56 107 / 0.035),
+    0 18px 40px -24px rgb(22 56 107 / 0.2);
+}
+/* The same card, washed with one of the logo's two colours. */
+@utility card-sky {
+  background: radial-gradient(130% 100% at 100% 0%, rgb(120 208 246 / 0.34), transparent 62%), linear-gradient(165deg, #ffffff, #eaf5fc);
+  border: 1px solid rgb(255 255 255 / 0.95);
+  box-shadow: 0 0 0 1px rgb(11 116 197 / 0.09), 0 1px 2px rgb(22 56 107 / 0.035), 0 18px 40px -24px rgb(11 116 197 / 0.26);
+}
+@utility card-gold {
+  background: radial-gradient(130% 100% at 100% 0%, rgb(247 214 140 / 0.46), transparent 62%), linear-gradient(165deg, #ffffff, #fcf3de);
+  border: 1px solid rgb(255 255 255 / 0.95);
+  box-shadow: 0 0 0 1px rgb(178 124 32 / 0.12), 0 1px 2px rgb(122 82 16 / 0.04), 0 18px 40px -24px rgb(178 124 32 / 0.34);
+}
+@utility card-hover {
+  transition: translate 0.5s var(--ease-out-expo), box-shadow 0.5s var(--ease-out-expo);
+  &:hover {
+    translate: 0 -4px;
+    box-shadow:
+      0 0 0 1px rgb(22 56 107 / 0.07),
+      0 2px 4px rgb(22 56 107 / 0.04),
+      0 32px 60px -28px rgb(22 56 107 / 0.32);
+  }
+}
+
+/* ───────────────────────── Gloss: the few solid surfaces, lit from above ───────────────────────── */
+@utility gloss-blue {
+  background: linear-gradient(180deg, #1280d2, #0b74c5 45%, #0868b4);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.32), 0 1px 2px rgb(7 91 158 / 0.24), 0 12px 24px -12px rgb(11 116 197 / 0.55);
+}
+@utility gloss-gold {
+  background: linear-gradient(180deg, #fbdf9f, #f0c268 55%, #e9b552);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.75), 0 1px 2px rgb(122 82 16 / 0.18), 0 12px 24px -14px rgb(190 128 30 / 0.6);
+}
+
+/* Icon tiles: rounded squares lit from above, like app icons. Set the size with size-*. */
+@utility tile {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 27%;
+  color: #ffffff;
+  background: radial-gradient(120% 86% at 28% -6%, rgb(196 240 255 / 0.85), transparent 60%), linear-gradient(165deg, #46bdee, #1489d6 52%, #0a6cba);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.65), inset 0 0 0 1px rgb(255 255 255 / 0.12), 0 10px 20px -11px rgb(11 116 197 / 0.6);
+}
+@utility tile-gold {
+  color: #4a3006;
+  background: radial-gradient(120% 86% at 28% -6%, rgb(255 252 236 / 0.95), transparent 60%), linear-gradient(165deg, #fbe3a8, #f0c268 55%, #dfa53f);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.85), inset 0 0 0 1px rgb(255 255 255 / 0.18), 0 10px 20px -11px rgb(190 128 30 / 0.62);
+}
+@utility tile-navy {
+  color: #ffffff;
+  background: radial-gradient(120% 86% at 28% -6%, rgb(150 196 244 / 0.7), transparent 60%), linear-gradient(165deg, #48719f, #24508a 50%, #16386b);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.45), inset 0 0 0 1px rgb(255 255 255 / 0.1), 0 10px 20px -11px rgb(22 56 107 / 0.6);
+}
+@utility tile-glass {
+  color: var(--color-blue-ink);
+  background: linear-gradient(165deg, #ffffff, #e4f2fb);
+  box-shadow: inset 0 1px 0 #ffffff, 0 0 0 1px rgb(11 116 197 / 0.12), 0 10px 20px -13px rgb(11 116 197 / 0.45);
+}
+
+/* ───────────────────────── Grounds: soft light for whole sections ───────────────────────── */
+@utility ground-cloud {
+  background: radial-gradient(56rem 34rem at -8% 0%, rgb(56 180 234 / 0.1), transparent 70%), radial-gradient(50rem 34rem at 108% 100%, rgb(240 194 104 / 0.14), transparent 70%), var(--color-cloud);
+}
+@utility ground-sky {
+  background: radial-gradient(58rem 38rem at 102% -4%, rgb(56 180 234 / 0.22), transparent 70%), radial-gradient(50rem 34rem at -8% 104%, rgb(240 194 104 / 0.13), transparent 70%), linear-gradient(180deg, #f1f9fe, #e8f4fc);
+}
+@utility ground-sand {
+  background: radial-gradient(54rem 36rem at -4% -4%, rgb(247 216 146 / 0.36), transparent 70%), radial-gradient(52rem 36rem at 106% 104%, rgb(56 180 234 / 0.14), transparent 70%), linear-gradient(180deg, #fdf9ef, #fbf6ea);
+}
+/* First light over the horizon: sky above, gold below. For closing bands. */
+@utility ground-dawn {
+  background: radial-gradient(70rem 30rem at 50% 112%, rgb(247 210 128 / 0.5), transparent 70%), linear-gradient(180deg, #f5f9fd, #e9f5fc 50%, #fbf3df);
 }
 
 /* Animated underline for text links: grows from the left on hover / focus. */
@@ -231,7 +343,7 @@
 
 /* Data-flow dashes along connector lines. */
 @keyframes dashflow { to { stroke-dashoffset: -64; } }
-/* Soft light that drifts across emerald / navy bands. */
+/* Soft light that drifts across section grounds. */
 @keyframes drift {
   0%, 100% { transform: translate3d(-6%, 0, 0) scale(1); }
   50% { transform: translate3d(6%, -4%, 0) scale(1.08); }

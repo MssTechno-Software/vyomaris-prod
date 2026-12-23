@@ -29,7 +29,7 @@ export default function KnowledgeArticle() {
         <Seo title={t('article.notFound')} noindex />
         <h1 className="text-h1">{t('article.notFound')}</h1>
         <p className="mt-4 text-slate">{t('article.notFoundBody')}</p>
-        <Link to="/insights/knowledge-lab" className="mt-8 inline-flex font-medium text-forest underline decoration-champagne decoration-2 underline-offset-[6px]">{t('article.back')}</Link>
+        <Link to="/insights/knowledge-lab" className="mt-8 inline-flex font-medium text-blue-ink underline decoration-gold decoration-2 underline-offset-[6px]">{t('article.back')}</Link>
       </div>
     )
   }
@@ -42,7 +42,7 @@ export default function KnowledgeArticle() {
     <>
       <Seo title={a.title} description={a.summary} type="article" noindex={a.isSample} />
       <article>
-        <header className="bg-[linear-gradient(to_bottom,var(--color-ivory)_78%,transparent_78%)] pt-32 md:pt-40">
+        <header className="bg-[linear-gradient(to_bottom,var(--color-cloud)_78%,transparent_78%)] pt-32 md:pt-40">
           <div className="container-x">
             <div className="mx-auto max-w-3xl">
               <Breadcrumbs items={[
@@ -68,10 +68,10 @@ export default function KnowledgeArticle() {
           <div className="mx-auto max-w-[40rem] py-16 md:py-20">
             {/* Key takeaways: a glass panel over soft light, read first */}
             <FadeUp className="relative isolate">
-              <div aria-hidden className="pointer-events-none absolute -inset-3 -z-10 rounded-[2rem] bg-[linear-gradient(135deg,var(--color-sage),var(--color-champagne-soft))]" />
+              <div aria-hidden className="pointer-events-none absolute -inset-3 -z-10 rounded-[2rem] bg-[linear-gradient(135deg,var(--color-sky),var(--color-gold-soft))]" />
               <aside aria-labelledby="takeaways-h" className="glass rounded-[1.5rem] p-6 sm:p-7">
                 <h2 id="takeaways-h" className="flex items-center gap-2.5 font-sans text-[1rem] font-semibold">
-                  <span className="grid size-8 place-items-center rounded-lg bg-forest text-champagne"><Lightbulb aria-hidden className="size-4" strokeWidth={1.8} /></span>
+                  <span className="tile tile-gold size-8"><Lightbulb aria-hidden className="size-4" strokeWidth={1.8} /></span>
                   {t('article.takeaways')}
                 </h2>
                 <ul className="mt-4 grid gap-2.5">
@@ -91,12 +91,12 @@ export default function KnowledgeArticle() {
       </article>
 
       {more.length > 0 && (
-        <section className="relative isolate overflow-hidden bg-[linear-gradient(180deg,var(--color-paper),var(--color-sage))] pb-24" aria-labelledby="kl-more-h">
+        <section className="relative isolate overflow-hidden bg-[linear-gradient(180deg,var(--color-paper),var(--color-sky))] pb-24" aria-labelledby="kl-more-h">
           <div className="container-x">
             <div className="mx-auto max-w-6xl border-t border-line pt-14">
               <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
                 <h2 id="kl-more-h" className="text-[1.6rem]">{t('article.more')}</h2>
-                <Link to="/insights/knowledge-lab" className="font-medium text-forest underline decoration-champagne decoration-2 underline-offset-[6px] transition-[text-decoration-color] duration-300 hover:decoration-forest">{t('article.back')}</Link>
+                <Link to="/insights/knowledge-lab" className="font-medium text-blue-ink underline decoration-gold decoration-2 underline-offset-[6px] transition-[text-decoration-color] duration-300 hover:decoration-blue-ink">{t('article.back')}</Link>
               </div>
               <ul className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
                 {more.map((r) => <li key={r.slug}><KnowledgeCard entry={r} /></li>)}

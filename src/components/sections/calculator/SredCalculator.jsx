@@ -51,7 +51,7 @@ function Totals({ live, className = '' }) {
       </div>
       <div>
         <dt className="text-sm text-slate">{t('form.spend.qualified')}</dt>
-        <dd className="mt-0.5 text-[1.15rem] font-medium tabular-nums text-forest">{f.money(qualified)}</dd>
+        <dd className="mt-0.5 text-[1.15rem] font-medium tabular-nums text-blue-ink">{f.money(qualified)}</dd>
       </div>
     </dl>
   )
@@ -171,11 +171,11 @@ export default function SredCalculator() {
   )
 
   return (
-    <section id="calculator" className="relative isolate scroll-mt-20 overflow-hidden bg-sage section-y" aria-labelledby="calc-h">
+    <section id="calculator" className="relative isolate scroll-mt-20 overflow-hidden bg-sky section-y" aria-labelledby="calc-h">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute -left-32 top-10 size-[38rem] rounded-full bg-[radial-gradient(closest-side,rgb(255_255_255/0.85),transparent)]" />
-        <div className="absolute -right-40 bottom-0 size-[44rem] rounded-full bg-[radial-gradient(closest-side,rgb(216_188_138/0.3),transparent)]" />
-        <div className="absolute left-1/3 top-1/3 size-[30rem] rounded-full bg-[radial-gradient(closest-side,rgb(57_125_104/0.14),transparent)]" />
+        <div className="absolute -right-40 bottom-0 size-[44rem] rounded-full bg-[radial-gradient(closest-side,rgb(240_194_104/0.3),transparent)]" />
+        <div className="absolute left-1/3 top-1/3 size-[30rem] rounded-full bg-[radial-gradient(closest-side,rgb(56_180_234/0.14),transparent)]" />
       </div>
       <div className="container-x">
         <Stagger className="grid gap-6 lg:grid-cols-12 lg:items-end">
@@ -184,7 +184,7 @@ export default function SredCalculator() {
             <StaggerItem as="h2" id="calc-h" className="text-h2 mt-3">{t('form.title')}</StaggerItem>
           </div>
           <StaggerItem as="p" className="flex gap-2.5 text-slate lg:col-span-5">
-            <LockKeyhole aria-hidden className="mt-1 size-4 shrink-0 text-forest" />{t('form.lead')}
+            <LockKeyhole aria-hidden className="mt-1 size-4 shrink-0 text-blue-ink" />{t('form.lead')}
           </StaggerItem>
         </Stagger>
 
@@ -195,11 +195,11 @@ export default function SredCalculator() {
               <p className="text-sm text-slate">{t('form.stepOf', { n: step + 1, total: steps.length })}</p>
               <nav aria-label={t('form.progress')} className="mt-4">
                 <div aria-hidden className="mb-5 h-1 overflow-hidden rounded-full bg-ink/8 lg:hidden">
-                  <motion.div className="h-full rounded-full bg-forest" animate={{ width: `${((step + 1) / steps.length) * 100}%` }} transition={{ duration: 0.6, ease: EASE }} />
+                  <motion.div className="h-full rounded-full bg-blue" animate={{ width: `${((step + 1) / steps.length) * 100}%` }} transition={{ duration: 0.6, ease: EASE }} />
                 </div>
                 <ol className="relative grid grid-cols-3 gap-2 lg:grid-cols-1 lg:gap-0">
                   <span aria-hidden className="absolute bottom-5 left-[1.1875rem] top-5 hidden w-px bg-ink/10 lg:block">
-                    <motion.span className="block w-full origin-top bg-forest" animate={{ height: `${(step / (steps.length - 1)) * 100}%` }} transition={{ duration: 0.7, ease: EASE }} />
+                    <motion.span className="block w-full origin-top bg-blue" animate={{ height: `${(step / (steps.length - 1)) * 100}%` }} transition={{ duration: 0.7, ease: EASE }} />
                   </span>
                   {steps.map((label, i) => {
                     const done = i < step || (i === 2 && status === 'done')
@@ -213,7 +213,7 @@ export default function SredCalculator() {
                           className={`group flex w-full flex-col items-start gap-2 rounded-xl text-left lg:flex-row lg:items-center lg:gap-3.5 ${Tag === 'button' ? 'cursor-pointer' : ''}`}
                         >
                           <span className={`relative grid size-10 shrink-0 place-items-center rounded-full text-sm font-medium tabular-nums ring-1 transition-[background-color,color,box-shadow] duration-500 ${
-                            active ? 'bg-forest text-white ring-forest shadow-[0_0_0_6px_rgb(23_75_67/0.12)]' : done ? 'bg-white text-forest ring-forest/40' : 'bg-white/70 text-slate ring-line'
+                            active ? 'gloss-blue text-white ring-blue shadow-[0_0_0_6px_rgb(11_116_197/0.12)]' : done ? 'bg-white text-blue-ink ring-blue/40' : 'bg-white/70 text-slate ring-line'
                           }`}>
                             {done && !active ? <Check aria-hidden className="size-4" strokeWidth={2.2} /> : i + 1}
                           </span>
@@ -324,11 +324,11 @@ export default function SredCalculator() {
                         <div className="relative mx-auto size-20">
                           <motion.span
                             aria-hidden
-                            className="absolute inset-0 rounded-full border-2 border-forest/15 border-t-forest"
+                            className="absolute inset-0 rounded-full border-2 border-blue/15 border-t-blue"
                             animate={reduce ? {} : { rotate: 360 }}
                             transition={{ duration: 1, repeat: Infinity, ease: 'linear' }}
                           />
-                          <span aria-hidden className="absolute inset-3 rounded-full bg-[radial-gradient(closest-side,rgb(216_188_138/0.5),transparent)]" />
+                          <span aria-hidden className="absolute inset-3 rounded-full bg-[radial-gradient(closest-side,rgb(240_194_104/0.5),transparent)]" />
                         </div>
                         <p ref={headRef} tabIndex={-1} className="mt-6 text-[1.1rem] font-medium text-ink focus:outline-none">{t('form.calculating')}</p>
                       </div>

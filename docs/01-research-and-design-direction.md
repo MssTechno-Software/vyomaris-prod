@@ -39,7 +39,7 @@ Also considered: McKinsey, Deloitte Digital and boutique consulting sites (edito
 
 ## 2. Brand identity
 
-**Name meaning (working concept).** _Vyoma_ means sky or space (Sanskrit), and _-oris_ gives the name a Latin, institutional feel. The idea is perspective: seeing a company's innovation from above, across research, funding and delivery.
+**Name meaning (working concept, not confirmed by Vyomaris and not used on the site).** _Vyoma_ means sky or space (Sanskrit), and _-oris_ gives the name a Latin, institutional feel. The idea is perspective: seeing a company's innovation from above, across research, funding and delivery.
 
 **Positioning line (placeholder, to be approved):** "Where research, funding and finance move as one."
 
@@ -53,52 +53,59 @@ The first version was white-first, with a Three.js hero. It was replaced after c
 
 ### Colour tokens
 
+Light surfaces and a clear blue, with every colour taken from the logo. Tokens live in `src/styles/index.css`.
+
 | Token | Hex | Use |
 |---|---|---|
-| `forest` | #174B43 | Primary brand colour, buttons, SR&ED sections |
-| `emerald` | #397D68 | CTA band, highlights (white text only: 4.9:1) |
-| `emerald-ink` | #2F6B58 | Emerald text on light backgrounds |
-| `teal` | #173D46 | Dark surfaces |
-| `navy` | #243747 | Footer, accents |
-| `champagne` | #D8BC8A | Funding sections, buttons on dark surfaces, accents (ink on champagne 7.8:1) |
-| `ivory` | #F8F5ED | Page background, home hero |
-| `sage` | #E6EEE8 | Industries, inner-page heroes, Contact |
-| `sand` | #EFE7D9 | Funding sections |
-| `paper` | #FFFFFF | Reading surfaces, cards |
-| `ink` | #202C30 | Text |
-| `slate` | #52605C | Secondary text (AA on every light surface) |
-| `gold-ink` | #7A5A28 | Small labels on light surfaces (AA) |
+| `paper` | #FFFFFF | Page background, reading surfaces, cards |
+| `cloud` | #F5F7FA | Quiet section background |
+| `sky` | #EAF5FC | SR&ED sections, inner-page heroes |
+| `sand` | #FBF6EA | Funding sections |
+| `ink` | #11264A | Text and headings |
+| `slate` | #55637A | Secondary text |
+| `blue` | #0B74C5 | Primary buttons, SR&ED |
+| `blue-ink` | #0967B0 | Links on light surfaces |
+| `aqua` | #38B4EA | Highlights in illustrations |
+| `navy` | #16386B | Corporate finance |
+| `gold` | #F0C268 | Funding, accents (dark text only) |
+| `gold-ink` | #80560F | Small labels on light surfaces |
 
-**Section colours:** hero ivory or sage; SR&ED forest; funding sand or champagne; corporate finance ivory; industries sage; process alternates; CTA emerald; footer navy. On a dark surface, champagne is used only on forest, navy and teal, never on emerald.
+**One colour per practice, everywhere:** SR&ED blue, funding gold, corporate finance navy. Sections alternate cool and warm, like the two arms of the logo's V.
+
+**Finish:** glass surfaces (`glass`, `glass-soft`, `glass-strong`), softly lit cards (`card`, `card-sky`, `card-gold`) and app-style icon tiles (`tile`).
 
 ### Typography
-- **Newsreader** (variable) sets h1/h2 at weight 460, with no single-word italic accents.
-- **Geist** (variable) is used for body text, UI and h3 headings.
-- Both fonts are self-hosted through Fontsource.
-- Labels are sentence case, with no all-caps eyebrows or mono labels.
+- **Geist** (variable) sets headings, body text and UI. It is self-hosted through Fontsource.
+- Labels are sentence case.
 
 ### Layout
 - Max container width is 1240px.
 - A 12-column grid uses asymmetric splits.
 - On Home, three colour-coded service tiles overlap the edge between the hero and the next section.
+- Every inner-page hero fits one laptop screen: the `hero`, `hero-title`, `hero-lead` and `hero-visual` utilities size type, gaps and visuals by the height of the screen as well as its width. On phones and upright tablets the visual follows the text.
 
 ### Motion
-- **One orchestrated moment:** the homepage hero entrance.
-- Everything else answers user actions (tabs, accordions, menus, form states).
+- A branded loader plays in full on the first visit of a session and briefly after that.
+- Each page has its own kind of motion, drawn from what the page says: a turning globe on Home, the claim cycle on SR&ED, money moving between buildings on Funding, a live financial model on Corporate finance, and so on.
+- Animation classes are in `src/styles/motion.css`. They run only while a scene is on screen, and every picture is complete without them.
 - `prefers-reduced-motion` is respected.
 
 ## 4. Imagery
 
-No 3D. All visuals are flat illustrations, diagrams or photography that relate to the business:
+No 3D libraries. Visuals are SVG, HTML or canvas illustrations, or photography:
 
-| Where | Visual |
+| Where | Visual (in `src/components/visuals/` unless noted) |
 |---|---|
-| Home hero | `HeroWorkbench`: an experiment log, a code editor and a funding application on a forest panel |
-| Home and SR&ED | `EvidenceTrail`: from technical uncertainty to a documented claim |
-| Funding | `HeroFundingDesk` on the home page; `FundingPath` application stages |
-| Corporate finance | `HeroFinanceDesk`, `GrowthSculpture`, `CapitalFlow` |
-| About | `MeetingTable`: a top-down editorial illustration |
-| Insights | `ArticleArt`: category-coloured covers |
+| Home hero | `home/HorizonScene` (the globe) with `HeroWorkbench`, `HeroFundingDesk` and `HeroFinanceDesk` cards (`illustrations/`) |
+| SR&ED | `ClaimCycle`, `CriteriaScene`, `AssessmentTrail` (the six process steps), `RecordScene` (documentation cards) |
+| Funding | `FundingCity`, `MoneyFlow` |
+| Corporate finance | `DecisionModel`, `CapitalFlow` |
+| Services | `IsoBuild` |
+| Process | `JourneyPath`, `StepScene` |
+| About | `CompanyBuilding` (hero), `PurposeScene` (vision and mission), `ValueGlyph`, `StrandWeave`, `WhyScene` |
+| Industries (no photos) | `industries/SectorOrbit` (hero: the six sectors on a ring, each a link), `SectorIsland`, `ChallengeGlyph`, `PracticeStage` with `practiceScenes` |
+| Insights and Knowledge Lab | `CoverDeck`, `NetworkField`, `KnowledgeConstellation`, `ArticleArt` (`illustrations/`) |
+| Calculator, Contact, 404 | `CalcGlyph`, `MessageFlight`, `LostStar` |
 
 **Photography slots:** `<Visual slot="hero">` (also `about`, `contact`, `sred`, `grants`) shows a licensed photo if one is placed in `src/assets/photos/` (see the README there). Otherwise it shows the illustration.
 

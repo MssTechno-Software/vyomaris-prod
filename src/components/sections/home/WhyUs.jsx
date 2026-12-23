@@ -4,7 +4,7 @@ import { Stagger, StaggerItem } from '../../motion/InView'
 export default function WhyUs() {
   const { t } = useTranslation('home')
   return (
-    <section className="bg-sage section-y" aria-labelledby="why-heading">
+    <section className="ground-sky section-y" aria-labelledby="why-heading">
       <div className="container-x grid gap-14 lg:grid-cols-12">
         <Stagger className="lg:col-span-4">
           <StaggerItem as="h2" id="why-heading" className="text-h2">{t('why.title')}</StaggerItem>
@@ -17,10 +17,10 @@ export default function WhyUs() {
             <StaggerItem
               key={title}
               y={32}
-              className={`rounded-[1.5rem] p-7 transition-[box-shadow,transform] duration-500 ease-out-expo hover:-translate-y-1 hover:shadow-lift ${i === 0 ? 'bg-forest text-white' : 'bg-paper'}`}
+              className={`card-hover rounded-[1.5rem] p-7 ${i === 0 ? 'card-gold' : 'card'}`}
             >
-              <dt className={`font-[family-name:var(--font-display)] text-[1.5rem] font-[500] leading-snug ${i === 0 ? 'text-white' : ''}`}>{title}</dt>
-              <dd className={`mt-3 ${i === 0 ? 'text-white/80' : 'text-slate'}`}>{d}</dd>
+              <dt className="text-[1.4rem] font-semibold leading-snug tracking-[-0.02em]">{title}</dt>
+              <dd className="mt-3 text-slate">{d}</dd>
             </StaggerItem>
           ))}
         </Stagger>

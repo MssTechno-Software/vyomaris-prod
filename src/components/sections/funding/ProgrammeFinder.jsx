@@ -16,8 +16,8 @@ export default function ProgrammeFinder({ filters, onChange }) {
     <div>
       <div role="group" aria-labelledby={`${uid}-h`} className="glass-strong rounded-[1.75rem] p-6 sm:p-8">
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-          <h3 id={`${uid}-h`} className="font-[family-name:var(--font-display)] text-[clamp(1.5rem,1.25rem+0.9vw,2rem)] font-[460] leading-tight tracking-[-0.018em]">{t('finder.title')}</h3>
-          <button type="button" onClick={() => onChange({})} disabled={!active} className="inline-flex h-10 items-center gap-2 rounded-full px-3 text-[0.92rem] font-medium text-forest transition-[background-color,opacity] hover:bg-sage disabled:pointer-events-none disabled:opacity-0 max-sm:disabled:hidden">
+          <h3 id={`${uid}-h`} className="font-[family-name:var(--font-display)] text-[clamp(1.5rem,1.25rem+0.9vw,2rem)] font-semibold leading-tight tracking-[-0.018em]">{t('finder.title')}</h3>
+          <button type="button" onClick={() => onChange({})} disabled={!active} className="inline-flex h-10 items-center gap-2 rounded-full px-3 text-[0.92rem] font-medium text-blue-ink transition-[background-color,opacity] hover:bg-sky disabled:pointer-events-none disabled:opacity-0 max-sm:disabled:hidden">
             <RotateCcw aria-hidden className="size-4" />{t('finder.reset')}
           </button>
         </div>
@@ -30,7 +30,7 @@ export default function ProgrammeFinder({ filters, onChange }) {
                   id={`${uid}-${key}`}
                   value={filters[key] ?? ''}
                   onChange={(e) => onChange({ ...filters, [key]: e.target.value })}
-                  className={`h-12 w-full cursor-pointer appearance-none truncate rounded-xl bg-white pl-3.5 pr-9 text-[0.95rem] text-ink ring-1 transition-shadow focus:outline-none focus:ring-2 focus:ring-forest ${filters[key] ? 'ring-forest' : 'ring-line hover:ring-ink/25'}`}
+                  className={`h-12 w-full cursor-pointer appearance-none truncate rounded-xl bg-white pl-3.5 pr-9 text-[0.95rem] text-ink ring-1 transition-shadow focus:outline-none focus:ring-2 focus:ring-blue ${filters[key] ? 'ring-blue' : 'ring-line hover:ring-ink/25'}`}
                 >
                   <option value="">{t('finder.any')}</option>
                   {values.map((v) => <option key={v} value={v}>{t(`finder.options.${key}.${v}`)}</option>)}

@@ -8,15 +8,18 @@ import Visual from '../../common/Visual'
 import HeroWorkbench from '../../illustrations/HeroWorkbench'
 import HeroFundingDesk from '../../illustrations/HeroFundingDesk'
 import HeroFinanceDesk from '../../illustrations/HeroFinanceDesk'
+import HorizonScene from '../../visuals/home/HorizonScene'
+import useRevealed from '../../../hooks/useRevealed'
 import { useServices } from '../../../i18n/content'
 
 const EASE = [0.16, 1, 0.3, 1]
 const SLIDE_MS = 6500
 
-const tileTone = {
-  sred: 'bg-forest text-white hover:bg-forest-deep',
-  grants: 'bg-champagne text-ink hover:bg-[#d2b47e]',
-  finance: 'bg-navy text-white hover:bg-navy-deep',
+/* Each practice keeps one colour here and across the site: ribbon blue, gold, letter navy. */
+const practice = {
+  sred: { card: 'card-sky', icon: '', badge: 'gloss-blue text-white', bar: 'bg-blue' },
+  grants: { card: 'card-gold', icon: 'tile-gold', badge: 'gloss-gold text-ink', bar: 'bg-gold' },
+  finance: { card: 'bg-[linear-gradient(165deg,#ffffff,#eaf0f7)] shadow-[0_0_0_1px_rgb(22_56_107/0.08),0_18px_40px_-24px_rgb(22_56_107/0.34)]', icon: 'tile-navy', badge: 'bg-navy text-white', bar: 'bg-navy' },
 }
 
 /**
@@ -26,9 +29,9 @@ const tileTone = {
  * `face` is the card's surface; `glow` tints the ambient light while the slide is active.
  */
 const slideDefs = [
-  { id: 'sred', cta: { to: '/services/sred-consulting' }, slot: 'hero', Art: HeroWorkbench, face: 'bg-forest', glow: 'rgb(23 75 67 / 0.30)' },
-  { id: 'grants', cta: { to: '/services/startup-grants-funding' }, slot: 'hero-funding', Art: HeroFundingDesk, face: 'bg-teal', glow: 'rgb(216 188 138 / 0.42)' },
-  { id: 'finance', cta: { to: '/services/corporate-finance' }, slot: 'hero-finance', Art: HeroFinanceDesk, face: 'bg-navy', glow: 'rgb(36 55 71 / 0.26)' },
+  { id: 'sred', cta: { to: '/services/sred-consulting' }, slot: 'hero', Art: HeroWorkbench, face: 'bg-[radial-gradient(90%_70%_at_85%_0%,#ffffff,transparent),linear-gradient(160deg,#e9f6fd,#b9e2f7)]', glow: 'rgb(56 180 234 / 0.26)' },
+  { id: 'grants', cta: { to: '/services/startup-grants-funding' }, slot: 'hero-funding', Art: HeroFundingDesk, face: 'bg-[radial-gradient(90%_70%_at_85%_0%,#ffffff,transparent),linear-gradient(160deg,#fdf5e1,#f5d794)]', glow: 'rgb(240 194 104 / 0.4)' },
+  { id: 'finance', cta: { to: '/services/corporate-finance' }, slot: 'hero-finance', Art: HeroFinanceDesk, face: 'bg-[radial-gradient(90%_70%_at_85%_0%,#ffffff,transparent),linear-gradient(160deg,#edf2f8,#bccee2)]', glow: 'rgb(22 56 107 / 0.16)' },
 ]
 const N = slideDefs.length
 
@@ -56,7 +59,7 @@ const wrapPath = (from, to) => {
 const posOf = (i, index) => (i - index + N) % N
 
 /** Headline revealed word by word from behind a mask. The space sits between the masks: inside one it would collapse. */
-function MaskedHeadline({ text, reduce, delay = 0 }) {
+function MaskedHeadline({ text, reduce, live = true, delay = 0 }) {
   const words = text.split(' ')
   return words.map((w, i) => (
     <Fragment key={i}>
@@ -64,7 +67,7 @@ function MaskedHeadline({ text, reduce, delay = 0 }) {
         <motion.span
           className="inline-block"
           initial={reduce ? false : { y: '108%' }}
-          animate={{ y: '0%' }}
+          animate={{ y: live ? '0%' : '108%' }}
           transition={{ duration: 0.95, delay: delay + i * 0.05, ease: EASE }}
         >
           {w}
@@ -76,19 +79,19 @@ function MaskedHeadline({ text, reduce, delay = 0 }) {
 }
 
 /** The text block of one slide. Also rendered invisibly for every slide so the column keeps a constant height. */
-function SlideCopy({ slide, n, reduce = true, delay = 0, as = 'h1' }) {
+function SlideCopy({ slide, n, reduce = true, live = true, delay = 0, as = 'h1' }) {
   const { t } = useTranslation('home')
   const H = as
-  const step = (d) => (reduce ? {} : { initial: { opacity: 0, y: 16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.8, delay: delay + d, ease: EASE } })
+  const step = (d) => (reduce ? {} : { initial: { opacity: 0, y: 16 }, animate: live ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }, transition: { duration: 0.8, delay: delay + d, ease: EASE } })
   return (
     <>
       {/* Active service */}
-      <motion.p {...step(0)} className="bg-[linear-gradient(180deg,rgb(255_255_255/0.92),rgb(255_255_255/0.66))] shadow-[inset_0_1px_0_rgb(255_255_255/1),inset_0_0_0_1px_rgb(255_255_255/0.7),0_1px_2px_rgb(16_55_47/0.06),0_18px_40px_-18px_rgb(16_55_47/0.35)] inline-flex items-center gap-2.5 rounded-full py-1.5 pl-1.5 pr-4 text-[0.88rem] font-medium text-ink">
-        <span className="grid h-6 min-w-6 place-items-center rounded-full bg-forest px-1.5 text-[0.7rem] font-semibold tabular-nums text-champagne">{String(n).padStart(2, '0')}</span>
+      <motion.p {...step(0)} className="bg-[linear-gradient(180deg,rgb(255_255_255/0.95),rgb(255_255_255/0.78))] shadow-[inset_0_1px_0_#fff,0_0_0_1px_rgb(22_56_107/0.06),0_16px_36px_-20px_rgb(22_56_107/0.32)] inline-flex items-center gap-2.5 rounded-full py-1.5 pl-1.5 pr-4 text-[0.88rem] font-medium text-ink">
+        <span className={`grid h-6 min-w-6 place-items-center rounded-full px-1.5 text-[0.7rem] font-semibold tabular-nums ${practice[slide.id].badge}`}>{String(n).padStart(2, '0')}</span>
         {slide.label}
       </motion.p>
       <H className="text-display mt-6 max-w-[17ch] lg:text-[clamp(2.75rem,1.2rem+2.6vw,4.1rem)]">
-        {reduce ? slide.title : <MaskedHeadline text={slide.title} reduce={reduce} delay={delay + 0.05} />}
+        {reduce ? slide.title : <MaskedHeadline text={slide.title} reduce={reduce} live={live} delay={delay + 0.05} />}
       </H>
       <motion.p {...step(0.35)} className="text-lead mt-6 max-w-[35rem] text-slate">{slide.body}</motion.p>
       <motion.div {...step(0.5)} className="mt-9 flex flex-wrap gap-3">
@@ -110,13 +113,13 @@ const CardFace = memo(function CardFace({ slide, n, animated }) {
       priority={n === 1}
       alt={slide.alt}
       className="h-full w-full"
-      fallback={<div className="grid h-full place-items-center p-4 sm:p-7"><slide.Art className="h-full w-full" animated={animated} /></div>}
+      fallback={<div className="grid h-full place-items-center p-3 pt-10 sm:p-4 sm:pt-14"><slide.Art className="h-full w-full" animated={animated} /></div>}
     />
   )
 })
 
 /** One card in the 3D stage: a glass bezel around the service's illustration (or licensed photo). */
-function Card({ slide, n, pos, prevPos, first, reduce, tiltX, tiltY, onSelect, label }) {
+function Card({ slide, n, pos, prevPos, first, live, reduce, tiltX, tiltY, onSelect, label }) {
   const active = pos === 0
   const wrapping = !reduce && prevPos !== undefined && prevPos !== pos && prevPos !== 0 && pos !== 0
   const target = wrapping ? wrapPath(prevPos, pos) : POSE[pos]
@@ -125,7 +128,7 @@ function Card({ slide, n, pos, prevPos, first, reduce, tiltX, tiltY, onSelect, l
       className="absolute inset-y-0 left-[13%] w-[74%] will-change-transform sm:left-[17%] sm:w-[66%] [transform-style:preserve-3d]"
       style={{ zIndex: POSE[pos].zIndex }}
       initial={reduce || !first ? false : { ...POSE[pos], opacity: 0, y: 60, z: POSE[pos].z - 240 }}
-      animate={{ ...target, y: 0 }}
+      animate={live || reduce ? { ...target, y: 0 } : { ...POSE[pos], opacity: 0, y: 60, z: POSE[pos].z - 240 }}
       transition={{ duration: reduce ? 0 : wrapping ? 1.15 : 1.05, ease: EASE, delay: first ? 0.3 + (active ? 0 : 0.18) : 0 }}
     >
       {/* Gentle float on the active card; pointer tilt is applied here too */}
@@ -141,16 +144,16 @@ function Card({ slide, n, pos, prevPos, first, reduce, tiltX, tiltY, onSelect, l
           aria-hidden={active || undefined}
           aria-label={active ? undefined : label}
           onClick={active ? undefined : onSelect}
-          className={`group relative block h-full w-full rounded-[2.2rem] bg-[linear-gradient(150deg,rgb(255_255_255/0.85),rgb(255_255_255/0.45)_45%,rgb(241_230_209/0.55))] p-2 text-left shadow-[0_44px_80px_-40px_rgb(16_55_47/0.55),inset_0_1px_0_rgb(255_255_255/0.95),inset_0_0_0_1px_rgb(255_255_255/0.6)] ${active ? 'cursor-default' : 'cursor-pointer'}`}
+          className={`group relative block h-full w-full rounded-[2.2rem] bg-[linear-gradient(150deg,rgb(255_255_255/0.95),rgb(255_255_255/0.6)_45%,rgb(255_255_255/0.85))] p-2 text-left shadow-[0_40px_80px_-42px_rgb(22_56_107/0.5),0_0_0_1px_rgb(22_56_107/0.05),inset_0_1px_0_#fff] ${active ? 'cursor-default' : 'cursor-pointer'}`}
         >
-          <div className={`relative h-full overflow-hidden rounded-[1.75rem] ${slide.face}`}>
+          <div data-play={active && live} className={`relative h-full overflow-hidden rounded-[1.75rem] ${slide.face}`}>
             <CardFace slide={slide} n={n} animated={!reduce} />
             {/* Glass reflections: a soft diagonal sheen and a bright top edge */}
-            <span aria-hidden className="pointer-events-none absolute inset-0 bg-[linear-gradient(125deg,rgb(255_255_255/0.2)_0%,rgb(255_255_255/0.04)_32%,transparent_48%)]" />
-            <span aria-hidden className="pointer-events-none absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-white/60 to-transparent" />
-            <span aria-hidden className={`pointer-events-none absolute inset-0 bg-ink/25 transition-opacity duration-700 ${active ? 'opacity-0' : 'opacity-100 group-hover:opacity-40'}`} />
-            <span className="absolute left-3 top-3 flex max-w-[calc(100%-1.5rem)] items-center gap-2 rounded-full bg-[linear-gradient(180deg,rgb(255_255_255/0.16),rgb(255_255_255/0.07))] py-1 pl-1 pr-3 text-[0.78rem] font-medium text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.18),inset_0_0_0_1px_rgb(255_255_255/0.12)] sm:left-5 sm:top-5 sm:max-w-[calc(100%-2.5rem)]">
-              <span className="grid size-6 shrink-0 place-items-center rounded-full bg-champagne text-[0.66rem] font-semibold tabular-nums text-ink">{n}</span>
+            <span aria-hidden className="pointer-events-none absolute inset-0 bg-[linear-gradient(125deg,rgb(255_255_255/0.35)_0%,rgb(255_255_255/0.08)_30%,transparent_46%)]" />
+            <span aria-hidden className="pointer-events-none absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-white to-transparent" />
+            <span aria-hidden className={`pointer-events-none absolute inset-0 bg-white/45 transition-opacity duration-700 ${active ? 'opacity-0' : 'opacity-100 group-hover:opacity-40'}`} />
+            <span className="absolute left-3 top-3 flex max-w-[calc(100%-1.5rem)] items-center gap-2 rounded-full bg-white/85 py-1 pl-1 pr-3 text-[0.78rem] font-medium text-ink shadow-[inset_0_1px_0_#fff,0_0_0_1px_rgb(22_56_107/0.05),0_8px_18px_-12px_rgb(22_56_107/0.4)] sm:left-5 sm:top-5 sm:max-w-[calc(100%-2.5rem)]">
+              <span className={`grid size-6 shrink-0 place-items-center rounded-full text-[0.66rem] font-semibold tabular-nums ${practice[slide.id].badge}`}>{n}</span>
               <span className="truncate">{slide.label}</span>
             </span>
           </div>
@@ -163,12 +166,14 @@ function Card({ slide, n, pos, prevPos, first, reduce, tiltX, tiltY, onSelect, l
 export default function HomeHero() {
   const { t, i18n } = useTranslation('home')
   const reduce = useReducedMotion()
+  const live = useRevealed()
   const [[index, dir], setSlide] = useState([0, 1])
   const [paused, setPaused] = useState(false)
   const [first, setFirst] = useState(true)
   // The tiles mirror the carousel's slides one-to-one, so only services with a slide appear here.
   const services = useServices().filter((s) => slideDefs.some((d) => d.id === s.id))
   const sectionRef = useRef(null)
+  const tilesRef = useRef(null)
   const prevPos = useRef({})
   // Copy for each slide comes from the active language; structure (links, art) from slideDefs.
   const slides = useMemo(() => {
@@ -190,10 +195,10 @@ export default function HomeHero() {
 
   // Autoplay: pauses on hover / focus, never runs with reduced motion.
   useEffect(() => {
-    if (reduce || paused) return
+    if (reduce || paused || !live) return
     const tm = setTimeout(nextSlide, SLIDE_MS)
     return () => clearTimeout(tm)
-  }, [index, paused, reduce, nextSlide])
+  }, [index, paused, reduce, live, nextSlide])
 
   // Remember each card's previous position so a wrap-around move can travel behind the stage.
   const positions = slides.map((_, i) => posOf(i, index))
@@ -227,11 +232,10 @@ export default function HomeHero() {
   const textDelay = first ? 0.05 : 0.1
 
   return (
-    <section ref={sectionRef} className="relative isolate overflow-x-clip bg-ivory pt-28 md:pt-32" aria-roledescription={t('hero.carousel')} aria-label={t('hero.region')}>
+    <section ref={sectionRef} className="relative isolate overflow-x-clip bg-[linear-gradient(180deg,#fbfdff,#f1f8fd_52%,var(--color-paper)_88%)] pt-28 md:pt-32" aria-roledescription={t('hero.carousel')} aria-label={t('hero.region')}>
       {/* Atmosphere: soft light that drifts and takes on the active service's tone.
-          The clip lives on a static frame and only the inner layer moves: if the parallax layer clipped
-          itself, its clip box would travel with it and the bottom ivory fade would slide up to 140px
-          over the next section (the section only clips horizontally, so the tiles can hang below it). */}
+          The clip lives on a static frame and only the inner layer moves (the section itself only clips
+          horizontally, so the tiles can hang below it). In front of it, the logo's horizon. */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
       <motion.div style={{ y: lightY }} className="absolute inset-0">
         {/* One drifting light; its tint crossfades between services */}
@@ -248,12 +252,12 @@ export default function HomeHero() {
           ))}
         </div>
         <div className="absolute -left-[12%] -top-[10%] h-[40rem] w-[44rem] animate-[drift_22s_ease-in-out_infinite_reverse] will-change-transform bg-[radial-gradient(closest-side,rgb(255_255_255/0.9),transparent)]" />
-        <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-b from-transparent to-ivory" />
       </motion.div>
+      <HorizonScene horizonRef={tilesRef} play={live} still={reduce} className="absolute inset-0 h-full w-full" />
       </div>
 
       <motion.div
-        className="container-x grid items-center gap-12 pb-20 lg:grid-cols-12 lg:gap-10 lg:pb-28"
+        className="container-x grid items-center gap-12 pb-24 lg:grid-cols-12 lg:gap-10 lg:pb-36"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
         onFocusCapture={() => setPaused(true)}
@@ -280,7 +284,7 @@ export default function HomeHero() {
               aria-label={t('hero.slideOf', { n: index + 1, total: N, label: slide.label })}
               exit={{ opacity: 0, y: -14, transition: { duration: 0.45, ease: EASE } }}
             >
-              <SlideCopy slide={slide} n={index + 1} reduce={reduce} delay={textDelay} />
+              <SlideCopy slide={slide} n={index + 1} reduce={reduce} live={live} delay={textDelay} />
             </motion.div>
           </AnimatePresence>
         </div>
@@ -295,7 +299,7 @@ export default function HomeHero() {
             {/* Floor shadow beneath the active card */}
             <motion.div
               aria-hidden
-              className="absolute -bottom-[6%] left-1/2 h-[14%] w-[66%] -translate-x-1/2 rounded-[50%] will-change-transform bg-[radial-gradient(closest-side,rgb(16_55_47/0.3),transparent)]"
+              className="absolute -bottom-[6%] left-1/2 h-[14%] w-[66%] -translate-x-1/2 rounded-[50%] will-change-transform bg-[radial-gradient(closest-side,rgb(22_56_107/0.3),transparent)]"
               animate={reduce ? {} : { scaleX: [1, 0.92, 1], opacity: [1, 0.8, 1] }}
               transition={{ duration: 7, repeat: Infinity, ease: 'easeInOut' }}
             />
@@ -308,6 +312,7 @@ export default function HomeHero() {
                   pos={positions[i]}
                   prevPos={before[i]}
                   first={first}
+                  live={live}
                   reduce={reduce}
                   tiltX={tiltX}
                   tiltY={tiltY}
@@ -321,9 +326,9 @@ export default function HomeHero() {
           {/* Glass navigation: counter, arrows and timed progress */}
           <motion.div
             initial={reduce ? false : { opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
+            animate={live || reduce ? { opacity: 1, y: 0 } : { opacity: 0, y: 14 }}
             transition={{ duration: 0.9, delay: 0.8, ease: EASE }}
-            className="relative z-10 mx-auto mt-4 flex w-fit items-center gap-1 rounded-full p-1.5 bg-[linear-gradient(180deg,rgb(255_255_255/0.92),rgb(255_255_255/0.66))] shadow-[inset_0_1px_0_rgb(255_255_255/1),inset_0_0_0_1px_rgb(255_255_255/0.7),0_1px_2px_rgb(16_55_47/0.06),0_18px_40px_-18px_rgb(16_55_47/0.35)]"
+            className="relative z-10 mx-auto mt-4 flex w-fit items-center gap-1 rounded-full p-1.5 bg-[linear-gradient(180deg,rgb(255_255_255/0.95),rgb(255_255_255/0.78))] shadow-[inset_0_1px_0_#fff,0_0_0_1px_rgb(22_56_107/0.06),0_16px_36px_-20px_rgb(22_56_107/0.32)]"
           >
             <button type="button" onClick={prevSlide} aria-label={t('hero.prev')} className="grid size-10 place-items-center rounded-full text-ink transition-[background-color,transform] duration-300 hover:bg-white active:scale-95">
               <ChevronLeft aria-hidden className="size-4.5" />
@@ -355,11 +360,11 @@ export default function HomeHero() {
                     aria-current={active ? 'true' : undefined}
                     className="group grid h-10 place-items-center px-0.5"
                   >
-                    <span className={`relative block h-1.5 overflow-hidden rounded-full transition-[width,background-color] duration-500 ease-out-expo ${active ? 'w-10 bg-forest/20' : 'w-1.5 bg-ink/25 group-hover:bg-ink/50'}`}>
+                    <span className={`relative block h-1.5 overflow-hidden rounded-full transition-[width,background-color] duration-500 ease-out-expo ${active ? 'w-10 bg-blue/20' : 'w-1.5 bg-ink/25 group-hover:bg-ink/50'}`}>
                       {active && (
                         <motion.span
                           key={`${s.id}-${paused}-${reduce}`}
-                          className="absolute inset-0 origin-left rounded-full bg-forest"
+                          className="absolute inset-0 origin-left rounded-full bg-blue"
                           initial={{ scaleX: reduce || paused ? 1 : 0 }}
                           animate={{ scaleX: 1 }}
                           transition={{ duration: reduce || paused ? 0 : SLIDE_MS / 1000, ease: 'linear' }}
@@ -379,29 +384,29 @@ export default function HomeHero() {
 
       {/* Colour-coded entry points to the three practices; the active slide's practice is highlighted */}
       <div className="container-x relative z-10 -mb-16 md:-mb-20">
-        <ul className="grid gap-3 md:grid-cols-3">
+        <ul ref={tilesRef} className="grid gap-3 md:grid-cols-3">
           {services.map((s, i) => {
             const on = s.id === slide.id
             return (
               <motion.li
                 key={s.id}
                 initial={reduce ? false : { opacity: 0, y: 24 }}
-                animate={{ opacity: 1, y: 0 }}
+                animate={live || reduce ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
                 transition={{ duration: 0.9, delay: 0.7 + i * 0.1, ease: EASE }}
               >
                 <Link
                   to={s.to}
-                  className={`group relative flex h-full flex-col justify-between gap-8 overflow-hidden rounded-[1.5rem] p-7 transition-[background-color,transform,box-shadow] duration-500 ease-out-expo hover:-translate-y-1 hover:shadow-[0_24px_44px_-28px_rgb(16_55_47/0.7)] ${tileTone[s.id]} ${on ? 'shadow-[0_24px_44px_-30px_rgb(16_55_47/0.75)]' : ''}`}
+                  className={`group relative flex h-full flex-col justify-between gap-7 overflow-hidden rounded-[1.6rem] p-6 card-hover ${practice[s.id].card}`}
                 >
-                  {/* Active indicator: a fine light line along the top edge */}
-                  <span aria-hidden className={`absolute inset-x-7 top-0 h-[2px] origin-left rounded-full transition-transform duration-700 ease-out-expo ${s.id === 'grants' ? 'bg-ink/40' : 'bg-champagne'} ${on ? 'scale-x-100' : 'scale-x-0'}`} />
+                  {/* Active indicator: a fine line along the top edge */}
+                  <span aria-hidden className={`absolute inset-x-7 top-0 h-[2px] origin-left rounded-full transition-transform duration-700 ease-out-expo ${practice[s.id].bar} ${on ? 'scale-x-100' : 'scale-x-0'}`} />
                   <span className="flex items-start justify-between">
-                    <s.icon aria-hidden strokeWidth={1.6} className="size-7" />
-                    <ArrowUpRight aria-hidden className="size-5 -translate-x-1 translate-y-1 opacity-0 transition-all duration-500 ease-out-expo group-hover:translate-x-0 group-hover:translate-y-0 group-hover:opacity-80" />
+                    <span className={`tile size-13 ${practice[s.id].icon}`}><s.icon aria-hidden strokeWidth={1.6} className="size-6.5" /></span>
+                    <ArrowUpRight aria-hidden className="size-5 -translate-x-1 translate-y-1 text-blue-ink opacity-0 transition-all duration-500 ease-out-expo group-hover:translate-x-0 group-hover:translate-y-0 group-hover:opacity-80" />
                   </span>
                   <span>
                     <span className="block text-[1.2rem] font-semibold tracking-[-0.01em]">{s.name}</span>
-                    <span className={`mt-1.5 block text-[0.95rem] leading-snug ${s.id === 'grants' ? 'text-ink/75' : 'text-white/75'}`}>{s.kind}</span>
+                    <span className="mt-1.5 block text-[0.95rem] leading-snug text-slate">{s.kind}</span>
                   </span>
                 </Link>
               </motion.li>

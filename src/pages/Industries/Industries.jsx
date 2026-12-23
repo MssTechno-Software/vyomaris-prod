@@ -4,92 +4,79 @@ import { useLocation } from 'react-router'
 import Seo from '../../components/common/Seo'
 import PanelHero from '../../components/common/PanelHero'
 import IndustryIndex from '../../components/sections/industries/IndustryIndex'
-import { PlaceholderNote } from '../../components/common/Placeholder'
 import CtaBand from '../../components/sections/CtaBand'
 import Button from '../../components/ui/Button'
-import SmartImage from '../../components/common/SmartImage'
-import PhotoFrame from '../../components/common/PhotoFrame'
-import { Stagger, StaggerItem } from '../../components/motion/InView'
-import { industryImage } from '../../data/media'
+import { Paint } from '../../components/illustrations/scenery'
+import { PeoplePaint } from '../../components/illustrations/people'
+import { FadeUp, Stagger, StaggerItem } from '../../components/motion/InView'
+import Scene from '../../components/motion/Scene'
+import ChallengeGlyph from '../../components/visuals/industries/ChallengeGlyph'
+import PracticeStage from '../../components/visuals/industries/PracticeStage'
+import SectorIsland from '../../components/visuals/industries/SectorIsland'
+import SectorOrbit from '../../components/visuals/industries/SectorOrbit'
 import { useIndustries } from '../../i18n/content'
 
 const practices = ['sred', 'grants', 'finance']
 
-/** Hero panel: four sector photographs in a mosaic, each with a glass name label that links to its section. */
-function IndustryMosaic() {
-  const { t } = useTranslation('industries')
-  const industries = useIndustries()
-  const picks = industries.slice(0, 4)
-  return (
-    <Stagger as="ul" aria-label={t('hero.featured')} className="grid h-full grid-cols-2 grid-rows-2 gap-1.5 p-1.5" stagger={0.1} delay={0.4}>
-      {picks.map((ind) => (
-        <StaggerItem as="li" key={ind.id} y={0} className="relative overflow-hidden rounded-[1.6rem]">
-          <a href={`#${ind.id}`} className="group block h-full">
-            <SmartImage image={industryImage[ind.id]} decorative sizes="(min-width: 1024px) 25vw, 50vw" className="absolute inset-0 h-full w-full" imgClassName="group-hover:scale-[1.06]" />
-            <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-forest-deep/70 via-transparent to-transparent" />
-            <span className="glass-dark absolute inset-x-2.5 bottom-2.5 flex items-center gap-2 rounded-xl px-3 py-2 text-[0.8rem] font-medium leading-tight text-white sm:inset-x-3 sm:bottom-3">
-              <ind.icon aria-hidden className="size-4 shrink-0 text-champagne" />{ind.name}
-            </span>
-          </a>
-        </StaggerItem>
-      ))}
-    </Stagger>
-  )
-}
+/** The sector's own place, as in the hero, at the head of its section. */
+const Place = ({ sector }) => (
+  <Scene every={0} className="mx-auto w-full max-w-[21rem] md:max-w-none">
+    {(id) => <svg viewBox="-20 0 300 250" className="block w-full overflow-visible"><Paint id={id} /><PeoplePaint id={id} /><SectorIsland sector={sector} id={id} /></svg>}
+  </Scene>
+)
 
-export default function Industries() {
-  const { t } = useTranslation('industries')
-  const industries = useIndustries()
+/** Deep links such as /industries#healthcare, once the page has loaded. Apart, so a jump redraws nothing else. */
+function DeepLink() {
   const { hash } = useLocation()
-  // Support deep links such as /industries#healthcare after lazy load.
   useEffect(() => {
     if (!hash) return
     const el = document.getElementById(hash.slice(1))
     if (el) requestAnimationFrame(() => el.scrollIntoView({ block: 'start' }))
   }, [hash])
+  return null
+}
 
+export default function Industries() {
+  const { t } = useTranslation('industries')
+  const industries = useIndustries()
   return (
     <>
+      <DeepLink />
       <Seo title={t('seo.title')} description={t('seo.description')} />
       <PanelHero
         crumbs={[{ label: t('common:nav.home'), to: '/' }, { label: t('common:nav.industries') }]}
-        visual={<IndustryMosaic />}
+        visual={<SectorOrbit industries={industries} label={t('hero.featured')} />}
         chip={t('hero.chip')}
+        wide
         actions={<><Button to="/contact?intent=consultation" size="lg">{t('common:actions.bookConsultation')}</Button><Button to="/services" size="lg" variant="secondary">{t('common:actions.exploreServices')}</Button></>}
         title={t('hero.title')}
         intro={t('hero.intro')}
-      >
-        <PlaceholderNote className="mt-8">{t('hero.note')}</PlaceholderNote>
-      </PanelHero>
+      />
 
       <div className="container-x grid gap-12 py-12 pb-24 lg:grid-cols-12">
-        <aside className="lg:col-span-3"><IndustryIndex items={industries.map((i) => ({ id: i.id, label: i.name }))} /></aside>
+        <aside className="lg:col-span-3"><IndustryIndex items={industries.map((i) => ({ id: i.id, label: i.name, icon: i.icon }))} /></aside>
         <div className="lg:col-span-9">
-          {industries.map((ind, n) => (
-            <section key={ind.id} id={ind.id} aria-labelledby={`${ind.id}-h`} className="scroll-mt-28 border-t border-line py-16 first:border-t-0 first:pt-4 md:py-20">
-              <PhotoFrame image={industryImage[ind.id]} decorative parallax className="group mb-10 aspect-[16/9] sm:aspect-[21/8]" sizes="(min-width: 1024px) 70vw, 100vw" tint={n % 2 ? 'bg-gradient-to-l from-navy-deep/55 to-transparent' : 'bg-gradient-to-r from-forest-deep/55 to-transparent'}>
-                <span aria-hidden className={`glass-dark absolute top-4 flex items-center gap-2.5 rounded-full py-1.5 pl-1.5 pr-4 text-[0.82rem] font-medium text-white sm:top-5 ${n % 2 ? 'right-4 sm:right-5' : 'left-4 sm:left-5'}`}>
-                  <span className="grid size-7 place-items-center rounded-full bg-champagne text-ink"><ind.icon className="size-3.5" /></span>{String(n + 1).padStart(2, '0')}
-                </span>
-              </PhotoFrame>
-              <div className="grid gap-8 md:grid-cols-[1fr_1.4fr] md:gap-14">
-                <div>
-                  <h2 id={`${ind.id}-h`} className=" font-[family-name:var(--font-display)] text-[clamp(1.9rem,1.5rem+1.2vw,2.6rem)] font-[460] leading-tight tracking-[-0.02em]">{ind.name}</h2>
-                  <p className="mt-4 text-slate">{ind.summary}</p>
-                  <h3 className="mt-8 text-sm font-medium text-slate">{t('challenges')}</h3>
-                  <Stagger as="ul" className="mt-3 flex flex-wrap gap-2" stagger={0.05}>
-                    {ind.challenges.map((c) => <StaggerItem as="li" y={8} key={c} className="rounded-lg bg-sage px-3 py-1.5 text-sm">{c}</StaggerItem>)}
-                  </Stagger>
-                </div>
-                <Stagger as="dl" className="self-start overflow-hidden rounded-[1.25rem] shadow-[0_24px_50px_-36px_rgb(16_55_47/0.6)]" stagger={0.1}>
-                  {practices.map((k) => (
-                    <StaggerItem key={k} y={12} className={`grid gap-1 p-6 sm:grid-cols-[6.5rem_1fr] sm:gap-6 ${k === 'sred' ? 'bg-forest text-white' : k === 'grants' ? 'bg-champagne' : 'bg-navy text-white'}`}>
-                      <dt className={`font-semibold ${k === 'grants' ? 'text-forest' : 'text-champagne'}`}>{t(`practices.${k}`)}</dt>
-                      <dd>{ind.help[k]}</dd>
-                    </StaggerItem>
-                  ))}
-                </Stagger>
+          {industries.map((ind) => (
+            <section key={ind.id} id={ind.id} aria-labelledby={`${ind.id}-h`} className="scroll-mt-4 border-t border-line py-16 first:border-t-0 first:pt-4 md:py-20">
+              <div className="grid items-center gap-8 md:grid-cols-[1.1fr_1fr] md:gap-12">
+                <FadeUp className="max-md:order-last">
+                  <h2 id={`${ind.id}-h`} className="text-balance font-[family-name:var(--font-display)] text-[clamp(1.9rem,1.5rem+1.4vw,2.9rem)] font-semibold leading-[1.08] tracking-[-0.025em]">{ind.name}</h2>
+                  <p className="text-lead mt-5 text-slate">{ind.summary}</p>
+                </FadeUp>
+                <Place sector={ind.id} />
               </div>
+
+              <h3 className="mt-14 text-[1.3rem] font-semibold tracking-[-0.015em]">{t('challenges')}</h3>
+              <Stagger as="ul" className="mt-6 grid gap-x-8 gap-y-6 sm:grid-cols-3" stagger={0.1}>
+                {ind.challenges.map((c, i) => (
+                  <StaggerItem as="li" y={16} key={c} className="max-sm:grid max-sm:grid-cols-[8.5rem_1fr] max-sm:items-center max-sm:gap-5">
+                    <ChallengeGlyph sector={ind.id} i={i} className="mx-auto aspect-[180/152] w-full max-w-[15rem]" />
+                    <p className="font-medium leading-snug sm:mt-4">{c}</p>
+                  </StaggerItem>
+                ))}
+              </Stagger>
+
+              <FadeUp className="mt-14"><PracticeStage sector={ind.id} items={practices.map((k) => ({ key: k, name: t(`practices.${k}`), text: ind.help[k] }))} /></FadeUp>
             </section>
           ))}
         </div>

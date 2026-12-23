@@ -1,15 +1,11 @@
 /**
- * MOCK DATA — French versions of the sample articles, keyed by slug.
- * Same rules as insights.js: sample content only, to be reviewed before publishing.
+ * French versions of the Insights articles, keyed by slug. Same rules as insights.js.
  * Fields given here replace the English ones; anything omitted falls back to English.
  */
-const author = { name: '[Nom de l’auteur]', role: '[Poste, Vyomaris]' }
-
 export const insightsFr = {
   'sred-is-not-a-grant': {
     title: 'La RS&DE n’est pas une subvention : pourquoi la distinction compte',
     excerpt: 'Les incitatifs fiscaux et les subventions fonctionnent très différemment, du moment où l’on présente une demande à leur influence mutuelle. Voici une comparaison en langage clair.',
-    author,
     body: [
       { type: 'p', text: 'L’un des malentendus les plus courants est de croire que la RS&DE est une subvention gouvernementale. Ce n’est pas le cas. Le programme de la recherche scientifique et du développement expérimental (RS&DE) est un incitatif fiscal fédéral administré par l’Agence du revenu du Canada. Cette différence influe sur presque tous les aspects de votre démarche.' },
       { type: 'h2', text: 'Le fonctionnement de la RS&DE' },
@@ -25,7 +21,6 @@ export const insightsFr = {
   'documenting-rd-in-agile-teams': {
     title: 'Documenter la R-D au sein d’équipes logicielles agiles',
     excerpt: 'Les sprints, les billets et les demandes de fusion contiennent déjà une bonne partie des preuves dont une demande de RS&DE a besoin. L’astuce consiste à consigner l’incertitude au moment où elle survient.',
-    author,
     body: [
       { type: 'p', text: 'Les équipes logicielles produisent une trace remarquable de preuves : billets, branches, notes de conception, bancs d’essai et analyses post-mortem. Ce qui manque souvent, c’est le fil qui relie ces preuves à une incertitude technologique et à une investigation systématique.' },
       { type: 'h2', text: 'Consigner l’incertitude, pas seulement la tâche' },
@@ -37,7 +32,6 @@ export const insightsFr = {
   'preparing-a-funding-ready-roadmap': {
     title: 'Préparer une feuille de route produit prête pour le financement',
     excerpt: 'Les évaluateurs recherchent la clarté : le problème, l’innovation, le plan et l’équipe. Une feuille de route bien structurée répond aux quatre.',
-    author,
     body: [
       { type: 'p', text: 'De nombreuses demandes de financement posent des questions semblables en des termes différents. Une feuille de route préparée en fonction de ces questions rend chaque demande plus rapide et plus cohérente.' },
       { type: 'h2', text: 'Quatre éléments à clarifier' },
@@ -48,7 +42,6 @@ export const insightsFr = {
   'automation-before-ai': {
     title: 'L’automatisation avant l’IA : corriger d’abord le flux de travail',
     excerpt: 'Beaucoup d’organisations se tournent vers l’IA alors que leur véritable goulot d’étranglement est un processus manuel et fragmenté. Commencez par le flux de travail.',
-    author,
     body: [
       { type: 'p', text: 'Les outils intelligents donnent leurs meilleurs résultats sur des données propres et des processus bien compris. Lorsque les flux de travail sont manuels et les données dispersées, l’automatisation et l’intégration classiques procurent habituellement les premiers gains, et les plus importants.' },
       { type: 'h2', text: 'Une séquence concrète' },
@@ -58,7 +51,6 @@ export const insightsFr = {
   'grant-loan-or-equity': {
     title: 'Subvention, prêt ou capitaux propres : un cadre de décision pour les entreprises en croissance',
     excerpt: 'Chaque type de financement demande quelque chose de différent en retour. Un cadre simple pour choisir celui qui convient à votre décision.',
-    author,
     body: [
       { type: 'p', text: 'Le financement est rarement sans conditions. Les subventions comportent des règles d’admissibilité et des rapports, les prêts un remboursement, et les capitaux propres un partage de la propriété. Le bon choix dépend de l’usage des fonds et du moment où vous en avez besoin.' },
       { type: 'h2', text: 'Questions à se poser' },
@@ -68,7 +60,6 @@ export const insightsFr = {
   'what-cra-means-by-technological-uncertainty': {
     title: 'Ce que signifie concrètement « incertitude technologique »',
     excerpt: 'L’incertitude est au cœur de l’admissibilité à la RS&DE. Voici comment l’aborder — et ce qu’elle n’est pas.',
-    author,
     body: [
       { type: 'p', text: 'Au sens de la RS&DE, il y a généralement incertitude technologique lorsqu’on ne sait pas si un objectif peut être atteint, ou comment, à partir de la technologie ou de la base de connaissances généralement accessibles.' },
       { type: 'h2', text: 'Ce qu’elle n’est pas' },

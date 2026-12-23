@@ -25,9 +25,9 @@ function Donut({ fedShare, label }) {
   )
   return (
     <svg viewBox="0 0 100 100" role="img" aria-label={label} className="size-36 shrink-0 sm:size-40">
-      <circle cx="50" cy="50" r="42" fill="none" stroke="rgb(255 255 255 / 0.1)" strokeWidth="9" />
-      {fed > 0 && arc(fed, 0, '#ffffff', 0.2)}
-      {C - fed > 0.5 && arc(C - fed, fed, '#d8bc8a', 0.45)}
+      <circle cx="50" cy="50" r="42" fill="none" stroke="rgb(22 56 107 / 0.08)" strokeWidth="9" />
+      {fed > 0 && arc(fed, 0, '#0b74c5', 0.2)}
+      {C - fed > 0.5 && arc(C - fed, fed, '#f0c268', 0.45)}
     </svg>
   )
 }
@@ -37,7 +37,7 @@ function Bar({ share, tone, delay }) {
   return (
     <div aria-hidden className="mt-2.5 h-1.5 overflow-hidden rounded-full bg-ink/6">
       <motion.div
-        className={`h-full rounded-full ${tone === 'fed' ? 'bg-forest' : 'bg-champagne'}`}
+        className={`h-full rounded-full ${tone === 'fed' ? 'bg-blue' : 'bg-gold'}`}
         initial={reduce ? false : { width: 0 }}
         animate={{ width: `${Math.max(2, share * 100)}%` }}
         transition={{ duration: 1, delay, ease: EASE }}
@@ -83,23 +83,23 @@ export default function CalcResults({ r, onEdit, onRecalc, onReset }) {
   return (
     <div className="space-y-4">
       {/* Headline figure */}
-      <div className="on-dark relative overflow-hidden rounded-[1.75rem] bg-[linear-gradient(150deg,var(--color-teal),var(--color-teal-deep))] p-6 text-white shadow-[0_30px_60px_-36px_rgb(15_44_51/0.9)] sm:p-8">
-        <span aria-hidden className="pointer-events-none absolute -right-24 -top-24 size-80 rounded-full bg-[radial-gradient(closest-side,rgb(216_188_138/0.2),transparent)]" />
+      <div className="card-sky relative overflow-hidden rounded-[1.75rem] p-6 sm:p-8">
+        <span aria-hidden className="pointer-events-none absolute -right-24 -top-24 size-80 rounded-full bg-[radial-gradient(closest-side,rgb(240_194_104/0.2),transparent)]" />
         <p role="status" className="sr-only">{t('results.total')}: {f.money(r.total)}</p>
         <div className="relative grid gap-8 md:grid-cols-[1fr_auto] md:items-center">
           <div aria-hidden>
-            <p className="text-sm text-white/70">{t('results.total')}</p>
+            <p className="text-sm text-slate">{t('results.total')}</p>
             <p className="mt-2 font-[family-name:var(--font-display)] text-[clamp(2.7rem,2rem+2.6vw,4.2rem)] leading-none tracking-[-0.02em] tabular-nums">{f.money(total)}</p>
           </div>
           <div className="flex items-center gap-5">
             <Donut fedShare={fedShare} label={`${t('results.federal')} ${f.money(r.federal.total)}, ${t('results.provincial')} ${f.money(r.provincial.total)}`} />
             <dl className="space-y-3 text-sm">
               <div>
-                <dt className="flex items-center gap-2 text-white/70"><span aria-hidden className="size-2.5 rounded-full bg-white" />{t('results.federal')}</dt>
+                <dt className="flex items-center gap-2 text-slate"><span aria-hidden className="size-2.5 rounded-full bg-blue" />{t('results.federal')}</dt>
                 <dd className="mt-0.5 text-[1.05rem] font-medium tabular-nums">{f.money(r.federal.total)}</dd>
               </div>
               <div>
-                <dt className="flex items-center gap-2 text-white/70"><span aria-hidden className="size-2.5 rounded-full bg-champagne" />{t('results.provincial')}</dt>
+                <dt className="flex items-center gap-2 text-slate"><span aria-hidden className="size-2.5 rounded-full bg-gold" />{t('results.provincial')}</dt>
                 <dd className="mt-0.5 text-[1.05rem] font-medium tabular-nums">{f.money(r.provincial.total)}</dd>
               </div>
             </dl>
@@ -108,14 +108,14 @@ export default function CalcResults({ r, onEdit, onRecalc, onReset }) {
 
         {/* Range: cash refund → total including credits that only reduce tax */}
         <div className="relative mt-8">
-          <p className="text-sm text-white/70">{t('results.range')}</p>
-          <div aria-hidden className="mt-3 flex h-2 overflow-hidden rounded-full bg-white/10">
-            <motion.span className="h-full bg-champagne" initial={{ width: 0 }} animate={{ width: `${lowShare * 100}%` }} transition={{ duration: 1.2, delay: 0.3, ease: EASE }} />
-            <motion.span className="h-full bg-champagne/35" initial={{ width: 0 }} animate={{ width: `${(1 - lowShare) * 100}%` }} transition={{ duration: 1.2, delay: 0.5, ease: EASE }} />
+          <p className="text-sm text-slate">{t('results.range')}</p>
+          <div aria-hidden className="mt-3 flex h-2 overflow-hidden rounded-full bg-navy/10">
+            <motion.span className="h-full bg-gold" initial={{ width: 0 }} animate={{ width: `${lowShare * 100}%` }} transition={{ duration: 1.2, delay: 0.3, ease: EASE }} />
+            <motion.span className="h-full bg-gold/45" initial={{ width: 0 }} animate={{ width: `${(1 - lowShare) * 100}%` }} transition={{ duration: 1.2, delay: 0.5, ease: EASE }} />
           </div>
           <div className="mt-3 flex flex-wrap justify-between gap-x-6 gap-y-1 text-sm">
-            <p><span className="text-white/65">{t('results.rangeLow')}</span> <span className="font-medium tabular-nums">{f.money(r.range.low)}</span></p>
-            <p><span className="text-white/65">{t('results.rangeHigh')}</span> <span className="font-medium tabular-nums">{f.money(r.range.high)}</span></p>
+            <p><span className="text-slate">{t('results.rangeLow')}</span> <span className="font-medium tabular-nums">{f.money(r.range.low)}</span></p>
+            <p><span className="text-slate">{t('results.rangeHigh')}</span> <span className="font-medium tabular-nums">{f.money(r.range.high)}</span></p>
           </div>
         </div>
       </div>
@@ -195,33 +195,33 @@ export default function CalcResults({ r, onEdit, onRecalc, onReset }) {
               const Icon = confirm ? AlertTriangle : CheckCircle2
               return (
                 <li key={flag} className="flex gap-3 py-3 text-[0.92rem] leading-relaxed text-ink/85">
-                  <Icon aria-hidden className={`mt-0.5 size-4 shrink-0 ${confirm ? 'text-gold-ink' : 'text-emerald-ink'}`} />
+                  <Icon aria-hidden className={`mt-0.5 size-4 shrink-0 ${confirm ? 'text-gold-ink' : 'text-blue-ink'}`} />
                   <span>
                     {t(`results.flags.${flag}`)}
-                    {confirm && <span className="mt-1.5 block w-fit rounded-full bg-champagne-soft px-2 py-0.5 text-[0.72rem] font-medium text-gold-ink">{t('results.confirm')}</span>}
+                    {confirm && <span className="mt-1.5 block w-fit rounded-full bg-gold-soft px-2 py-0.5 text-[0.72rem] font-medium text-gold-ink">{t('results.confirm')}</span>}
                   </span>
                 </li>
               )
             })}
           </ul>
         </section>
-        <section className={`${card} bg-sage/70`} aria-labelledby="res-notes">
+        <section className={`${card} bg-sky/70`} aria-labelledby="res-notes">
           <h4 id="res-notes" className={h4}>{t('results.notesTitle')}</h4>
           <ul className="mt-4 space-y-3 text-[0.92rem] leading-relaxed text-ink/85">
             {t('results.notes', { returnObjects: true }).map((n) => (
-              <li key={n} className="flex gap-3"><span aria-hidden className="mt-2 size-1.5 shrink-0 rounded-full bg-forest" />{n}</li>
+              <li key={n} className="flex gap-3"><span aria-hidden className="mt-2 size-1.5 shrink-0 rounded-full bg-blue" />{n}</li>
             ))}
           </ul>
         </section>
       </div>
 
       {/* Next step */}
-      <div className="on-dark grid gap-6 rounded-[1.75rem] bg-forest p-6 text-white sm:p-8 md:grid-cols-[1fr_auto] md:items-center">
+      <div className="card-gold grid gap-6 rounded-[1.75rem] p-6 sm:p-8 md:grid-cols-[1fr_auto] md:items-center">
         <div>
-          <h4 className="font-[family-name:var(--font-display)] text-[1.7rem] font-[500] leading-tight">{t('results.ctaTitle')}</h4>
-          <p className="mt-2 max-w-xl text-white/80">{t('results.ctaText')}</p>
+          <h4 className="font-[family-name:var(--font-display)] text-[1.7rem] font-semibold leading-tight">{t('results.ctaTitle')}</h4>
+          <p className="mt-2 max-w-xl text-slate">{t('results.ctaText')}</p>
         </div>
-        <Button to="/contact?intent=consultation&service=sred" variant="champagne" size="lg" arrow>{t('results.ctaButton')}</Button>
+        <Button to="/contact?intent=consultation&service=sred" size="lg" arrow>{t('results.ctaButton')}</Button>
       </div>
 
       <div className="flex flex-wrap gap-2.5 pt-1">
@@ -231,10 +231,10 @@ export default function CalcResults({ r, onEdit, onRecalc, onReset }) {
       </div>
 
       <div className="flex gap-3 rounded-2xl bg-white/60 p-4 text-sm leading-relaxed text-slate ring-1 ring-ink/6">
-        <Info aria-hidden className="mt-0.5 size-4 shrink-0 text-forest" />
+        <Info aria-hidden className="mt-0.5 size-4 shrink-0 text-blue-ink" />
         <p>
           {t('results.disclaimer')} {t('results.sources', { date: formatDate(CHECKED) })}{' '}
-          <a href={FEDERAL.source} target="_blank" rel="noopener noreferrer" className="text-forest underline decoration-forest/30 underline-offset-2 hover:decoration-forest">{t('results.sourcesLink')}</a>
+          <a href={FEDERAL.source} target="_blank" rel="noopener noreferrer" className="text-blue-ink underline decoration-blue-ink/30 underline-offset-2 hover:decoration-blue-ink">{t('results.sourcesLink')}</a>
         </p>
       </div>
     </div>

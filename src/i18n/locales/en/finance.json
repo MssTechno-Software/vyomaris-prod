@@ -156,7 +156,7 @@
           "Operational and financial restructuring options, assessed on evidence",
           "A turnaround plan and support in lender and stakeholder discussions, alongside your legal and insolvency advisors where required"
         ],
-        "cta": "Request a confidential review"
+        "cta": "Request a review"
       }
     ]
   },
@@ -240,14 +240,6 @@
         "a": "No. Outcomes depend on the business, market conditions and the decisions of investors, lenders and counterparties. Our role is to help you prepare thoroughly and decide with clear information."
       },
       {
-        "q": "How are corporate finance engagements priced?",
-        "a": "[Fee approach to be confirmed by Vyomaris, for example fixed-scope project fees or engagement-based fees]"
-      },
-      {
-        "q": "Is our information kept confidential?",
-        "a": "Yes. Engagements are covered by confidentiality terms, and sensitive information, particularly around transactions or restructuring, is shared only with the people who need it."
-      },
-      {
         "q": "How does this relate to your SR&ED and funding services?",
         "a": "Each can be engaged on its own. When used together, we coordinate them so the funding in your financial plan reflects the real timing and rules of each program."
       }
@@ -256,7 +248,7 @@
   "disclaimer": "Corporate finance advisory services are general business and financial advice. Vyomaris is not a registered securities dealer or adviser, does not provide capital, and does not provide legal, tax, accounting or regulated investment advice. Where a transaction requires a registered or licensed professional, we work alongside one. No financing, transaction or valuation outcome is guaranteed.",
   "cta": {
     "title": "Facing a capital, transaction or valuation decision?",
-    "intro": "Start with a confidential conversation about the decision, your timeline and the information you have. We will tell you plainly where we can help.",
+    "intro": "Start with a conversation about the decision, your timeline and the information you have. We will tell you plainly where we can help.",
     "secondary": "Visit Knowledge Lab"
   },
   "dashboard": {

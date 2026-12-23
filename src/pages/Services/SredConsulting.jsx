@@ -6,8 +6,10 @@ import OnThisPage from '../../components/common/OnThisPage'
 import DocSection from '../../components/common/DocSection'
 import Accordion from '../../components/ui/Accordion'
 import Disclaimer from '../../components/common/Disclaimer'
-import Placeholder from '../../components/common/Placeholder'
-import ResearchLoop from '../../components/visuals/ResearchLoop'
+import ClaimCycle from '../../components/visuals/ClaimCycle'
+import AssessmentTrail from '../../components/visuals/AssessmentTrail'
+import CriteriaScene from '../../components/visuals/CriteriaScene'
+import RecordScene from '../../components/visuals/RecordScene'
 import CtaBand from '../../components/sections/CtaBand'
 import Button from '../../components/ui/Button'
 
@@ -25,12 +27,12 @@ export default function SredConsulting() {
       <Seo title={t('sred.seo.title')} description={t('sred.seo.description')} />
       <PageHero
         crumbs={[{ label: t('common:nav.home'), to: '/' }, { label: t('common:nav.services'), to: '/services' }, { label: t('sred.crumb') }]}
-        tone="forest"
+        tone="sky"
         label={t('sred.hero.label')}
         title={t('sred.hero.title')}
         intro={t('sred.hero.intro')}
-        actions={<><Button to="/contact?service=sred" variant="champagne" size="lg">{t('sred.hero.request')}</Button><Button to="#faq" variant="outlineLight" size="lg">{t('sred.hero.questions')}</Button></>}
-        visual={<ResearchLoop className="mx-auto max-w-[480px]" />}
+        actions={<><Button to="/contact?service=sred" size="lg">{t('sred.hero.request')}</Button><Button to="#faq" variant="secondary" size="lg">{t('sred.hero.questions')}</Button></>}
+        visual={<ClaimCycle className="hero-visual max-lg:max-w-[36rem]" />}
       />
 
       <div className="container-x grid gap-12 py-20 lg:grid-cols-12 lg:py-28">
@@ -41,7 +43,8 @@ export default function SredConsulting() {
             <ol className="mt-8 grid gap-px overflow-hidden rounded-[1.25rem] bg-line ring-1 ring-line md:grid-cols-3">
               {criteria.map(([title, d], i) => (
                 <li key={title} className="bg-white p-7">
-                  <span className="grid size-9 place-items-center rounded-full bg-forest text-sm text-white tabular-nums">{i + 1}</span>
+                  <CriteriaScene i={i} className="mx-auto mb-7 aspect-[224/124] max-w-[15rem]" />
+                  <span className="grid size-9 place-items-center rounded-full gloss-blue text-sm font-semibold text-white tabular-nums">{i + 1}</span>
                   <h3 className="mt-5 text-[1.1rem] font-medium leading-snug">{title}</h3>
                   <p className="mt-2 text-[0.97rem] text-slate">{d}</p>
                 </li>
@@ -60,9 +63,9 @@ export default function SredConsulting() {
 
           <DocSection id="activities" title={t('sred.activities.title')}>
             <div className="grid gap-6 md:grid-cols-2">
-              <div className="rounded-[1.25rem] bg-sage/60 p-8">
+              <div className="rounded-[1.25rem] bg-sky/60 p-8">
                 <h3 className="text-[1.1rem] font-medium">{t('sred.activities.may')}</h3>
-                <ul className="mt-5 space-y-3">{list('activities.eligible').map((e) => <li key={e} className="flex gap-3"><Check aria-hidden className="mt-1 size-4 shrink-0 text-forest" />{e}</li>)}</ul>
+                <ul className="mt-5 space-y-3">{list('activities.eligible').map((e) => <li key={e} className="flex gap-3"><Check aria-hidden className="mt-1 size-4 shrink-0 text-blue-ink" />{e}</li>)}</ul>
               </div>
               <div className="rounded-[1.25rem] bg-mist p-8">
                 <h3 className="text-[1.1rem] font-medium">{t('sred.activities.excludedTitle')}</h3>
@@ -84,35 +87,22 @@ export default function SredConsulting() {
           </DocSection>
 
           <DocSection id="assessment" title={t('sred.assessment.title')}>
-            <ol className="relative space-y-0">
-              {steps.map(([title, d], i) => (
-                <li key={title} className="grid grid-cols-[3rem_1fr] gap-4 pb-8 last:pb-0">
-                  <div className="relative flex justify-center">
-                    <span className="relative z-10 grid size-10 place-items-center rounded-full bg-white text-sm text-forest ring-1 ring-line tabular-nums">{i + 1}</span>
-                    {i < steps.length - 1 && <span aria-hidden className="absolute bottom-[-2rem] top-10 w-px bg-line" />}
-                  </div>
-                  <div className="pt-1.5">
-                    <h3 className="text-[1.1rem] font-medium">{title}</h3>
-                    <p className="mt-1 text-slate">{d}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
+            <AssessmentTrail steps={steps} />
           </DocSection>
 
           <DocSection id="documentation" title={t('sred.documentation.title')} intro={t('sred.documentation.intro')}>
-            <dl className="grid gap-x-10 sm:grid-cols-2">
-              {list('documentation.records').map(([title, d]) => (
-                <div key={title} className="border-t border-line py-5">
-                  <dt className="font-medium">{title}</dt>
-                  <dd className="mt-1 text-slate">{d}</dd>
+            <dl className="grid gap-4 sm:grid-cols-2 xl:grid-cols-6">
+              {list('documentation.records').map(([title, d], i) => (
+                <div key={title} className={`card-hover rounded-[1.6rem] p-6 pt-4 ${['card-sky', 'card', 'card', 'card-sky', 'card-gold'][i]} ${i < 2 ? 'xl:col-span-3' : 'xl:col-span-2'} ${i === 4 ? 'sm:max-xl:col-span-2' : ''}`}>
+                  <dt className="text-[1.15rem] font-semibold"><RecordScene i={i} className="mx-auto mb-4 aspect-[256/168] w-full max-w-[19rem]" />{title}</dt>
+                  <dd className="mt-1.5 text-slate">{d}</dd>
                 </div>
               ))}
             </dl>
           </DocSection>
 
           <DocSection id="faq" title={t('sred.faq.title')}>
-            <Accordion items={faq.map((f) => (f.a.startsWith('[') ? { ...f, a: <Placeholder>{f.a}</Placeholder> } : f))} />
+            <Accordion items={faq} />
           </DocSection>
 
           <Disclaimer className="mt-6" />

@@ -1,5 +1,4 @@
 {
-  "note": "Draft placeholder — to be finalised by legal counsel before launch",
   "privacy": {
     "title": "Privacy notice",
     "sections": [
@@ -9,15 +8,11 @@
       ],
       [
         "How we use it",
-        "Only to respond to your enquiry and, where relevant, to provide our services. [Confirm retention periods, CRM and email providers, and data location.]"
-      ],
-      [
-        "Your rights",
-        "[Describe access, correction and deletion rights under applicable Canadian privacy law (e.g. PIPEDA and any provincial legislation), and how to exercise them.]"
+        "Only to respond to your enquiry and, where relevant, to provide our services."
       ],
       [
         "Contact",
-        "[Privacy officer name and contact email.]"
+        "For questions about this notice, contact Vyomaris at {{email}}, {{phone}} or {{address}}."
       ]
     ]
   },
@@ -35,10 +30,6 @@
       [
         "Independence",
         "Vyomaris is not affiliated with the Canada Revenue Agency or any government funding body."
-      ],
-      [
-        "Further terms",
-        "[Intellectual property, limitation of liability, governing law and other terms to be provided by legal counsel.]"
       ]
     ]
   }

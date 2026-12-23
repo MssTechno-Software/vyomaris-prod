@@ -10,36 +10,36 @@ import { EASE } from '../motion/InView'
  * `split` switches to a left-aligned text column (45%) with the visual on the right (55%) from lg up;
  * below lg the visual stacks under the text.
  */
-export default function CenteredHero({ crumbs, label, icon: Icon, title, intro, actions, note, glows = ['rgb(216 188 138 / 0.40)', 'rgb(57 125 104 / 0.18)'], split = false, children }) {
+export default function CenteredHero({ crumbs, label, icon: Icon, title, intro, actions, note, glows = ['rgb(240 194 104 / 0.40)', 'rgb(56 180 234 / 0.18)'], split = false, backdrop, children }) {
   const reduce = useReducedMotion()
   const step = (d) => (reduce ? {} : { initial: { opacity: 0, y: 16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.8, delay: d, ease: EASE } })
   const pill = 'glass-soft inline-flex items-center gap-2 rounded-full py-1.5 pl-1.5 pr-4 text-[0.92rem] font-medium text-gold-ink'
   const labelInner = (
     <>
-      {Icon && <span className="grid size-7 shrink-0 place-items-center rounded-full bg-forest text-champagne"><Icon aria-hidden className="size-3.5" strokeWidth={2} /></span>}
+      {Icon && <span className="tile size-7 rounded-full"><Icon aria-hidden className="size-3.5" strokeWidth={2} /></span>}
       {label}
     </>
   )
   return (
-    <section className="relative isolate overflow-hidden bg-[linear-gradient(180deg,var(--color-ivory)_0%,#fbf9f4_55%,var(--color-paper)_100%)] pb-20 pt-32 md:pb-28 md:pt-40">
+    <section className="relative isolate overflow-hidden bg-[linear-gradient(180deg,#eef7fd_0%,#fdfaf2_58%,var(--color-paper)_100%)] hero">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute -left-[12%] -top-[12%] h-[42rem] w-[48rem] animate-[drift_22s_ease-in-out_infinite]" style={{ background: `radial-gradient(closest-side, ${glows[0]}, transparent)` }} />
         <div className="absolute -right-[14%] top-[18%] h-[44rem] w-[50rem] animate-[drift_26s_ease-in-out_infinite_reverse]" style={{ background: `radial-gradient(closest-side, ${glows[1]}, transparent)` }} />
         {/* Fine grid, fading out: structure without weight */}
-        <div className="absolute inset-x-0 top-0 h-[38rem] bg-[linear-gradient(to_right,rgb(32_44_48/0.045)_1px,transparent_1px),linear-gradient(to_bottom,rgb(32_44_48/0.045)_1px,transparent_1px)] bg-[size:56px_56px] [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]" />
+        <div className="absolute inset-x-0 top-0 h-[38rem] bg-[linear-gradient(to_right,rgb(17_38_74/0.045)_1px,transparent_1px),linear-gradient(to_bottom,rgb(17_38_74/0.045)_1px,transparent_1px)] bg-[size:56px_56px] [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]" />
+        {backdrop}
       </div>
       <div className="container-x">
         {split ? (
-          <div className="grid items-center gap-12 md:gap-14 lg:grid-cols-[minmax(0,45fr)_minmax(0,55fr)] lg:gap-10 xl:gap-14">
+          <div className="grid items-center gap-10 md:gap-14 lg:grid-cols-[minmax(0,45fr)_minmax(0,55fr)] lg:gap-8 xl:gap-12">
             <div className="flex flex-col items-start text-left">
               <motion.div {...step(0)}><Breadcrumbs items={crumbs} /></motion.div>
-              {label && <motion.p {...step(0.05)} className={`${pill} mt-7`}>{labelInner}</motion.p>}
-              {/* Display face at a column-sized scale: the full-width display size would run to five lines here */}
-              <h1 className="mt-6 max-w-[34rem] font-[family-name:var(--font-display)] text-[clamp(2.25rem,1.2rem+2.1vw,3.3rem)] font-[460] leading-[1.06] tracking-[-0.022em] text-balance">
+              {label && <motion.p {...step(0.05)} className={`${pill} mt-fit`}>{labelInner}</motion.p>}
+              <h1 className={`hero-title-split mt-fit max-w-[34rem] ${title.length > 72 ? '[--fit:0.86]' : ''}`}>
                 <MaskedHeadline text={title} reduce={reduce} delay={0.08} />
               </h1>
-              {intro && <motion.p {...step(0.4)} className="mt-6 max-w-[34rem] text-[1.05rem] leading-relaxed text-slate md:text-[1.125rem]">{intro}</motion.p>}
-              {actions && <motion.div {...step(0.55)} className="mt-9 flex flex-wrap gap-3">{actions}</motion.div>}
+              {intro && <motion.p {...step(0.4)} className="hero-lead mt-fit max-w-[34rem] text-slate">{intro}</motion.p>}
+              {actions && <motion.div {...step(0.55)} className="mt-fit-lg flex flex-wrap gap-3 max-sm:*:w-full lg:gap-2 lg:*:px-5">{actions}</motion.div>}
               {note && <motion.div {...step(0.65)} className="mt-7">{note}</motion.div>}
             </div>
             {children && (

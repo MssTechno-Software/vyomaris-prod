@@ -156,7 +156,7 @@
           "Des options de restructuration opérationnelle et financière, évaluées sur des faits",
           "Un plan de redressement et un soutien dans les discussions avec les prêteurs et les parties prenantes, aux côtés de vos conseillers juridiques et en insolvabilité au besoin"
         ],
-        "cta": "Demander un examen confidentiel"
+        "cta": "Demander un examen"
       }
     ]
   },
@@ -240,14 +240,6 @@
         "a": "Non. Les résultats dépendent de l’entreprise, des conditions du marché et des décisions des investisseurs, des prêteurs et des contreparties. Notre rôle est de vous aider à bien vous préparer et à décider en toute connaissance de cause."
       },
       {
-        "q": "Comment les mandats de finance d’entreprise sont-ils facturés?",
-        "a": "[Mode de tarification à confirmer par Vyomaris, par exemple des honoraires fixes par projet ou des honoraires par mandat]"
-      },
-      {
-        "q": "Nos renseignements demeurent-ils confidentiels?",
-        "a": "Oui. Les mandats sont assortis de conditions de confidentialité, et les renseignements sensibles, notamment en matière de transactions ou de restructuration, ne sont communiqués qu’aux personnes qui en ont besoin."
-      },
-      {
         "q": "Quel lien avec vos services de RS&DE et de financement?",
         "a": "Chacun peut être retenu séparément. Lorsqu’ils sont combinés, nous les coordonnons pour que le financement prévu dans votre plan reflète le calendrier et les règles réels de chaque programme."
       }
@@ -256,7 +248,7 @@
   "disclaimer": "Les services de conseil en finance d’entreprise constituent des conseils généraux d’affaires et de finance. Vyomaris n’est pas un courtier ni un conseiller inscrit en valeurs mobilières, ne fournit pas de capital et ne donne pas de conseils juridiques, fiscaux, comptables ou de placement réglementés. Lorsqu’une transaction exige un professionnel inscrit ou autorisé, nous travaillons à ses côtés. Aucun résultat de financement, de transaction ou d’évaluation n’est garanti.",
   "cta": {
     "title": "Une décision de capital, de transaction ou d’évaluation à prendre?",
-    "intro": "Commencez par une conversation confidentielle sur la décision, votre échéancier et l’information dont vous disposez. Nous vous dirons franchement où nous pouvons vous aider.",
+    "intro": "Commencez par une conversation sur la décision, votre échéancier et l’information dont vous disposez. Nous vous dirons franchement où nous pouvons vous aider.",
     "secondary": "Visiter le Laboratoire du savoir"
   },
   "dashboard": {

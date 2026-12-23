@@ -12,7 +12,7 @@ _14 Dec 2026. Tested with headless Microsoft Edge (Chromium) through Playwright,
 | Horizontal overflow | None at any width |
 | Console errors and warnings | None |
 | Page titles, one `h1` per page, OG tags (production build) | Pass on every route |
-| Contact form: validation, focus on the first error, loading state, server error with values kept, success, demo-mode notice | Pass |
+| Contact form: validation, focus on the first error, loading state, server error with values kept, success | Pass |
 | Services mega-menu: open, Escape closes and returns focus, links navigate | Pass |
 | Insights: category filter in the URL, empty state, missing article | Pass |
 | Mobile menu: dialog, scroll lock, closes on navigation | Pass |
@@ -24,18 +24,18 @@ _14 Dec 2026. Tested with headless Microsoft Edge (Chromium) through Playwright,
 3. Contact, Insights, Article and Legal moved from grey and white surfaces to the new palette (sage, sand, white cards).
 
 ## Contrast (WCAG 2.x AA)
+_Calculated for the December 2026 light palette. Ranges cover white, `cloud`, `mist`, `sky`, `sand` and `gold-soft`._
+
 | Text | Background | Ratio |
 |---|---|---|
-| Ink | Any light surface | ≥ 12:1 |
-| Slate | White, ivory, beige, sage | 5.4–6.6:1 |
-| `gold-ink` | Light surfaces | 5.2–6.3:1 |
-| White | Emerald | 4.9:1 |
-| Champagne | Forest | 5.4:1 |
-| Champagne | Navy | 6.7:1 |
-| Champagne | Teal | 6.4:1 |
-| Ink | Champagne | 7.8:1 |
-
-Champagne text on emerald fails (2.7:1) and is not used.
+| Ink | Any light surface | 13.4–15.0:1 |
+| Slate | Any light surface | 5.4–6.1:1 |
+| `blue-ink` | Any light surface | 5.2–5.9:1 |
+| `gold-ink` | Any light surface | 5.7–6.4:1 |
+| `success`, `danger` | Any light surface | 5.0–5.6:1, 5.9–6.6:1 |
+| White | Blue | 4.9:1 |
+| White | Navy | 11.6:1 |
+| Ink | Gold | 9.0:1 |
 
 ## Not yet tested
 - Real devices and screen readers (VoiceOver, NVDA).

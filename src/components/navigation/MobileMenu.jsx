@@ -78,7 +78,7 @@ export default function MobileMenu({ open, onClose }) {
                           to={item.to}
                           end
                           onClick={onClose}
-                          className={({ isActive }) => `flex-1 py-4 text-2xl tracking-[-0.02em] ${isActive ? 'text-forest' : 'text-ink'}`}
+                          className={({ isActive }) => `flex-1 py-4 text-2xl tracking-[-0.02em] ${isActive ? 'text-blue-ink' : 'text-ink'}`}
                         >
                           {t(`nav.${item.key}`)}
                         </NavLink>
@@ -88,7 +88,7 @@ export default function MobileMenu({ open, onClose }) {
                           aria-expanded={!!groupOpen[item.key]}
                           aria-controls={`mobile-${item.key}`}
                           aria-label={groupOpen[item.key] ? t(`header.hide${item.key[0].toUpperCase()}${item.key.slice(1)}`) : t(`header.show${item.key[0].toUpperCase()}${item.key.slice(1)}`)}
-                          className="-mr-2 grid size-11 place-items-center rounded-full text-slate transition-colors hover:bg-ivory"
+                          className="-mr-2 grid size-11 place-items-center rounded-full text-slate transition-colors hover:bg-cloud"
                         >
                           <ChevronDown aria-hidden className={`size-5 transition-transform duration-300 ${groupOpen[item.key] ? 'rotate-180' : ''}`} />
                         </button>
@@ -103,7 +103,7 @@ export default function MobileMenu({ open, onClose }) {
                             transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
                             className="overflow-hidden"
                           >
-                            <ul className="mb-4 grid gap-1.5 rounded-2xl bg-ivory p-2">
+                            <ul className="mb-4 grid gap-1.5 rounded-2xl bg-cloud p-2">
                               {item.children.map((c) => (
                                 <li key={c.key}>
                                   <NavLink
@@ -129,7 +129,7 @@ export default function MobileMenu({ open, onClose }) {
                           to={item.to}
                           end
                           onClick={onClose}
-                          className={({ isActive }) => `flex-1 py-4 text-2xl tracking-[-0.02em] ${isActive ? 'text-forest' : 'text-ink'}`}
+                          className={({ isActive }) => `flex-1 py-4 text-2xl tracking-[-0.02em] ${isActive ? 'text-blue-ink' : 'text-ink'}`}
                         >
                           {t(`nav.${item.key}`)}
                         </NavLink>
@@ -139,7 +139,7 @@ export default function MobileMenu({ open, onClose }) {
                           aria-expanded={servicesOpen}
                           aria-controls="mobile-services"
                           aria-label={servicesOpen ? t('header.hideServices') : t('header.showServices')}
-                          className="-mr-2 grid size-11 place-items-center rounded-full text-slate transition-colors hover:bg-ivory"
+                          className="-mr-2 grid size-11 place-items-center rounded-full text-slate transition-colors hover:bg-cloud"
                         >
                           <ChevronDown aria-hidden className={`size-5 transition-transform duration-300 ${servicesOpen ? 'rotate-180' : ''}`} />
                         </button>
@@ -154,7 +154,7 @@ export default function MobileMenu({ open, onClose }) {
                             transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
                             className="overflow-hidden"
                           >
-                            <ul className="mb-4 grid gap-1.5 rounded-2xl bg-ivory p-2">
+                            <ul className="mb-4 grid gap-1.5 rounded-2xl bg-cloud p-2">
                               {services.map((sv) => (
                                 <li key={sv.id}>
                                   <NavLink
@@ -162,7 +162,7 @@ export default function MobileMenu({ open, onClose }) {
                                     onClick={onClose}
                                     className={({ isActive }) => `flex items-center gap-3.5 rounded-xl p-3 transition-colors ${isActive ? 'bg-white' : 'hover:bg-white'}`}
                                   >
-                                    <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-sage text-forest"><sv.icon aria-hidden className="size-5" strokeWidth={1.7} /></span>
+                                    <span className={`tile size-10 ${{ grants: 'tile-gold', finance: 'tile-navy' }[sv.id] ?? ''}`}><sv.icon aria-hidden className="size-5" strokeWidth={1.7} /></span>
                                     <span>
                                       <span className="block text-base font-medium text-ink">{sv.name}</span>
                                       <span className="block text-sm text-gold-ink">{sv.kind}</span>
@@ -180,7 +180,7 @@ export default function MobileMenu({ open, onClose }) {
                       to={item.to}
                       end={item.to === '/'}
                       onClick={onClose}
-                      className={({ isActive }) => `flex items-center justify-between py-4 text-2xl tracking-[-0.02em] ${isActive ? 'text-forest' : 'text-ink'}`}
+                      className={({ isActive }) => `flex items-center justify-between py-4 text-2xl tracking-[-0.02em] ${isActive ? 'text-blue-ink' : 'text-ink'}`}
                     >
                       {t(`nav.${item.key}`)}
                       <ArrowRight aria-hidden className="size-5 text-slate" />
@@ -195,7 +195,10 @@ export default function MobileMenu({ open, onClose }) {
                 <span className="text-sm font-medium text-slate">{t('language.label')}</span>
                 <LanguageSwitcher size="lg" />
               </div>
-              <p className="mt-4 text-sm text-slate">{site.email}<br />{site.phone}</p>
+              <p className="mt-4 text-sm text-slate">
+                <span className="block"><a href={`mailto:${site.email}`}>{site.email}</a></span>
+                <a href={site.phoneHref}>{site.phone}</a>
+              </p>
             </div>
           </nav>
         </motion.div>

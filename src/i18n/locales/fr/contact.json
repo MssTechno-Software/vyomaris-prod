@@ -5,10 +5,7 @@
   },
   "titleConsult": "Réservez une consultation.",
   "title": "Parlez-nous de votre projet.",
-  "lead": {
-    "before": "Présentez-nous brièvement vos travaux et vos besoins. Nous vous répondrons dans un délai de ",
-    "after": " pour planifier une conversation."
-  },
+  "lead": "Présentez-nous brièvement vos travaux et vos besoins, et nous communiquerons avec vous pour planifier une conversation.",
   "nextTitle": "Les prochaines étapes",
   "next": [
     "Nous lisons votre demande et la transmettons au bon conseiller.",
@@ -23,7 +20,6 @@
     "title": "Demande envoyée",
     "body": "Merci, {{name}}. Nous vous écrirons à {{email}}.",
     "reference": "Référence :",
-    "demo": "Mode démo : aucun serveur n’est connecté; cette demande n’a donc été ni envoyée ni enregistrée.",
     "another": "Envoyer une autre demande",
     "read": "Lire nos ressources"
   },
@@ -45,7 +41,6 @@
     "consent": "J’accepte que Vyomaris communique avec moi au sujet de cette demande, comme le décrit l’<privacy>avis de confidentialité</privacy>.",
     "sending": "Envoi en cours…",
     "retry": "Réessayer l’envoi",
-    "send": "Envoyer la demande",
-    "demo": "Mode démo : ce formulaire n’est pas encore relié à un serveur; les envois sont simulés."
+    "send": "Envoyer la demande"
   }
 }

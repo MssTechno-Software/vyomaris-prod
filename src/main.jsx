@@ -5,6 +5,7 @@ import './i18n'
 import { router } from './router'
 import { dismissPreloader } from './lib/preloader'
 import './styles/index.css'
+import './styles/motion.css'
 
 // The static description in index.html is a fallback for crawlers without JS; once the app runs,
 // <Seo> renders the localised one, so the English fallback is taken out of the DOM.

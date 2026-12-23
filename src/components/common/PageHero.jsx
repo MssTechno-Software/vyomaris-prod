@@ -30,19 +30,19 @@ function MaskedHeadline({ text, reduce, delay = 0 }) {
  * Opt-in (animated) version of the hero below: identical markup and styling, with the home hero's
  * entrance motion: masked headline, copy and buttons rising in sequence, and the visual settling in.
  */
-function AnimatedPageHero({ crumbs, label, title, intro, actions, visual, t, children }) {
+function AnimatedPageHero({ crumbs, label, title, intro, actions, visual, ground, children }) {
   const reduce = useReducedMotion()
   const step = (d) => (reduce ? {} : { initial: { opacity: 0, y: 16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.8, delay: d, ease: EASE } })
   return (
-    <section className={`${t.bg} ${t.dark ? 'on-dark' : ''} pt-32 pb-20 md:pt-40 md:pb-28`}>
+    <section className={`${ground} hero`}>
       <div className="container-x">
-        {crumbs && <motion.div {...step(0)}><Breadcrumbs items={crumbs} dark={t.dark} /></motion.div>}
-        <div className={`mt-10 grid gap-14 ${visual ? 'lg:grid-cols-12 lg:items-center' : ''}`}>
+        {crumbs && <motion.div {...step(0)}><Breadcrumbs items={crumbs} /></motion.div>}
+        <div className={`mt-fit-lg grid gap-10 md:gap-14 ${visual ? 'lg:grid-cols-12 lg:items-center lg:gap-10' : ''}`}>
           <div className={visual ? 'lg:col-span-6' : 'max-w-4xl'}>
-            {label && <motion.p {...step(0.05)} className={`font-medium ${t.dark ? 'text-champagne' : 'text-gold-ink'}`}>{label}</motion.p>}
-            <h1 className="text-h1 mt-4"><MaskedHeadline text={title} reduce={reduce} delay={0.05} /></h1>
-            {intro && <motion.p {...step(0.4)} className={`text-lead measure mt-7 ${t.dark ? 'text-white/80' : 'text-slate'}`}>{intro}</motion.p>}
-            {actions && <motion.div {...step(0.55)} className="mt-10 flex flex-wrap gap-3">{actions}</motion.div>}
+            {label && <motion.p {...step(0.05)} className="font-medium text-gold-ink">{label}</motion.p>}
+            <h1 className="hero-title mt-3"><MaskedHeadline text={title} reduce={reduce} delay={0.05} /></h1>
+            {intro && <motion.p {...step(0.4)} className="hero-lead measure mt-fit text-slate">{intro}</motion.p>}
+            {actions && <motion.div {...step(0.55)} className="mt-fit-lg flex flex-wrap gap-3 max-sm:*:w-full">{actions}</motion.div>}
           </div>
           {visual && (
             <motion.div
@@ -61,14 +61,14 @@ function AnimatedPageHero({ crumbs, label, title, intro, actions, visual, t, chi
   )
 }
 
+/** Hyphenated words stay on one line: "six-step" is one word to the reader. */
+const whole = (text) => text.split(' ').map((w, i) => <Fragment key={i}>{i > 0 && ' '}{w.includes('-') ? <span className="whitespace-nowrap">{w}</span> : w}</Fragment>)
+
 const tones = {
-  ivory: { bg: 'bg-ivory', dark: false },
-  sage: { bg: 'bg-sage', dark: false },
-  sand: { bg: 'bg-sand', dark: false },
-  paper: { bg: 'bg-paper', dark: false },
-  forest: { bg: 'bg-forest', dark: true },
-  navy: { bg: 'bg-navy', dark: true },
-  teal: { bg: 'bg-teal', dark: true },
+  cloud: 'ground-cloud',
+  sky: 'ground-sky',
+  sand: 'ground-sand',
+  paper: 'bg-paper',
 }
 
 /**
@@ -76,19 +76,19 @@ const tones = {
  * so pages share one system without looking identical.
  * `animated` (opt-in) adds the home hero's entrance motion without changing the layout.
  */
-export default function PageHero({ crumbs, label, title, intro, actions, visual, tone = 'ivory', animated = false, children }) {
-  const t = tones[tone] ?? tones.ivory
-  if (animated) return <AnimatedPageHero {...{ crumbs, label, title, intro, actions, visual, t }}>{children}</AnimatedPageHero>
+export default function PageHero({ crumbs, label, title, intro, actions, visual, tone = 'cloud', animated = false, children }) {
+  const ground = tones[tone] ?? tones.cloud
+  if (animated) return <AnimatedPageHero {...{ crumbs, label, title, intro, actions, visual, ground }}>{children}</AnimatedPageHero>
   return (
-    <section className={`${t.bg} ${t.dark ? 'on-dark' : ''} pt-32 pb-20 md:pt-40 md:pb-28`}>
+    <section className={`${ground} hero`}>
       <div className="container-x">
-        {crumbs && <Breadcrumbs items={crumbs} dark={t.dark} />}
-        <div className={`mt-10 grid gap-14 ${visual ? 'lg:grid-cols-12 lg:items-center' : ''}`}>
+        {crumbs && <Breadcrumbs items={crumbs} />}
+        <div className={`mt-fit-lg grid gap-10 md:gap-14 ${visual ? 'lg:grid-cols-12 lg:items-center lg:gap-10' : ''}`}>
           <div className={visual ? 'lg:col-span-6' : 'max-w-4xl'}>
-            {label && <p className={`font-medium ${t.dark ? 'text-champagne' : 'text-gold-ink'}`}>{label}</p>}
-            <h1 className="text-h1 mt-4">{title}</h1>
-            {intro && <p className={`text-lead measure mt-7 ${t.dark ? 'text-white/80' : 'text-slate'}`}>{intro}</p>}
-            {actions && <div className="mt-10 flex flex-wrap gap-3">{actions}</div>}
+            {label && <p className="font-medium text-gold-ink">{label}</p>}
+            <h1 className="hero-title mt-3">{whole(title)}</h1>
+            {intro && <p className="hero-lead measure mt-fit text-slate">{intro}</p>}
+            {actions && <div className="mt-fit-lg flex flex-wrap gap-3 max-sm:*:w-full">{actions}</div>}
           </div>
           {visual && <div className="lg:col-span-6">{visual}</div>}
         </div>
