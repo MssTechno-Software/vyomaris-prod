@@ -29,6 +29,7 @@ export function LogoImage({ version = 'header', className = 'h-12 w-auto' }) {
         height={height}
         decoding="async"
         loading={version === 'footer' ? 'lazy' : undefined}
+        data-header-logo={version === 'header' || undefined /* where the loader's logo lands: src/lib/preloader.js */}
         className={`${className} select-none`}
         draggable="false"
       />

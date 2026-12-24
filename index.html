@@ -18,7 +18,8 @@
     <style>
       /*
        * One gold spark draws the logo: the ribbons fold into the V, the spark rings it, passes under the letters
-       * as they rise, climbs over the horizon and bursts into the star. The page then opens through the V.
+       * as they rise, climbs over the horizon and bursts into the star. The logo then glides to its place in the
+       * header while the ground lifts off the page like mist, with a band of dawn light along its soft edge.
        * Movement is transform and opacity only, so it stays smooth while the app starts up.
        * --k scales every duration: 1 on the first visit of a session, shorter on later loads.
        */
@@ -27,13 +28,9 @@
       .vy-quick #vy-preloader { --k: .55; }
       #vy-preloader * { box-sizing: border-box; }
 
-      /* The ground is two doors hinged at the bottom centre; turning them outwards opens a V. */
-      .vy-door { position: absolute; top: calc(100% - 114vmax + 2vmax); width: 114vmax; height: 228vmax; background: #f8fbfe; }
-      .vy-door-l { right: calc(50% - .5px); transform-origin: 100% 50%; }
-      .vy-door-r { left: calc(50% - .5px); transform-origin: 0 50%; }
-      .vy-door::after { content: ""; position: absolute; top: 0; height: 50%; width: clamp(34px, 6.5vmax, 110px); transform: scaleX(0); }
-      .vy-door-l::after { right: 0; transform-origin: 100% 50%; background: linear-gradient(90deg, #b98a2e, #dca03c 22%, #f7dc9a 48%, #fff4d6 56%, #ecb550 78%, #c48a2c); }
-      .vy-door-r::after { left: 0; transform-origin: 0 50%; background: linear-gradient(90deg, #16386b, #0b74c5 24%, #46bdee 48%, #c4ecfb 54%, #1489d6 76%, #16386b); }
+      /* The ground: solid over the screen, then feathered out below it, so its edge is soft when it lifts. */
+      .vy-veil { position: absolute; left: 0; top: 0; width: 100%; height: 145%; will-change: transform; background: linear-gradient(#f8fbfe 69%, rgba(248,251,254,.94) 74%, rgba(248,251,254,.74) 80%, rgba(248,251,254,.42) 87%, rgba(248,251,254,.14) 94%, rgba(248,251,254,0)); }
+      .vy-veil::after { content: ""; position: absolute; left: 0; top: 62%; width: 100%; height: 36%; opacity: 0; background: linear-gradient(90deg, rgba(56,180,234,.42), rgba(150,214,242,.34) 30%, rgba(255,240,205,.5) 56%, rgba(240,190,90,.5) 80%, rgba(240,194,104,.38)); -webkit-mask: linear-gradient(transparent, rgba(0,0,0,.35) 25%, #000 50%, rgba(0,0,0,.35) 75%, transparent); mask: linear-gradient(transparent, rgba(0,0,0,.35) 25%, #000 50%, rgba(0,0,0,.35) 75%, transparent); }
 
       .vy-glow { position: absolute; border-radius: 50%; pointer-events: none; }
       .vy-glow-a { width: 62vmax; height: 62vmax; left: -18vmax; top: -24vmax; background: radial-gradient(closest-side, rgba(56,180,234,.22), transparent); }
@@ -120,19 +117,26 @@
         .vy-play .vy-fillbar { animation: vy-progress calc(var(--k) * 2.4s) cubic-bezier(.3,.6,.3,1) calc(var(--k) * .3s) both; }
       }
 
-      /* Hand-off: the logo lifts away and the doors turn. */
-      .vy-stage, .vy-glow { transition: opacity .32s ease, transform .5s cubic-bezier(.5,0,.75,0); }
-      .vy-door { transition: transform .95s cubic-bezier(.7,0,.2,1) .16s; }
-      .vy-door::after { transition: transform .42s cubic-bezier(.3,.7,.2,1) .12s; }
+      /*
+       * Hand-off. preloader.js measures the header's logo and sets --fx, --fy and --fs, so the stage lands exactly
+       * on it. Without them (the failsafe below, or no header logo) the logo rises a little and fades instead.
+       */
+      .vy-stage { will-change: transform; transition: transform .95s cubic-bezier(.62,0,.12,1), opacity .4s ease; }
+      .vy-extra { position: absolute; inset: 0; transition: opacity .3s ease; }
+      .vy-glow { transition: opacity .5s ease; }
+      .vy-veil { transition: transform 1.05s cubic-bezier(.6,0,.2,1) .1s; }
+      .vy-veil::after { transition: opacity .4s ease .1s; }
       .vy-fillbar { transition: transform .22s cubic-bezier(.16,1,.3,1); }
       #vy-preloader.is-done { pointer-events: none; }
-      .is-done .vy-stage { opacity: 0; transform: scale(1.06); }
-      .is-done .vy-glow { opacity: 0; }
-      .is-done .vy-door::after { transform: scaleX(1); }
-      .is-done .vy-door-l { transform: rotate(-100deg); }
-      .is-done .vy-door-r { transform: rotate(100deg); }
-      .vy-quick .vy-door { transition-duration: .7s; transition-delay: .06s; }
-      .vy-quick .vy-door::after { transition-duration: .3s; transition-delay: .02s; }
+      .is-done .vy-stage { opacity: 0; transform: translateY(-6vh) scale(.96); }
+      .is-done.vy-fly .vy-stage { opacity: 1; transform: translate(var(--fx), var(--fy)) scale(var(--fs)); }
+      .is-done .vy-extra, .is-done .vy-glow { opacity: 0; }
+      .is-done .vy-veil { transform: translateY(-100%); }
+      .is-done .vy-veil::after { opacity: 1; }
+      .vy-quick .vy-stage { transition-duration: .7s, .3s; }
+      .vy-quick .vy-veil { transition-duration: .75s; transition-delay: .05s; }
+      /* The header's own logo waits until the loader's has landed on it. */
+      .vy-landing [data-header-logo] { opacity: 0; }
 
       @keyframes vy-wipe { from { transform: rotate(var(--a)) translateX(-100%); } to { transform: rotate(var(--a)) translateX(0); } }
       @keyframes vy-wipe-in { from { transform: translateX(100%) rotate(calc(var(--a) * -1)); } to { transform: translateX(0) rotate(calc(var(--a) * -1)); } }
@@ -154,8 +158,8 @@
       @media (prefers-reduced-motion: reduce) {
         #vy-preloader { transition: opacity .3s ease; }
         #vy-preloader.is-done { opacity: 0; }
-        .is-done .vy-door-l, .is-done .vy-door-r, .is-done .vy-stage { transform: none; }
-        .vy-door::after { display: none; }
+        .is-done .vy-veil, .is-done .vy-stage { transform: none; }
+        .vy-veil::after { display: none; }
         .vy-fillbar { transform: scaleX(.6); }
       }
     </style>
@@ -163,12 +167,11 @@
   </head>
   <body>
     <div id="vy-preloader" role="status" aria-live="polite" aria-busy="true">
-      <div class="vy-door vy-door-l"></div>
-      <div class="vy-door vy-door-r"></div>
+      <div class="vy-veil"></div>
       <div class="vy-glow vy-glow-a"></div>
       <div class="vy-glow vy-glow-b"></div>
       <div class="vy-stage" aria-hidden="true">
-        <div class="vy-dawn"></div>
+        <div class="vy-extra"><div class="vy-dawn"></div></div>
         <div class="vy-horizon"><div><div class="vy-art vy-globe"></div></div></div>
         <div class="vy-turn vy-t-arc" style="--x:52.5%;--y:-39.5833%"><div><div class="vy-canvas"><div class="vy-art vy-trail"></div></div></div></div>
         <svg class="vy-burst" viewBox="-50 -50 100 100" fill="none" stroke="#d99a2b" stroke-linecap="round" stroke-width="1.6"><circle r="34" stroke-width=".8" /><path d="M0-40V-47M28-28 33-33M40 0H47M28 28 33 33M0 40V47M-28 28-33 33M-40 0H-47M-28-28-33-33" /></svg>
@@ -181,9 +184,11 @@
         <div class="vy-art vy-chevron"></div>
         <div class="vy-art vy-leafL"></div>
         <div class="vy-art vy-leafR"></div>
-        <div class="vy-art vy-tag"></div>
-        <div class="vy-line"><i></i><i class="vy-fillbar"></i></div>
-        <div class="vy-spark"></div>
+        <div class="vy-extra">
+          <div class="vy-art vy-tag"></div>
+          <div class="vy-line"><i></i><i class="vy-fillbar"></i></div>
+          <div class="vy-spark"></div>
+        </div>
       </div>
       <span class="vy-sr" id="vy-pl-label">Loading Vyomaris</span>
     </div>
